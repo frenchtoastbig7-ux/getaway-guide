@@ -18,6 +18,11 @@ android {
         versionCode = 2
         versionName = "0.1.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+
+        // Xbox sync needs a Microsoft app registration (see the README). Without the property the feature is switched off.
+        val xboxClientId = providers.gradleProperty("pocketguide.xboxClientId").orNull.orEmpty().trim()
+        buildConfigField("String", "XBOX_CLIENT_ID", "\"$xboxClientId\"")
+        manifestPlaceholders["xboxRedirectScheme"] = if (xboxClientId.isEmpty()) "pocketguide-xbox-off" else "msal$xboxClientId"
     }
 
     // Release signing reads from ~/.gradle/gradle.properties so keys and passwords never live in this repo:

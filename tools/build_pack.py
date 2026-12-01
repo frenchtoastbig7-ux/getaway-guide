@@ -94,6 +94,24 @@ def main() -> None:
                 advised += 1
             entries.append(entry)
     OUT.write_text(json.dumps({"version": version, "entries": entries}, ensure_ascii=False, indent=1) + "\n")
+    # The achievement table for Xbox sync ships beside the pack, without its research fields. A rule that names a
+    # mission or entry the pack does not carry is dropped: it could never tick anything.
+    table = Path(__file__).resolve().parent.parent / "content/achievements.json"
+    if table.exists():
+        have = {(e["kind"], e["title"]) for e in entries}
+        rules = []
+        for row in json.loads(table.read_text()):
+            proves = row.get("proves") or {}
+            mission = proves.get("mission") if ("MISSION", proves.get("mission")) in have else None
+            listed = [e for e in proves.get("entries", []) if (e.get("kind"), e.get("title")) in have]
+            rule = {"name": row["name"], "requirement": row.get("requirement", "")}
+            if row.get("also"):
+                rule["also"] = row["also"]
+            if mission or listed:
+                rule["proves"] = {**({"mission": mission} if mission else {}), **({"entries": listed} if listed else {})}
+            rules.append(rule)
+        (OUT.parent / "achievements.json").write_text(json.dumps(rules, ensure_ascii=False, indent=1) + "\n")
+        print(f"{len(rules)} achievements, {sum(1 for r in rules if 'proves' in r)} that prove progress")
     by_kind = {}
     for e in entries:
         by_kind[e["kind"]] = by_kind.get(e["kind"], 0) + 1

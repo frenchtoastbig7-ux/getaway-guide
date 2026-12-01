@@ -1,0 +1,395 @@
+[
+ {
+  "name": "Vice Got a Price!",
+  "requirement": "Awarded once every other achievement in the game has been unlocked.",
+  "proves": {
+   "mission": "The End of the Road"
+  }
+ },
+ {
+  "name": "A Long Road",
+  "requirement": "Bring the game's completion percentage to 100.",
+  "proves": {
+   "mission": "The End of the Road"
+  }
+ },
+ {
+  "name": "Cunning Stunts",
+  "requirement": "Pull off 250 stunts of any type."
+ },
+ {
+  "name": "The Shootist",
+  "requirement": "Get gold on every shooting range challenge.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ACTIVITY",
+     "title": "Shooting range challenges: 42 golds"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Maximum Withdrawal",
+  "requirement": "Clean out five bank vaults and get away each time."
+ },
+ {
+  "name": "Strangers & Freaks",
+  "requirement": "Finish eight of the stranger questlines around Leonida."
+ },
+ {
+  "name": "Don’t Touch My Deck",
+  "requirement": "Fill three complete sets of collectible cards."
+ },
+ {
+  "name": "You WAiNKer!",
+  "requirement": "Scan 100 places with the WAiNK app.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "COLLECTIBLE",
+     "title": "WAiNK locations: scan 100 for the trophy"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Master of None",
+  "requirement": "Have one go at every kind of activity."
+ },
+ {
+  "name": "Earn Cash, Not Kudos",
+  "requirement": "Take first place in 20 separate races."
+ },
+ {
+  "name": "Hot Together",
+  "requirement": "Shake a four-star wanted level while your partner is with you."
+ },
+ {
+  "name": "Retail Therapy",
+  "requirement": "Hold up three shops in a row with your partner while staying wanted throughout."
+ },
+ {
+  "name": "Whip It Good",
+  "requirement": "Scan 100 different vehicles."
+ },
+ {
+  "name": "The Goodtime State",
+  "requirement": "Uncover the entire map of Leonida."
+ },
+ {
+  "name": "Pest Control",
+  "requirement": "Rob at least one Illegal Operation from every gang."
+ },
+ {
+  "name": "Dime on the Dollar",
+  "requirement": "Make $250,000 in total by laundering marked bills with your contacts."
+ },
+ {
+  "name": "Top Fun",
+  "requirement": "Win one Top Fun drone race at each site."
+ },
+ {
+  "name": "Treat Yo Self",
+  "requirement": "Spend a combined $100,000 in shops."
+ },
+ {
+  "name": "Little Boxes",
+  "requirement": "Buy every garage that is for sale.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "PERSONAL",
+     "title": "Garages to buy"
+    },
+    {
+     "kind": "PERSONAL",
+     "title": "Ambrosia garages"
+    }
+   ]
+  }
+ },
+ {
+  "name": "On the Spot",
+  "requirement": "Register ten vehicles through the Scooter Bros app."
+ },
+ {
+  "name": "Baited My Tackle",
+  "requirement": "Win a fishing challenge against Cal."
+ },
+ {
+  "name": "Stick Fiddler",
+  "requirement": "Play one arcade game through to the end."
+ },
+ {
+  "name": "Positive Mental Attitude",
+  "requirement": "Meditate at all 18 meditation spots.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ACTIVITY",
+     "title": "Meditation spots: 18 across 10 places"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Jason's House balcony (missable)"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Smooth Sand"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Swamp"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Worn Stone"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Red Rocks"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Water Wheel"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Jutting Cliff"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Waterfall"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Seaside"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Ascent (final spot)"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Gunslinger",
+  "requirement": "Drop five enemies during one Combat Focus activation."
+ },
+ {
+  "name": "Sneakthief",
+  "requirement": "Rob a jewelry store without anyone noticing."
+ },
+ {
+  "name": "A Classic Blitz Play",
+  "requirement": "Rob an armored truck and get away."
+ },
+ {
+  "name": "One Last Thing",
+  "requirement": "Finish 50 challenges."
+ },
+ {
+  "name": "Just Like Paradise",
+  "requirement": "Finish the mission Gone Fishing.",
+  "proves": {
+   "mission": "Gone Fishing"
+  }
+ },
+ {
+  "name": "Paradise Lost",
+  "requirement": "Finish Chapter 1 (reported to pop just after Chapter 2's opening mission).",
+  "proves": {
+   "mission": "Discharge Time"
+  }
+ },
+ {
+  "name": "T**s Ass Drug Money",
+  "requirement": "Finish Chapter 2 (reported to pop as Chapter 3 opens).",
+  "also": [
+   "Tits Ass Drug Money"
+  ],
+  "proves": {
+   "mission": "Checking Out"
+  }
+ },
+ {
+  "name": "Vice City, Baby!",
+  "requirement": "Finish Chapter 3 (reported to pop two missions into Chapter 4).",
+  "proves": {
+   "mission": "The Cartel Heist"
+  }
+ },
+ {
+  "name": "Top Of The World, Ma",
+  "requirement": "Finish Chapter 4.",
+  "proves": {
+   "mission": "Starting From Zero"
+  }
+ },
+ {
+  "name": "You Gotta Know When to Get Off",
+  "requirement": "Finish the last story mission.",
+  "proves": {
+   "mission": "The End of the Road"
+  }
+ },
+ {
+  "name": "Trust",
+  "requirement": "Finish the mission Breakfast Run.",
+  "proves": {
+   "mission": "Breakfast Run"
+  }
+ },
+ {
+  "name": "Break the Bank",
+  "requirement": "Finish the mission The Cartel Heist.",
+  "proves": {
+   "mission": "The Cartel Heist"
+  }
+ },
+ {
+  "name": "Family Matters",
+  "requirement": "Finish the mission Child's Play.",
+  "proves": {
+   "mission": "Child's Play"
+  }
+ },
+ {
+  "name": "DWNFALL",
+  "requirement": "Finish the mission Headliners.",
+  "proves": {
+   "mission": "Headliners"
+  }
+ },
+ {
+  "name": "Hi-Jacked",
+  "requirement": "Finish the mission VCIA Takedown.",
+  "proves": {
+   "mission": "VCIA Takedown"
+  }
+ },
+ {
+  "name": "Snow Storm",
+  "requirement": "Finish the mission Operation Savage Glory.",
+  "proves": {
+   "mission": "Operation Savage Glory"
+  }
+ },
+ {
+  "name": "This Was No Boat Accident",
+  "requirement": "Finish Kenton's last job; one guide ties it to a closing quest, another to recovering all seven wreck treasure sets."
+ },
+ {
+  "name": "The Lone Rider",
+  "requirement": "Finish Billy's last job, Hometown Heroes.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "MISSION",
+     "title": "Mall Rats"
+    },
+    {
+     "kind": "MISSION",
+     "title": "The Impaler"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Hometown Heroes"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Road to Rehabilitation",
+  "requirement": "Finish Andy's last job, Puff Puff Pass, which ends a Lucia-only chain."
+ },
+ {
+  "name": "Supply & Demand",
+  "requirement": "Finish Randy's last job, which closes out his car wish list."
+ },
+ {
+  "name": "Spin On This!",
+  "requirement": "Finish Tyrone's last job by shutting down the synthetic drug labs."
+ },
+ {
+  "name": "Fair Game",
+  "requirement": "Bring down a unique animal for Bret."
+ },
+ {
+  "name": "Catch Me If You Can",
+  "requirement": "Take a passenger jet from a VCIA gate and fly it clear of the airport."
+ },
+ {
+  "name": "Challenging Tank",
+  "requirement": "Steal a Rhino tank from Mile Zero Air Station and use it against enemies.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "VEHICLE",
+     "title": "Hauners Rhino tank, Mile Zero Air Station"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Let’s Go Bowling",
+  "requirement": "Take the key valuables from the Kolt & Associates bowling alley and lose the police.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ROBBERY",
+     "title": "Kingpin Bowling (Kolt & Associates)"
+    },
+    {
+     "kind": "ROBBERY",
+     "title": "Kingpin Bowling safe"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Personal Best",
+  "requirement": "Max out Strength on both Jason and Lucia."
+ },
+ {
+  "name": "Actions Speak Louder",
+  "requirement": "Rack up 500 actions that shift your Criminal Profile."
+ },
+ {
+  "name": "In The Beginning…",
+  "requirement": "Have a cocktail at the rooftop bar overlooking Ocean Beach.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "LOCAL",
+     "title": "Cocktail with a view on Ocean Beach"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Capital Offense",
+  "requirement": "Drive a car out through the window of a vehicle showroom; only one guide gives exact steps."
+ },
+ {
+  "name": "Bad Luck, I Guess",
+  "requirement": "Official hint is only about a second attempt; one guide says to rob the Little Cuba payday loan store as Lucia."
+ },
+ {
+  "name": "The Truth Is Out There",
+  "requirement": "Trigger the night-time UFO encounter near the Starlet Motel.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "LOCAL",
+     "title": "Abandoned car near the Starlet Motel"
+    }
+   ]
+  }
+ },
+ {
+  "name": "Ten Pin",
+  "requirement": "Knock pedestrians down with melee hits from a moving vehicle; the exact count comes from a single guide."
+ }
+]

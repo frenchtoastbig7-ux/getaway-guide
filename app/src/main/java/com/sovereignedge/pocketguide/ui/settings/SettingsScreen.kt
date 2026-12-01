@@ -47,7 +47,7 @@ import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SettingsScreen(app: GuideApp, onBack: () -> Unit) {
+fun SettingsScreen(app: GuideApp, onBack: () -> Unit, onXboxSync: () -> Unit = {}) {
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     var keyDraft by rememberSaveable { mutableStateOf("") }
@@ -71,6 +71,18 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit) {
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Toggle("Spoiler-free AI", "Asks any AI you use from here not to spoil the story past where you are.", settings.spoilerFree) { app.settings.setSpoilerFree(it) }
+            }
+
+            GroupLabel("Catch up with the game")
+            Section {
+                Text("Xbox achievements", style = MaterialTheme.typography.titleMedium)
+                Text(
+                    "Playing on Xbox? Sign in with Microsoft and the app ticks the story missions your achievements prove you have finished. You review the list first, and nothing from your account is kept.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(12.dp))
+                OutlinedButton(onClick = onXboxSync) { Text("Sync from Xbox") }
             }
 
             GroupLabel("AI extras (optional)")

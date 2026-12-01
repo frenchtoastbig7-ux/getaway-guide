@@ -22,6 +22,12 @@ class MainActivity : ComponentActivity() {
         if (BuildConfig.DEBUG && intent?.action == "com.sovereignedge.pocketguide.SEED_DEMO") {
             app.scope.launch { app.seedDemo() }
         }
+        // Debug builds: `-a com.sovereignedge.pocketguide.XBOX_DEMO --es unlocked "Name one|Name two"` shows the sync review.
+        if (BuildConfig.DEBUG && intent?.action == "com.sovereignedge.pocketguide.XBOX_DEMO") {
+            app.xbox.demo(app.settings.current.activePlaythrough, intent.getStringExtra("unlocked").orEmpty().split('|').filter { it.isNotBlank() })
+        }
+        // The Microsoft sign-in page comes back to the app through a link of its own.
+        if (savedInstanceState == null) app.xbox.onRedirect(intent?.data)
         setContent {
             val settings by app.settings.state.collectAsStateWithLifecycle()
             val dark = isDarkTheme(settings.themeMode)
@@ -32,5 +38,10 @@ class MainActivity : ComponentActivity() {
             }
             AppRoot(app)
         }
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        (application as GuideApp).xbox.onRedirect(intent.data)
     }
 }

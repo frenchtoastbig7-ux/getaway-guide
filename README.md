@@ -72,6 +72,23 @@ region has none, and a mission with no confirmed walkthrough has none.
 
 Players can add their own entries and write or edit the notes on any page.
 
+## Xbox sync (optional)
+
+Settings > Sync from Xbox catches a playthrough up from the player's Xbox achievements. The player signs in on
+Microsoft's page in their browser; the app reads which Grand Theft Auto VI achievements are unlocked, shows the story
+missions those prove finished, and ticks them once the player agrees. Achievements mark milestones, not every mission,
+so it reaches the last milestone and no further. No password reaches the app and nothing from the account is stored.
+
+It is off unless the build is given a Microsoft app registration:
+
+1. In the [Microsoft Entra admin centre](https://entra.microsoft.com), register an app for "Personal Microsoft accounts
+   only".
+2. Under Authentication, add the platform "Mobile and desktop applications" with the redirect URI
+   `msal<client id>://auth`, and allow public client flows. No client secret is used.
+3. Put `pocketguide.xboxClientId=<client id>` in `~/.gradle/gradle.properties` and rebuild.
+
+The table of what each achievement proves is `content/achievements.json`. Not affiliated with Microsoft or Xbox.
+
 ## AI extras (optional)
 
 - The **AI button** opens the player's own Claude or ChatGPT subscription in a browser panel (see above).

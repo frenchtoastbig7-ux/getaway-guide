@@ -21,6 +21,7 @@ class GuideApp : Application() {
     lateinit var settings: Settings
     lateinit var claude: ClaudeService
     lateinit var generator: Generator
+    lateinit var xbox: com.sovereignedge.pocketguide.sync.XboxSync
 
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
@@ -34,6 +35,7 @@ class GuideApp : Application() {
         repo = Repo(this)
         claude = ClaudeService(settings)
         generator = Generator(scope, repo, settings, claude)
+        xbox = com.sovereignedge.pocketguide.sync.XboxSync(this, scope, repo, secrets)
         loadBuiltInGuide()
     }
 

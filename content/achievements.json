@@ -1,0 +1,835 @@
+[
+ {
+  "name": "Vice Got a Price!",
+  "gamerscore": 0,
+  "requirement": "Awarded once every other achievement in the game has been unlocked.",
+  "proves": {
+   "mission": "The End of the Road"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "A Long Road",
+  "gamerscore": 100,
+  "requirement": "Bring the game's completion percentage to 100.",
+  "proves": {
+   "mission": "The End of the Road"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Cunning Stunts",
+  "gamerscore": 40,
+  "requirement": "Pull off 250 stunts of any type.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "The Shootist",
+  "gamerscore": 40,
+  "requirement": "Get gold on every shooting range challenge.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ACTIVITY",
+     "title": "Shooting range challenges: 42 golds"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Maximum Withdrawal",
+  "gamerscore": 40,
+  "requirement": "Clean out five bank vaults and get away each time.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Strangers & Freaks",
+  "gamerscore": 30,
+  "requirement": "Finish eight of the stranger questlines around Leonida.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Don’t Touch My Deck",
+  "gamerscore": 30,
+  "requirement": "Fill three complete sets of collectible cards.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "You WAiNKer!",
+  "gamerscore": 30,
+  "requirement": "Scan 100 places with the WAiNK app.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "COLLECTIBLE",
+     "title": "WAiNK locations: scan 100 for the trophy"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Master of None",
+  "gamerscore": 20,
+  "requirement": "Have one go at every kind of activity.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Earn Cash, Not Kudos",
+  "gamerscore": 20,
+  "requirement": "Take first place in 20 separate races.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Hot Together",
+  "gamerscore": 20,
+  "requirement": "Shake a four-star wanted level while your partner is with you.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Retail Therapy",
+  "gamerscore": 20,
+  "requirement": "Hold up three shops in a row with your partner while staying wanted throughout.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Whip It Good",
+  "gamerscore": 20,
+  "requirement": "Scan 100 different vehicles.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "The Goodtime State",
+  "gamerscore": 20,
+  "requirement": "Uncover the entire map of Leonida.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Pest Control",
+  "gamerscore": 20,
+  "requirement": "Rob at least one Illegal Operation from every gang.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Dime on the Dollar",
+  "gamerscore": 20,
+  "requirement": "Make $250,000 in total by laundering marked bills with your contacts.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Top Fun",
+  "gamerscore": 15,
+  "requirement": "Win one Top Fun drone race at each site.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Treat Yo Self",
+  "gamerscore": 15,
+  "requirement": "Spend a combined $100,000 in shops.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Little Boxes",
+  "gamerscore": 15,
+  "requirement": "Buy every garage that is for sale.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "PERSONAL",
+     "title": "Garages to buy"
+    },
+    {
+     "kind": "PERSONAL",
+     "title": "Ambrosia garages"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070"
+  ]
+ },
+ {
+  "name": "On the Spot",
+  "gamerscore": 15,
+  "requirement": "Register ten vehicles through the Scooter Bros app.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Baited My Tackle",
+  "gamerscore": 10,
+  "requirement": "Win a fishing challenge against Cal.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Stick Fiddler",
+  "gamerscore": 10,
+  "requirement": "Play one arcade game through to the end.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Positive Mental Attitude",
+  "gamerscore": 10,
+  "requirement": "Meditate at all 18 meditation spots.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ACTIVITY",
+     "title": "Meditation spots: 18 across 10 places"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Jason's House balcony (missable)"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Smooth Sand"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Swamp"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Worn Stone"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Red Rocks"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Water Wheel"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Jutting Cliff"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Waterfall"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Seaside"
+    },
+    {
+     "kind": "ACTIVITY",
+     "title": "Ascent (final spot)"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070"
+  ]
+ },
+ {
+  "name": "Gunslinger",
+  "gamerscore": 10,
+  "requirement": "Drop five enemies during one Combat Focus activation.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Sneakthief",
+  "gamerscore": 10,
+  "requirement": "Rob a jewelry store without anyone noticing.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "A Classic Blitz Play",
+  "gamerscore": 10,
+  "requirement": "Rob an armored truck and get away.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "One Last Thing",
+  "gamerscore": 5,
+  "requirement": "Finish 50 challenges.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://allgtaworld.com/guides/gta-6-xbox-achievements",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Just Like Paradise",
+  "gamerscore": 5,
+  "requirement": "Finish the mission Gone Fishing.",
+  "proves": {
+   "mission": "Gone Fishing"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Paradise Lost",
+  "gamerscore": 20,
+  "requirement": "Finish Chapter 1 (reported to pop just after Chapter 2's opening mission).",
+  "proves": {
+   "mission": "Discharge Time"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "T**s Ass Drug Money",
+  "gamerscore": 20,
+  "requirement": "Finish Chapter 2 (reported to pop as Chapter 3 opens).",
+  "proves": {
+   "mission": "Checking Out"
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ],
+  "also": [
+   "Tits Ass Drug Money"
+  ]
+ },
+ {
+  "name": "Vice City, Baby!",
+  "gamerscore": 20,
+  "requirement": "Finish Chapter 3 (reported to pop two missions into Chapter 4).",
+  "proves": {
+   "mission": "The Cartel Heist"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Top Of The World, Ma",
+  "gamerscore": 20,
+  "requirement": "Finish Chapter 4.",
+  "proves": {
+   "mission": "Starting From Zero"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "You Gotta Know When to Get Off",
+  "gamerscore": 50,
+  "requirement": "Finish the last story mission.",
+  "proves": {
+   "mission": "The End of the Road"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Trust",
+  "gamerscore": 10,
+  "requirement": "Finish the mission Breakfast Run.",
+  "proves": {
+   "mission": "Breakfast Run"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Break the Bank",
+  "gamerscore": 25,
+  "requirement": "Finish the mission The Cartel Heist.",
+  "proves": {
+   "mission": "The Cartel Heist"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Family Matters",
+  "gamerscore": 15,
+  "requirement": "Finish the mission Child's Play.",
+  "proves": {
+   "mission": "Child's Play"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "DWNFALL",
+  "gamerscore": 15,
+  "requirement": "Finish the mission Headliners.",
+  "proves": {
+   "mission": "Headliners"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Hi-Jacked",
+  "gamerscore": 25,
+  "requirement": "Finish the mission VCIA Takedown.",
+  "proves": {
+   "mission": "VCIA Takedown"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Snow Storm",
+  "gamerscore": 25,
+  "requirement": "Finish the mission Operation Savage Glory.",
+  "proves": {
+   "mission": "Operation Savage Glory"
+  },
+  "confidence": "high",
+  "sources": [
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://gtaside.com/games/gta6/trophies/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "This Was No Boat Accident",
+  "gamerscore": 15,
+  "requirement": "Finish Kenton's last job; one guide ties it to a closing quest, another to recovering all seven wreck treasure sets.",
+  "proves": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "The Lone Rider",
+  "gamerscore": 15,
+  "requirement": "Finish Billy's last job, Hometown Heroes.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "MISSION",
+     "title": "Mall Rats"
+    },
+    {
+     "kind": "MISSION",
+     "title": "The Impaler"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Hometown Heroes"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Road to Rehabilitation",
+  "gamerscore": 15,
+  "requirement": "Finish Andy's last job, Puff Puff Pass, which ends a Lucia-only chain.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "MISSION",
+     "title": "Climbing the Cellerichain"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Pay the Cellerica Fee"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Peach!"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Read the Label"
+    },
+    {
+     "kind": "MISSION",
+     "title": "Puff Puff Pass"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Supply & Demand",
+  "gamerscore": 20,
+  "requirement": "Finish Randy's last job, which closes out his car wish list.",
+  "proves": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Spin On This!",
+  "gamerscore": 15,
+  "requirement": "Finish Tyrone's last job by shutting down the synthetic drug labs.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Fair Game",
+  "gamerscore": 15,
+  "requirement": "Bring down a unique animal for Bret.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Catch Me If You Can",
+  "gamerscore": 10,
+  "requirement": "Take a passenger jet from a VCIA gate and fly it clear of the airport.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Challenging Tank",
+  "gamerscore": 10,
+  "requirement": "Steal a Rhino tank from Mile Zero Air Station and use it against enemies.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "VEHICLE",
+     "title": "Hauners Rhino tank, Mile Zero Air Station"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Let’s Go Bowling",
+  "gamerscore": 5,
+  "requirement": "Take the key valuables from the Kolt & Associates bowling alley and lose the police.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "ROBBERY",
+     "title": "Kingpin Bowling (Kolt & Associates)"
+    },
+    {
+     "kind": "ROBBERY",
+     "title": "Kingpin Bowling safe"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Personal Best",
+  "gamerscore": 5,
+  "requirement": "Max out Strength on both Jason and Lucia.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Actions Speak Louder",
+  "gamerscore": 5,
+  "requirement": "Rack up 500 actions that shift your Criminal Profile.",
+  "proves": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "In The Beginning…",
+  "gamerscore": 5,
+  "requirement": "Have a cocktail at the rooftop bar overlooking Ocean Beach.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "LOCAL",
+     "title": "Cocktail with a view on Ocean Beach"
+    }
+   ]
+  },
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/achievements",
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/"
+  ]
+ },
+ {
+  "name": "Capital Offense",
+  "gamerscore": 5,
+  "requirement": "Drive a car out through the window of a vehicle showroom; only one guide gives exact steps.",
+  "proves": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Bad Luck, I Guess",
+  "gamerscore": 5,
+  "requirement": "Official hint is only about a second attempt; one guide says to rob the Little Cuba payday loan store as Lucia.",
+  "proves": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "The Truth Is Out There",
+  "gamerscore": 5,
+  "requirement": "Trigger the night-time UFO encounter near the Starlet Motel.",
+  "proves": {
+   "entries": [
+    {
+     "kind": "LOCAL",
+     "title": "Abandoned car near the Starlet Motel"
+    }
+   ]
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ },
+ {
+  "name": "Ten Pin",
+  "gamerscore": 5,
+  "requirement": "Knock pedestrians down with melee hits from a moving vehicle; the exact count comes from a single guide.",
+  "proves": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.powerpyx.com/?p=368070",
+   "https://outputlag.com/guides/gta-6-trophy-list/",
+   "https://www.gtabase.com/gta-6/achievements"
+  ]
+ }
+]

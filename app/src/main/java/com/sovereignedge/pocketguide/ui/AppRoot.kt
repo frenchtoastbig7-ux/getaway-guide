@@ -78,6 +78,7 @@ private sealed interface Route {
     /** Step-by-step play mode for one page. */
     data class Play(val entryId: Long, val step: Int = 0) : Route { override val key = "play:$entryId" }
     data object Journal : Route { override val key = "journal" }
+    data object XboxSync : Route { override val key = "xbox" }
 
     /** The guided setup for a new playthrough (0) or an existing one. */
     data class Setup(val playthroughId: Long) : Route { override val key = "setup:$playthroughId" }
@@ -95,6 +96,7 @@ private sealed interface Route {
                 "settings" -> Settings
                 "pins" -> Pins
                 "journal" -> Journal
+                "xbox" -> XboxSync
                 "setup" -> parts.getOrNull(1)?.toLongOrNull()?.let(::Setup)
                 "chat" -> Chat
                 "play" -> parts.getOrNull(1)?.toLongOrNull()?.let { Play(it) }
@@ -193,7 +195,8 @@ fun AppRoot(app: GuideApp) {
                                 Tab.Reference -> EntryListScreen(app, listOf(Kind.REFERENCE), null, "Reference", modifier, openPage, openSettings)
                             } }
                         }
-                        Route.Settings -> SettingsScreen(app, onBack = back)
+                        Route.Settings -> SettingsScreen(app, onBack = back, onXboxSync = { routes.add(Route.XboxSync) })
+                        Route.XboxSync -> com.sovereignedge.pocketguide.ui.sync.XboxSyncScreen(app, onBack = back)
                         Route.Pins -> MapScreen(app, onBack = back)
                         is Route.Page -> EntryDetailScreen(
                             app, route.entryId,
