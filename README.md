@@ -7,6 +7,15 @@ playthrough. AI is an optional extra on top, never a requirement. The app contai
 > Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto is a
 > trademark of Take-Two Interactive Software, Inc.
 
+## Install
+
+Download the APK from the [latest release](https://github.com/frenchtoastbig7-ux/pocket-guide/releases/latest) and open
+it on an Android phone (Android 12 or newer). Android will ask you to allow installing from your browser or file
+manager the first time. The guide is built in, so the app works straight away with no account, key or network.
+
+Releases are signed by Sovereign Edge Inc. with this certificate (SHA-256):
+`e8c904f9fef54f2fd7e9568c3c6b828cfcbb3af94f5be15dc6165f37b6d03d1f`
+
 ## What it does
 
 | Map | Now | Walkthrough | Setup |
