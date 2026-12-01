@@ -1,0 +1,1351 @@
+[
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Jason Duval",
+  "summary": "Playable lead; ex-soldier living in Key Lento who does smuggling work for Brian Heder.",
+  "body": "Jason is one of the two playable protagonists, played by Dylan Rourke. He is a former soldier who has drifted into running jobs for local smugglers in the Leonida Keys, and the story opens with him in Key Lento.\n\n- **Home base:** his house in Key Lento, with weights outside and a sleep spot for changing the time of day.\n- **Vehicle:** his own Vapid Ganado pickup.\n- **Play notes:** he is the only playable character at the very start; Lucia becomes playable after an early story point.\n- He has his own Criminal Profile and stats, separate from Lucia's.",
+  "confidence": "high",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Lucia Caminos",
+  "summary": "Second playable lead; a trained fighter fresh out of prison who teams up with Jason.",
+  "body": "Lucia is the second playable protagonist, played by Manni L. Perez. She is a fighter with a prison record who wants a better life, and she wears an ankle monitor that ties into the story.\n\n- **Unlock:** not playable at the start; she joins after an early story milestone.\n- **Switching:** once available you can swap between her and Jason or call the other one over.\n- **Family:** her aunt Lorena and mother Mia are part of the supporting cast.\n- She keeps her own Criminal Profile, stats and weapon setup.",
+  "confidence": "high",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Cal Hampton",
+  "summary": "Jason's easy-going, tech-minded best friend in the Keys.",
+  "body": "Cal (Bobby Moynihan) is Jason's closest friend in the Leonida Keys and part of Brian Heder's circle. He is the laid-back, gadget-and-conspiracy type.\n\n- Early optional tasks involve him, such as catching him a parrotfish and having drinks at the Rusty Anchor bar in Key Lento.\n- He also appears in leisure scenes such as pool and TV mini-games.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Brian Heder",
+  "summary": "Veteran smuggler who runs a boat yard in the Keys; Jason's landlord and early employer.",
+  "body": "Brian (Stephen Root) is an old-school drug runner who now fronts as a boat yard owner in the Leonida Keys. Jason lives in one of his properties and works for him in the opening chapter.\n\n- He is one of the early buyers for loot taken from Illegal Operations.\n- He introduces Jason to Kenton, which opens the treasure-diving missions.\n- His pilot Donnie and his wife Lori are part of the same operation.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.dexerto.com/gta/gta-6-best-guides-for-launch-3429247"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Lori Heder",
+  "summary": "Brian's wife and partner in the boat yard business.",
+  "body": "Lori (Orlagh Cassidy) is married to Brian Heder and helps run the boat yard in the Keys that fronts his smuggling work. She appears alongside Brian in the opening chapter of the story. Dexerto includes her among its sixteen headline characters, so expect her to feature regularly in the Keys missions.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Boobie Ike",
+  "summary": "Vice City businessman with property, a club and a record label.",
+  "body": "Boobie Ike (Mike Forbs) is a Vice City local who turned street money into legitimate holdings: real estate, a strip club and a recording studio. He is tied to the music storyline through the Only Raw Records label and its artists.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/gta/gta-6-best-guides-for-launch-3429247"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Dre'Quan Priest",
+  "summary": "Music manager and old friend of Jason who looks after rap acts in Vice City.",
+  "body": "Dre'Quan (Naiqui Macabroad) is an old acquaintance of Jason who moved from hustling into the music business. He manages rap artists, including Real Dimez, and connects Jason to parts of Vice City's scene; a contact of his, Manuel, links Jason to the street racers.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Real Dimez (Bae-Luxe and Roxy)",
+  "summary": "Rap duo signed to Only Raw Records.",
+  "body": "Real Dimez are two long-time friends, Bae-Luxe and Roxy, who perform as a rap duo and are signed to Only Raw Records. They belong to the Vice City music storyline alongside Dre'Quan Priest and Boobie Ike. Dexerto lists the duo among its sixteen headline characters.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Raul Bautista and his crew",
+  "summary": "Leader of a professional thief crew in Vice City; crew includes Andrea, Felipe, Karim and Valentina.",
+  "body": "Raul (Manny Perez) plans jobs for a crew of experienced thieves in Vice City.\n\nCrew members listed by GTABase:\n- **Andrea** and **Felipe**: crew members.\n- **Karim**: tech and gear specialist.\n- **Valentina**: the crew's banker.\n\nSome later optional missions come from this group, for example one from Andrea about tracking down Felipe in Chapter 4.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Fences and buyers: Yasmani, Tyrone, Randy, Moses",
+  "summary": "The people who buy your loot and hand out robbery or theft jobs.",
+  "body": "- **Yasmani** (Little Cuba): pays well for jewelry and marked bills, and gives ATM, payday-loan and vault robbery jobs from Chapter 3.\n- **Tyrone**: buys narcotics and has his own mission strand.\n- **Randy**: car fence in Vice City; rare car theft jobs.\n- **Moses**: mechanic in Port Gellhorn who deals in untracked stolen vehicles and asks for six specific cars.\n\nEarly on, Brian, Donnie or Bunk take Illegal Operation loot instead.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Key Lento locals",
+  "summary": "Shirley, Andy, Mandy, Joey and Donnie fill out the starting area.",
+  "body": "- **Shirley**: Jason's neighbour, who has small requests early on.\n- **Andy**: Lucia's bartender friend; sells clothes at Manatee's Rest in an early errand and has a later mission strand.\n- **Mandy**: a tenant in the Keys.\n- **Joey**: mechanic at a Key Lento garage.\n- **Donnie**: pilot for Brian's smuggling runs and an early loot buyer.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Strangers and Freaks mission givers",
+  "summary": "Optional mission givers by first chapter: Kirk, Kenton, Dr Merle, Freddie, then Kyle, Bret, Yago, Papa Audacity, Pilot Pete.",
+  "body": "- **Chapter 1:** Kirk (creature hunter), Kenton (dive sites, Jason only), Dr Merle (conspiracy researcher), Freddie (doomsday prepper).\n- **Chapter 2:** Kyle (crop-duster pilot), Bret Vogel (hunting contracts), Moses, Alvan West (missing tourists).\n- **Chapter 3:** Yago (street racing), Billy (biker crew), Andy, Yasmani, Randy, Tyrone, Dunk, the Dodos Rising activists, Papa Audacity (stunts).\n- **Chapter 4:** Pilot Pete (airdrop runs).",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.gtabase.com/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Captain Mendez",
+  "summary": "Senior police officer in Leonida listed among the main cast.",
+  "body": "Mendez (Chris McKinney) is a police captain who appears in the main character roster on both Dexerto and GTABase. GTABase describes him as corrupt. Details beyond that are story material and are left out here. Both sites write the name with an accent, as Méndez.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Characters",
+  "title": "Megamundo figures: Andres de Leon and Petra Navarro",
+  "summary": "A telenovela star and the network's COO, both on the main character list.",
+  "body": "Andres de Leon (J. Eddie Martinez) is a telenovela star and the public face of a TV network. Petra Navarro (Elaine Del Valle) is chief operating officer of Megamundo. Both appear in the main roster on Dexerto and GTABase; their role in the plot is not described here.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/characters/",
+   "https://www.dexerto.com/wikis/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Vehicle classes",
+  "summary": "Dexerto's database sorts vehicles into Cars, Bikes, Watercraft, Aircraft, Service and Standout.",
+  "body": "The Dexerto vehicle database (updated 30 Nov 2026) uses six groups:\n\n- **Cars**: the largest everyday group, well over 100 entries.\n- **Bikes**: 23 entries, from the Tuff BMX to sport bikes.\n- **Watercraft**: 28 entries, including jet skis, airboats, kayaks and yachts.\n- **Aircraft**: 11 entries, helicopters and light planes.\n- **Service**: emergency and work vehicles.\n- **Standout**: special or unique variants.\n\nA full verified count was not available, so no total is given.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/vehicles/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Stealing cars: security and tools",
+  "summary": "Scan a parked car with WAiNK to see its security, sale value and registration cost before you take it.",
+  "body": "Hold up on the D-pad to scan a car with the WAiNK app.\n\n- **Alarm:** alerts people nearby if you break a window.\n- **Standard tracker:** blocks modifications until the car is registered.\n- **Advanced tracker:** alerts police if the car moves far from where it was parked.\n- **Tools:** older cars can be opened with a slim jim or hot-wired; keyless high-end cars need a key cloner, and more tools unlock later.\n- Carjacking a driver skips the entry tools entirely.\n- Damage lowers the sale price.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Registering a car and calling it back",
+  "summary": "Pay the registration fee at Pay 'n' Spray; registered cars can be delivered through the Scooter Bros app.",
+  "body": "A stolen car is not yours until it is registered.\n\n- Drive it to a **Pay 'n' Spray** and pay the fee. Cheaper, rougher cars cost less to register.\n- Unregistered cars can eventually disappear.\n- High-end cars may need their tracker removed first.\n- Once registered, order the car to your position with the **Scooter Bros** phone app.\n- Impounded cars can be recovered for a fee or taken back from the lot.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Garages",
+  "summary": "Buyable garages add storage, loadout access and a loot drop-off; just under a dozen exist.",
+  "body": "Safehouses come from story progress, but garages are bought.\n\n- Just under a dozen can be purchased across Leonida once you leave Key Lento.\n- Each gives free vehicle storage, access to your weapon loadout, and a place to drop illegal goods.\n- **Paradise Garage** in Watson Bay is a named example with a weapon locker and secure storage; it is tied to an Ultimate Edition reward.\n- Starting storage is limited to a few cars, so an early garage is a sensible purchase.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Selling stolen vehicles",
+  "summary": "Pay 'n' Spray buys stolen cars early; Moses and Randy take vehicles later.",
+  "body": "- **Early game:** Pay 'n' Spray shops buy stolen cars for small, quick payouts.\n- **Later:** Moses in Port Gellhorn buys untracked vehicles and has a list of six he wants; Randy in Vice City handles rare car thefts.\n- WAiNK shows a car's sale value before you steal it.\n- A car fence can also supply an access code for a police impound lot, another route to an expensive vehicle.\n\nExact payouts were not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Jason's Vapid Ganado",
+  "summary": "Jason's personal pickup, available from the start.",
+  "body": "The Vapid Ganado is Jason's own truck and your default ride in Key Lento. Fixing it up is one of the optional Chapter 1 tasks that gives the relationship an early boost. Ultimate Edition owners get a Retro Build mod kit for it, fitted at Coastal Auto Care in Key Lento.",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Ultimate Edition vehicles",
+  "summary": "Edition bonuses: '95 Grotti Cheetah, '67 Vapid Dominator Buggy, Dinka Enduro, Crest Kayak, Shitzu Squalo, Ganado kit.",
+  "body": "These need the Ultimate Edition and unlock at story points, not all at once.\n\n- **Dinka Enduro** and **Crest Kayak**: at Jason's house in Chapter 1.\n- **Ganado Retro Build kit**: Chapter 1, Coastal Auto Care, Key Lento.\n- **'67 Vapid Dominator Buggy**: Chapter 2, after visiting the Mud Club; comes with Paradise Garage.\n- **Shitzu Squalo** speedboat: docked at Washington Beach.\n- **'95 Grotti Cheetah**: listed as a bonus; unlock point not confirmed.\n- Mod shops Rideout Customs and One-Eyed Willie's are also edition content.",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/",
+   "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Notable bikes",
+  "summary": "23 bikes listed, including the Maibatsu Sanchez, Nagasaki Carbon RS and Western Zombie Bobber.",
+  "body": "Bikes named in Dexerto's database include:\n\n- **Off-road:** Maibatsu Sanchez, Maibatsu Manchez, '72 Dinka Enduro.\n- **Sport:** Nagasaki Carbon RS, Dinka Double-T, Principe Alvino V1.\n- **Cruisers:** Western Zombie Bobber, Western Sovereign 107, Western Nightblade, LCC Avarus.\n- **Small:** Tuff BMX, Del Perro Scorcher, Maibatsu Boomazoom.\n\nBikes cannot carry stash bags, so they are poor getaway vehicles for robberies.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/vehicles/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Notable boats and aircraft",
+  "summary": "Airgator Airboat 09, Shitzu Squalo, Speeder 700 GT; Buckingham Maverick, Nagasaki Sea Sparrow, Mammoth Dodo.",
+  "body": "**Watercraft (28 listed)** include the Airgator Airboat 09 for the wetlands, Seashark jet skis, the Crest Kayak, the Speeder 700 GT and the Shitzu Squalo.\n\n**Aircraft (11 listed)** include the Buckingham Maverick, Buckingham Supervolito, Nagasaki Sea Sparrow, Lapwing Mallard, Mammoth Dodo and Bottcher Duster.\n\nHow to obtain most of these in normal play was not confirmed. Several can be spawned by post-story cheats.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/vehicles/",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Vehicles",
+  "title": "Standout vehicles from cheat unlocks",
+  "summary": "After the story, challenge-linked cheats spawn vehicles such as the Hauners Rhino Tank and P-996 Lazer.",
+  "body": "GTABase's cheat list ties spawnable vehicles to challenge sets in the Progress menu:\n\n- **Hauners Rhino Tank**: all Survival challenges.\n- **Hauners P-996 Lazer**: all challenges.\n- **Truffade Thrax**: all Shopping challenges.\n- **Progen Emerus**: all Vehicle challenges.\n- **Bravado Banshee**: all Combat challenges.\n- **'65 Vapid Dominator**: all Fitness challenges.\n\nCheats only work after finishing the story and they disable saving and trophies.",
+  "confidence": "medium",
+  "sources": [
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Owned, unowned and unique weapons",
+  "summary": "Icon colour shows status: light blue is owned, white is a temporary pickup, gold is a unique variant.",
+  "body": "- **Owned** (light blue): bought at Ammu-Nation, can be modified and stored.\n- **Unowned** (white): picked up in the field, temporary, cannot be modified.\n- **Unique** (gold): special variants with fixed looks and parts; collecting one unlocks it for both Jason and Lucia.\n\nYou carry a limited loadout, not a full arsenal; preview coverage put it at two handguns and two long guns. Extra owned guns live in your car trunk or a Weapons Locker, and a dropped owned gun returns to the trunk.",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Ammu-Nation and gun stores",
+  "summary": "Stores come in limited, standard, expanded and hunting inventories; only some have a Weapons Locker.",
+  "body": "- Bigger stores stock more guns and more customisation.\n- Check a store's map marker under Features for the locker icon before travelling.\n- Buying guns unlocks further stock, including attachments, so revisit stores.\n- Some stores keep a unique variant in a display case at a premium.\n\nNamed stores include Phil's Ammu-Nation (Southside), Iron & Oak (Stockyard), Big Shots (Hamlet), Black Eagle (Balsero), Woodhatch (Capri) and Gellhorn Outfitters (Port Gellhorn).",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Pistols",
+  "summary": "Base pistols: Scorpio Nipper .38, Girardi ES9, Klose K17, Duke 1922, Girardi ES18, Klose K17 MCD, Schlamm DRX, Fairview Kalinga .50.",
+  "body": "Base models in Dexerto's database: Scorpio Nipper .38, Girardi ES9, Klose K17, Duke 1922, Girardi ES18, Klose K17 MCD, Schlamm DRX and Fairview Kalinga .50.\n\nNamed variants exist for most of them, for example Sand Storm ES9, Nite Raptor K17 and Rogue Alpha DRX. The Duval Signature ES9 and Caminos Signature K17 are Ultimate Edition pistols for Jason and Lucia.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Revolvers",
+  "summary": "Base revolvers: Wortham WCR1, Hawk & Little .38, Duke Mustang .357, Scorpio Akulus.",
+  "body": "Base models listed: Wortham WCR1, Hawk & Little .38, Duke Mustang .357 and Scorpio Akulus.\n\nVariants include the Iron & Oak WCR-1 and Honky Tonk Mustang .357, both sold in gun stores, plus the Hawk & Little Morgan revolvers, an Ultimate Edition item collected from an Ammu-Nation weapon locker in Chapter 2.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.dexerto.com/wikis/gta-6/how-to-get-ultimate-edition-content/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Submachine guns",
+  "summary": "Base SMGs: Wortham W-10, Zhang Wu Type 9, Deever Tech DSG, BZI Vatra, Schlamm DW-9, Vom Feuer VF5 and VF5C, ADB PD-90.",
+  "body": "Base models listed: Wortham W-10, Zhang Wu Type 9, Deever Tech DSG, BZI Vatra, Schlamm DW-9, Vom Feuer VF5, Vom Feuer VF5C and ADB PD-90.\n\nVariants include the Moneymaker W-10, Neon Sunset Type 9 and Spangled Vatra, sold in stores, and the Chromium W-10 and Crabshack VF5, which are free pickups.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Shotguns",
+  "summary": "Eleven base shotguns from Fortune & Son, Shrewsbury, Mason & Keen, Girardi, Kozlov and Goodwin.",
+  "body": "Base models listed: Fortune & Son Moreland 850 and Gorse 425, Shrewsbury Drifter and Hobo, Mason & Keen Longshot and Shortstraw, Girardi AZ1200, Verro and Super400, Kozlov KVGA-12, and Goodwin Comshot 12.\n\nVariants sold in stores include the Watcher Pro Moreland 850, Darknite Drifter, Backdoor Hobo and Woodhatch Longshot.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Assault and tactical rifles",
+  "summary": "Assault: Duke 556, Hillinger Heathen, Vom Feuer VF-G1, Kozlov KZ-59, Kozlov Hind, ADB FRA. Tactical: Hawk & Little Mediator, Wortham W-14, Hillinger M306.",
+  "body": "**Assault rifles:** Duke 556, Hillinger Heathen, Vom Feuer VF-G1, Kozlov KZ-59, Kozlov Hind and ADB FRA.\n\n**Tactical rifles:** Hawk & Little Mediator, Wortham W-14, Hillinger M306 and M306 TMR.\n\nVariants include the Star Spangled 556 (Phil's Ammu-Nation), Little Cuba Hind (Martez Empenos) and the free Clunker 556 and Drug Mule KZ-59. Several guides pick the Duke 556 as a good all-round rifle, but damage numbers are not published.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Sniper rifles",
+  "summary": "Base snipers: Fortune & Son Laird 350, Shrewsbury SM-69, Shrewsbury SMS-01, Fairview FF-SR, Fairview FF-50.",
+  "body": "Base models listed: Fortune & Son Laird 350, Shrewsbury SM-69, Shrewsbury SMS-01, Fairview FF-SR and Fairview FF-50.\n\nVariants include the Fincredible Laird 350 (Guns Aplenty!, Watson Bay), the Firebreak SM-69 (Rusty Willis Jr. Hunting Supplies, Lummox County) and the Killtelligence SM-69, handed over when you begin the hunting side quests.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Machine guns and launchers",
+  "summary": "MGs: ADB M350, Goodwin LMG 6. Launchers: Hillinger Boomer, Deever Tech GLR40, Hauners H-AT.",
+  "body": "**Machine guns:** ADB M350 and Goodwin LMG 6 (with a Mercenary LMG 6 variant).\n\n**Launchers:** Hillinger Boomer, Deever Tech GLR40 and Hauners H-AT.\n\nWhere each is first sold was not confirmed. The Hauners H-AT can also be granted by a post-story cheat. Sticky bombs and grenades exist too, since some safes need sticky bombs.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Melee weapons",
+  "summary": "Mostly knives, plus brass knuckles and a baton.",
+  "body": "Listed melee items: Hunting Knife, Bushcraft Knife, EDC Knife, Survival Knife, Diving Knife, Switchblade, Combat Knife, Brass Knuckles and Baton.\n\nUnique knives include the Shark Knife, found on the seabed near a shark cage north of the Saint Attaway Islands, plus the Cursed Knife, Explorer's Knife and Tallaloko Knife, whose sources were not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/weapons/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Unique variants sold in stores",
+  "summary": "Selected store-bought uniques with listed prices, from $1,260 to about $5,900.",
+  "body": "Prices as listed by Games.gg; single source.\n\n| Weapon | Store | Price |\n|---|---|---|\n| Iron & Oak WCR-1 | Iron & Oak, Stockyard | $1,260 |\n| Sand Storm ES9 | Big Shots, Hamlet | $1,470 |\n| Watcher Pro Moreland 850 | Tactical Outlet Guns, Belville | $1,470 |\n| Moneymaker W-10 | Tequesta Guns & Ammo | $1,557 |\n| Fincredible Laird 350 | Guns Aplenty!, Watson Bay | $2,000 |\n| Nite Raptor K17 | Black Eagle, Balsero | $2,050 |\n| Star Spangled 556 | Phil's Ammu-Nation, Southside | $3,050 |\n| Honky Tonk Mustang .357 | Phil's Ammu-Nation, Southside | $3,780 |\n| Rogue Alpha DRX | Quickscope, Downtown | $4,410 |\n| Bruiser Super400 | Vice City Gun & Pawn, Rockridge | $5,930 |",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.dexerto.com/wikis/gta-6/weapons/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Free unique weapon pickups",
+  "summary": "Several uniques are free: hidden in the world or inside Illegal Operations.",
+  "body": "Locations as listed by Games.gg; single source.\n\n- **Assassin Nipper .38**: shipwreck hatch, south-east Permit Keys.\n- **Smuggler Gorse 425**: by an abandoned smuggler boat, northernmost Permit Keys island.\n- **Crabshack VF5**: boat shack at the Pelican Valley research outpost.\n- **Clunker 556**: Brooks Boatworks Illegal Operation, Port Gellhorn.\n- **Chromium W-10**: La Perle Trap House Illegal Operation, north Vice City.\n- **Kingfishers W-22**: Fishing Shacks Illegal Operation, Wetman Bay.\n- **Drug Mule KZ-59**: underwater by a sunken ship, north coast of the Riquezas Keys.",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.dexerto.com/wikis/gta-6/weapons/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Attachments: suppressors and sights",
+  "summary": "A suppressor delays police response; a proper sight enables first-person aiming.",
+  "body": "- **Suppressors** are affordable right after the tutorial. Reported gunshots bring police, and heavy fire near a gang hideout brings them faster, so quiet shots buy looting time.\n- **Sights:** with an optic fitted, clicking the right stick while aiming switches to a first-person view. Plain iron sights do not allow this. A red dot is a good first optic for a favourite gun.\n- Only owned weapons can be modified; unique variants keep fixed parts.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Weapons",
+  "title": "Shooting ranges",
+  "summary": "Rodgers Ranch near Port Gellhorn has themed ranges; medals feed cheat unlocks and Focus.",
+  "body": "- **Rodgers Ranch & Shooting Range** near Port Gellhorn offers six themed ranges. A second range, Griffin Shooting Range in Balsero, is listed by one source.\n- Range challenges award weapons, colours and variants.\n- Range play helps the Focus stat.\n- Medal totals unlock ammo cheats after the story: 25 bronze-or-better, 25 silver-or-better and 25 gold medals for the three ammo cheats.",
+  "confidence": "medium",
+  "sources": [
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Leonida overview",
+  "summary": "The state of Leonida has six headline regions spread across five counties.",
+  "body": "Leonida is Rockstar's take on Florida. Rockstar highlights six regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park.\n\nGTABase's location guide places them in five counties:\n- **Vice-Dale** (south-east): Vice City.\n- **Leonard** (north-east): Waning Sands.\n- **Kelly** (west): Port Gellhorn, Ambrosia, Lake Leonida.\n- **Mariana** (south): Grassrivers, Leonida Keys.\n- **Lummox** (north): Mount Kalaga.\n\nThe map is far larger than previous games; no official size is published.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Vice City",
+  "summary": "The state's main city: beaches, a huge port, an airport and dense neighbourhoods.",
+  "body": "Vice City is the Miami-style heart of the map and the seat of Vice-Dale County.\n\n- **Ocean Beach:** pastel art deco hotels and white sand.\n- **Little Cuba:** bakeries and street life; the fence Yasmani works here.\n- **Tisha-Wocka flea market:** known for knock-off goods.\n- **VC Port:** a major cruise terminal.\n- **Vice City International Airport** and a metro station with an interior.\n\nBuses and trains make getting around easier here than in the rest of the state.",
+  "confidence": "high",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Vice City districts",
+  "summary": "Named districts include Stockyard, Hamlet, Belville, Rockridge, Little Cuba, Downtown, Southside and Washington Beach.",
+  "body": "District names that appear in at least one post-launch source:\n\n- **Seen in two sources:** Ocean Beach, Little Cuba, Stockyard, Hamlet, Belville, Rockridge, Washington Beach.\n- **GTABase only:** Catalan Key, Crosstown, Dalton Island, Ekanfinaka, Leaf Links, Little Haiti, Tequesta Retreat, Venetian Islands, Vice Beach, Gloriana Key.\n- **Gun-store listings only:** Balsero, Salton, La Perle, Downtown, Southside, Tequesta.\n\nNo official labelled district map was found, so boundaries are not described.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Leonida Keys and Key Lento",
+  "summary": "Island chain in the south where the story begins; Key Lento is Jason's home town.",
+  "body": "The Keys are a relaxed tropical archipelago in Mariana County, and the game's starting area.\n\n- **Key Lento:** Jason's house, a main strip, an Ammu-Nation, Coastal Auto Care, and the Rusty Anchor and Cheeky Mutineer bars, both with full interiors.\n- Early side content here: treasure diving, fishing and requests from neighbour Shirley.\n- A military base sits toward the southern end of the chain.\n- Driving back from Vice City later takes roughly ten minutes, so finish local tasks before moving on.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Grassrivers",
+  "summary": "Everglades-style wetlands with alligators and mangroves; airboat country.",
+  "body": "Grassrivers is the swamp region in Mariana County, modelled on the Everglades. Expect mangroves, alligators and other dangerous wildlife, with airboats the natural way to travel. Early optional jobs for Brian and Donnie send you into the swamp to recover lost cargo. Specific named settlements inside the region were not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Port Gellhorn",
+  "summary": "Run-down Gulf coast town in Kelly County; home to Moses, a salvage shop and a shooting range.",
+  "body": "Port Gellhorn is a faded tourist town on the western coast, full of cheap motels, closed attractions and empty strip malls.\n\n- **Moses's shop** for untracked stolen vehicles.\n- **Gellhorn Outfitters** and **Pawn & Gun** gun stores.\n- **Rodgers Ranch & Shooting Range** nearby.\n- **Thrillbilly Mud Club** races are linked to this part of the story in Chapter 2.\n- Chapter 2 opens up robbery targets across Kelly County.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Ambrosia",
+  "summary": "Industrial town built around the Allied Crystal sugar refinery, with a local biker gang.",
+  "body": "Ambrosia sits inland in Kelly County. The Allied Crystal sugar refinery dominates the town and employs much of it, and a biker gang has a strong presence. Lake Leonida, the large central lake, is nearby, with One-Eyed Willie's off-road mod shop on the lake listed as Ultimate Edition content.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Mount Kalaga National Park",
+  "summary": "Forested northern park for hunting, fishing, kayaking and off-road racing.",
+  "body": "Mount Kalaga covers the rugged north in Lummox County: forests, canyons and rivers.\n\n- Activities: fishing, kayaking, hunting and dirt racing.\n- Wildlife includes deer, cougars and foxes.\n- Bret Vogel's hunting contracts take place around here from Chapter 2.\n- Rusty Willis Jr. Hunting Supplies is the listed gun store for the county.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.rockstargames.com/VI",
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Other named places",
+  "summary": "Watson Bay, Capri, Waning Sands, Yorktown and Lake Leonida.",
+  "body": "- **Watson Bay** (Mariana County): Paradise Garage and the Guns Aplenty! store.\n- **Capri:** an antiques store and the Woodhatch gun store.\n- **Waning Sands:** the one confirmed place in Leonard County, known from road signs.\n- **Yorktown:** north-west, no detail confirmed.\n- **Lake Leonida:** the big central lake.\n\nA fully explorable zoo, an amphitheatre and underwater areas with collectibles also exist, but their exact regions were not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map-locations/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cars-known-locations-unlocks/",
+   "https://www.gtabase.com/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Locations",
+  "title": "Getting around Leonida",
+  "summary": "No free map warp: use RydeMe, public transport or character switching.",
+  "body": "- **RydeMe:** unlock the app, set a destination and call a car. Paying an extra $100 skips the ride. It is costly early on.\n- **Public transport:** buses and trains run to timetables; a rail line spans the state, and service is best in Vice City.\n- **Character switch:** the cheapest shortcut. The character you are not controlling usually waits near the current safehouse.\n- **Scooter Bros** delivers a registered personal vehicle to you.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Store robberies",
+  "summary": "Any shop can be robbed; check take and security on the map, and bring your partner for medium or high security.",
+  "body": "- Hover a shop on the map to see its expected take and security level.\n- Low security is fine solo; medium and high are easier as a pair. Invite your partner with Triangle or Y on the map icon.\n- Enter through a back door with the snap gun to avoid tripping the alarm.\n- Destroy CCTV footage in the back room.\n- Two characters carry more bags, and one can control the room while the other loots.\n- In the starting area every shop except the bank is low security.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Safes, dye packs and stash bags",
+  "summary": "Safe codes are hidden nearby; bank cash can hide dye packs until Chapter 3.",
+  "body": "- Safes sit in locked back rooms. Codes are randomised but written down somewhere close; Focus highlights the note.\n- Some safes can be picked with the right tool, others need sticky bombs. Blowing a safe reduces the payout.\n- Bank and loan-store cash may contain exploding dye packs. A jammer arrives in Chapter 3, so leave those targets until then.\n- Each character carries two stash bags. Car trunks hold several, vans and trucks up to eight, motorcycles none.\n- Hand bags to your partner with D-pad right, then Circle or B.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Fences",
+  "summary": "Loot is sold by type: jewelry and marked bills to Yasmani, narcotics to Tyrone.",
+  "body": "Stolen goods fall into three groups: narcotics, jewelry and marked bills.\n\n- **Yasmani** in Little Cuba gives good rates for jewelry and marked bills.\n- **Tyrone** buys narcotics.\n- Pawn shops act as fences too.\n- Selling to the same fence over time unlocks paid pick-ups and better cuts on certain goods, and fences can sell leads on bigger scores.\n- Your partner can deliver the bags while you shake the police; the money arrives after a short delay.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Illegal Operations",
+  "summary": "Raid criminal sites for cash, drugs and sometimes a unique weapon.",
+  "body": "Illegal Operations are gang-run sites scattered across the map.\n\n- Clearing one yields cash or drugs, and because the victims are criminals it tends not to start a police chase unless shots get reported.\n- Early loot goes to Brian, Donnie or Bunk, whoever is available.\n- A Chapter 1 example is the Three Sheets liquor store, which hides an animal-trafficking setup.\n- Named sites such as Brooks Boatworks and La Perle Trap House hold unique weapons.\n- A suppressor helps avoid police and reinforcements.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Wanted system",
+  "summary": "Up to six stars, and only if the crime is witnessed, reported or trips an alarm.",
+  "body": "- Police come only when someone sees or reports a crime, or an alarm goes off. Leave unseen and no stars appear.\n- Being identified gives a star rating that climbs with the length and violence of the chase, up to six stars.\n- Icons under the stars show what police know: CCTV footage, that you are a couple, your clothing, your description, your weapon and your vehicle.\n- Police are not automatically shown on the radar; Focus reveals them.",
+  "confidence": "high",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Losing the police",
+  "summary": "Remove each thing police know about you: face, outfit, weapon, vehicle, footage and partner.",
+  "body": "Work through the heat icons one by one:\n\n- **Face:** wear a hat and bandana during the crime, then take them off.\n- **Outfit:** change into spare clothes from your trunk or a shop.\n- **Weapon:** holster pistols; stow or drop long guns.\n- **Vehicle:** abandon it or swap.\n- **CCTV:** destroy the recording on site.\n- **Partner:** split up from Jason or Lucia.\n\nShooting one or two tyres spins out pursuers, and helicopters pull back after taking enough hits.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Hot Areas",
+  "summary": "Places where you committed crimes stay hot, and officers there remember you.",
+  "body": "After a crime the surrounding zone becomes a Hot Area. Officers linger and your wanted status there persists for a while. If you go back, arrive in a different vehicle and change your look with a hat or new clothes so you are not recognised. Guides compare it to the bounty regions in Red Dead Redemption 2.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Criminal Profile",
+  "summary": "Each lead has a profile from Professional to Irredeemable, driven mostly by how much you kill.",
+  "body": "Levels: **Professional**, **Hardened**, **Violent**, **Psycho**, **Irredeemable**.\n\n- Jason and Lucia are tracked separately.\n- It reflects killing, plus treatment of bystanders and animals. Hunting does not count against you.\n- It changes how you earn Focus, how hard police respond, and can affect which optional missions open.\n- At Psycho you can no longer surrender.\n- The first four levels shift with behaviour. Irredeemable is permanent.\n- View it in the Jason & Lucia map tab or by holding right on the D-pad.",
+  "confidence": "high",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.dexerto.com/gta/gta-6-best-guides-for-launch-3429247"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Relationship between Jason and Lucia",
+  "summary": "A four-step relationship meter moves with how you treat your partner in free play.",
+  "body": "Red Bull lists four levels: Running on Empty, Partners in Crime, Crazy in Love and Hot Together.\n\n- **Raises it:** greetings, small gifts, buying ammo or snacks, holding hands, shared activities, successful joint robberies, paying into shared savings.\n- **Lowers it:** failing joint missions, ignoring calls and texts, leaving your partner behind, long gaps apart.\n- A heart icon appears when your partner likes something.\n- Check it by holding right on the D-pad.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Switching and working as a pair",
+  "summary": "Hold D-pad right and press R1 or RB to switch; your partner can drive, shoot or carry loot.",
+  "body": "- Switching unlocks after the early missions. Some missions lock or force a character.\n- Nearby switches are almost instant; distant ones move the camera across the map.\n- In chases one drives while the other shoots, and you can give short orders.\n- When together, activity and workout gains apply to both.\n- The character you are not controlling behaves according to their own Criminal Profile.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Strangers and Freaks and optional missions",
+  "summary": "Optional strands unlock by chapter; two Chapter 3 missions are time-sensitive.",
+  "body": "- Strands open across Chapters 1 to 4, from Kirk and Kenton early to Pilot Pete's airdrops late.\n- A trophy needs eight strands completed.\n- GTABase flags **Race Against Yago** and **Pick Up Shayna** in Chapter 3 as time-sensitive and missable.\n- Chapter 1 errands for Lucia vanish once she joins.\n- One-off events in Chapter 2 include a UFO encounter in Kelly County.\n\nBeebom's live coverage puts the main story at 90 missions over five chapters.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://beebom.com/gta-6-live-updates/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Hunting, fishing and diving",
+  "summary": "Bret Vogel runs 15 hunting contracts; Kenton runs dive sites; fishing is available from the start.",
+  "body": "- **Hunting:** Bret Vogel offers contracts near Mount Kalaga from Chapter 2, 15 in total. Starting them gives you a unique sniper rifle. Hunting does not hurt your Criminal Profile.\n- **Diving:** Kenton's treasure dives open in Chapter 1 and are Jason-only.\n- **Fishing:** available around the Keys early on and counts toward Focus. Catching 100 fish is one of the cheat unlock conditions.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Races and stunts",
+  "summary": "Street racing with Yago, off-road events at Thrillbilly Mud Club, plus stunt jumps.",
+  "body": "- **Street racing:** Yago's strand begins in Chapter 3.\n- **Thrillbilly Mud Club:** off-road races tied to Billy, from Chapter 2.\n- **Boone Speedway** and **Gellhorn** are named as race venues in a cheat unlock requirement.\n- **Stunts:** Papa Audacity's strand in Chapter 3, and stunt jumps count toward a cheat unlock.\n\nPayouts for races were not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Leisure activities",
+  "summary": "Pool, golf, minigolf, clubbing, skydiving, scuba, meditation and workouts.",
+  "body": "Confirmed in post-launch guides: pool, golf putting, minigolf, fishing, scuba diving, clubbing, skydiving, meditation and gym workouts.\n\n- Calm activities such as pool, fishing and meditation help Focus.\n- Doing them with your partner raises the relationship.\n- Bars in Key Lento have full interiors, and you can drink with Cal at the Rusty Anchor.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Phone apps",
+  "summary": "WAiNK scans cars, Scooter Bros delivers yours, RydeMe is the taxi, WhatUp is messaging.",
+  "body": "Press up on the D-pad for the phone.\n\n- **WAiNK:** hold up to scan vehicles for security, value and registration cost.\n- **Scooter Bros:** brings a registered vehicle to you.\n- **RydeMe:** paid rides with a skip option.\n- **WhatUp:** calls and texts; ignoring your partner there hurts the relationship.\n- **Fitness app:** shows workout rings.\n- Banking is done at ATMs, not through the phone.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Challenges and collectibles",
+  "summary": "The Progress menu tracks challenge sets and collectibles that unlock cheats.",
+  "body": "Challenge sets named in cheat requirements: Survival, Combat, Fitness, Shopping, Exploration, Vehicle, Sports and Criminal.\n\nCollectibles mentioned in the same list:\n- Watches (at least 20).\n- Vice City Flamingos cards (24).\n- Cocaine flamingos to destroy (at least 50).\n- Space debris to scan with WAiNK.\n- Girlypop vehicles (16).\n\nLocations were not confirmed. Dexerto hosts an interactive map.",
+  "confidence": "low",
+  "sources": [
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/gta/gta-6-best-guides-for-launch-3429247"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Activities",
+  "title": "Businesses and property",
+  "summary": "No buyable businesses were confirmed; safehouses come from the story and garages are bought.",
+  "body": "Sources checked did not describe a purchasable business system at launch. What is confirmed:\n\n- Safehouses unlock through story progress and cannot be bought.\n- Garages are the property you buy.\n- The game is single-player only for now, with no online mode at launch.\n\nTreat any guide describing business income as unverified.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.dexerto.com/gta/gta-6-best-guides-for-launch-3429247"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Protect your cash first",
+  "summary": "Carried cash is lost on death or arrest; hide it under Jason's floorboards, then bank it.",
+  "body": "- Until the mission **Buck Me**, about one to two hours in, you have no bank account.\n- Before that, use the loose floorboards in Jason's bedroom as a stash.\n- Afterwards, deposit at ATMs into the shared account.\n- Dying or being arrested costs you carried cash and carried stash bags. Bags left in a vehicle may survive unless it is impounded.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Early: raid Illegal Operations",
+  "summary": "The best early earner; loot sells to Brian, Donnie or Bunk.",
+  "body": "SVG rates Illegal Operation raids as the most profitable early method.\n\n- The Three Sheets liquor store in Chapter 1 is an easy target with a four-figure payout.\n- A couple of Kingfisher sites sit in remoter parts of Key Lento.\n- Use a suppressor so gunfire is not reported.\n- Sell the cash or drugs to whichever of Brian, Donnie or Bunk is available.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Early: low-security shop robberies",
+  "summary": "Starting-area shops are all low security apart from the bank.",
+  "body": "- Pick targets by the take shown on the map.\n- Go in the back way with the snap gun, find the safe code with Focus and wipe the CCTV.\n- Leave banks and loan stores until you have the dye pack jammer in Chapter 3.\n- Use a van or truck so you can carry more stash bags.\n- Rob at night when streets are quiet.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Early: selling stolen cars",
+  "summary": "Small, quick money from Pay 'n' Spray; scan with WAiNK to pick the valuable ones.",
+  "body": "- Scan parked cars with WAiNK to compare sale values and security.\n- Sell at Pay 'n' Spray early. Later, Moses buys vehicles in Port Gellhorn.\n- Avoid damage, which cuts the price.\n- Cars with advanced trackers draw police if moved far.\n\nReliable payout figures were not found.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Early: treasure diving with Kenton",
+  "summary": "Dive missions unlocked through Brian; fun and reasonably paid.",
+  "body": "Brian introduces Jason to Kenton, owner of Island Dreams, which opens treasure-hunting dives around the Keys. They are Jason-only and available in Chapter 1. SVG describes them as enjoyable and decently paid; no exact figures were confirmed. GTABase lists his dive sites among the Chapter 1 optional strands.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Mid game: Kelly and Mariana County robberies",
+  "summary": "Chapter 2 opens at least ten robbery targets, some worth five figures.",
+  "body": "Once Chapter 2 begins, at least ten robbery opportunities appear across Kelly County and Mariana County. Some pay five-figure hauls and include extra items. Optional Chapter 2 jobs listed by GTABase include hits on Avery Pawn and Kingpin Bowling. Bring your partner for medium and high security sites.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.svg.com/2321868/how-make-money-fast-gta-6-explained/",
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Later: Yasmani's jobs and better fence rates",
+  "summary": "From Chapter 3, Yasmani offers ATM, payday-loan and vault robberies, and the dye pack jammer opens banks.",
+  "body": "- Yasmani hands out ATM, payday-loan and vault jobs starting in Chapter 3, plus a security van tip in Chapter 4.\n- The dye pack jammer arrives in Chapter 3, making bank and loan-store cash safe to take.\n- Keep selling to the same fences to unlock better cuts and paid pick-ups.\n- Randy's rare car thefts and Pilot Pete's Chapter 4 airdrop runs add further income.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/side-missions/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/gta-6/characters/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "What to spend on",
+  "summary": "Do not hoard: buy a suppressor, useful weapons, vehicle upgrades and a garage.",
+  "body": "Red Bull's advice is not to grind every dollar early.\n\n- First purchase: a suppressor at Ammu-Nation.\n- Next: a reliable gun with an optic, and vehicle mods.\n- After leaving Key Lento: a garage.\n- Ammo is limited and not cheap, so aim carefully.\n- Some missions require a set amount of cash, so keep a reserve in the bank.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Money",
+  "title": "Post-story money cheat",
+  "summary": "A $250,000 cheat exists but only works after the story and blocks saving and trophies.",
+  "body": "After finishing the main story, the money cheat adds $250,000 each time. Using any cheat turns off trophies or achievements and saving for that session, so it suits a sandbox save, not a main playthrough. See the Cheats entries for the input.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "How cheats work",
+  "summary": "61 cheats, entered on the phone with the D-pad; usable only after finishing the story.",
+  "body": "- **Enter:** press D-pad up for the phone, hold L1 (PS5) or LB (Xbox), press R1 or RB, then input the D-pad sequence.\n- **Platforms:** the D-pad sequences are the same on PS5 and Xbox Series X|S.\n- **Unlock:** all cheats stay locked until the story is finished. Most also need a specific challenge, listed under Progress > Cheats. A locked cheat does nothing.\n- **Cost:** using one disables trophies or achievements and saving until you quit.\n- GTABase counts 61: 10 player, 11 combat, 21 vehicle, 3 environment, 16 screen filters.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/",
+   "https://beebom.com/gta-6-live-updates/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Player cheats (two sources agree)",
+  "summary": "$250,000, Raise Heat, Raise Wanted, Unlimited Focus, Body Armor, Drunk.",
+  "body": "PS5 and Xbox, D-pad inputs.\n\n| Cheat | Code | Unlock |\n|---|---|---|\n| $250,000 | Up, Right, Down, Left, Up, Left, Down, Right | Finish story |\n| Raise Heat Level | Left, Down, Right, Down, Up, Down, Up | Lose 3 stars 25 times |\n| Raise Wanted Level | Left, Down, Right, Down, Up, Right, Up | Lose 3 stars 50 times |\n| Unlimited Focus | Down, Up, Up, Down, Up, Down, Up, Down, Up, Right | Finish story |\n| Body Armor | Down, Up, Left, Up, Up, Up, Up, Up, Down, Down | 100 workouts |\n| Drunk | Up, Left, Right, Up, Up, Left, Right, Up, Left, Right | Spend $2,500 on alcohol |\n\nDexerto lists different inputs for Raise Wanted and Unlimited Focus.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Ammo cheats (three sources agree)",
+  "summary": "Max Ammo, Infinite Ammo and No Reload, unlocked by shooting range medals.",
+  "body": "PS5 and Xbox, D-pad inputs.\n\n| Cheat | Code | Unlock |\n|---|---|---|\n| Max Ammo | Down, Up, Right, Down, Left, Left, Up, Up, Down, Left | 25 bronze or better range medals |\n| Infinite Ammo | Down, Up, Right, Down, Left, Left, Up, Down, Down, Down | 25 silver or better range medals |\n| No Reload | Down, Up, Right, Down, Left, Left, Up, Down, Down, Up | 25 gold range medals |",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Force and explosive cheats (two sources agree)",
+  "summary": "Attack Force, Exploding Balls and Vehicle Force.",
+  "body": "PS5 and Xbox, D-pad inputs.\n\n| Cheat | Code | Effect | Unlock |\n|---|---|---|---|\n| Attack Force | Down, Up, Left, Left, Right, Down, Down, Up, Down | Hits launch targets | Finish story |\n| Exploding Balls | Down, Up, Left, Left, Right, Down, Down, Up, Right | Sports balls explode | 20 enemies hit with explosives |\n| Vehicle Force | Down, Up, Left, Left, Right, Down, Left, Up, Down | Collisions launch targets | 25 vehicle kills |\n\nAttack Force and Unlimited Focus cannot be active together.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Vehicle spawn cheats (two or more sources agree)",
+  "summary": "Maibatsu Boomazoom, MTL Pumper and HVY Bulldozer.",
+  "body": "PS5 and Xbox, D-pad inputs.\n\n| Vehicle | Code | Unlock |\n|---|---|---|\n| Maibatsu Boomazoom | Left, Up, Right, Down, Left, Left, Up, Left | 5 Shopping challenges |\n| MTL Pumper | Left, Up, Right, Down, Left, Right, Right, Up | Discover it in the Progress menu |\n| HVY Bulldozer | Left, Up, Right, Down, Left, Right, Right, Down | Discover it in the Progress menu |",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Weather and filter cheats (two sources agree)",
+  "summary": "Cycle Weather, Cataclysm, Dollhouse and Faded Glory.",
+  "body": "PS5 and Xbox, D-pad inputs.\n\n| Cheat | Code | Unlock |\n|---|---|---|\n| Cycle Weather | Down, Right, Up, Down, Right, Up, Right | Finish story |\n| Cataclysm (smoke filter) | Down, Down, Up, Right, Right, Up, Left, Left, Right, Right | Discover Martha's Vamos |\n| Dollhouse (vivid filter) | Down, Down, Up, Right, Right, Up, Left, Left, Down, Right | 8 hours with partner |\n| Faded Glory (CRT filter) | Down, Down, Up, Right, Right, Up, Left, Left, Left, Right | Rob 50 stores with partner |",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-cheat-codes",
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "More player and combat cheats (single source)",
+  "summary": "GTABase-only inputs for No Fall Damage, Parachute, Repair Vehicle, Unlimited Nitrous, All Explosive Weapons, Hauners H-AT.",
+  "body": "Single source (GTABase); verify in game.\n\n| Cheat | Code | Unlock |\n|---|---|---|\n| No Fall Damage | Down, Up, Up, Up, Up, Up, Up, Up, Down | Survive a 40 ft fall 20 times |\n| Parachute | Right, Up, Left, Up, Right, Up, Left, Up, Right | 50 skydives or BASE jumps |\n| Repair Vehicle | Right, Down, Down, Right, Down, Right, Right, Down | Win 10 races at each named venue |\n| Unlimited Nitrous | Right, Down, Down, Right, Down, Right, Right, Left | 50 stunt jumps |\n| All Explosive Weapons | Right, Up, Left, Up, Right, Up, Left, Up, Left | Throw 100 grenades |\n| Hauners H-AT | Right, Up, Left, Up, Right, Up, Left, Up, Up | Blow up 100 vehicles |",
+  "confidence": "low",
+  "sources": [
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "More vehicle spawn cheats (single source)",
+  "summary": "GTABase-only inputs for the Rhino Tank, P-996 Lazer, Thrax, Emerus, Banshee, Sanchez and Sea Sparrow.",
+  "body": "Single source (GTABase); verify in game. All begin Left, Up, Right, Down, Left, then:\n\n| Vehicle | Last three inputs | Unlock |\n|---|---|---|\n| Hauners Rhino Tank | Right, Left, Up | All Survival challenges |\n| Hauners P-996 Lazer | Up, Up, Down | All challenges |\n| Truffade Thrax | Right, Up, Up | All Shopping challenges |\n| Progen Emerus | Right, Up, Right | All Vehicle challenges |\n| Bravado Banshee | Right, Up, Left | All Combat challenges |\n| Maibatsu Sanchez | Left, Right, Up | 5 Criminal challenges |\n| Nagasaki Sea Sparrow | Up, Up, Right | 5 Exploration challenges |\n| Tuff BMX | Left, Up, Right | 5 Fitness challenges |",
+  "confidence": "low",
+  "sources": [
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.dexerto.com/wikis/gta-6/cheat-codes/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Cheats",
+  "title": "Time cheats (single source)",
+  "summary": "Move Time Forward and Pause Time of Day, unlocked by finding Watches.",
+  "body": "Single source (GTABase); verify in game.\n\n| Cheat | Code | Unlock |\n|---|---|---|\n| Move Time Forward | Down, Right, Up, Down, Right, Up, Up | Find 10 Watches |\n| Pause Time of Day | Down, Right, Up, Down, Right, Up, Left | Find 20 Watches |\n\nBoth share their first six inputs with Cycle Weather, which two sources confirm.",
+  "confidence": "low",
+  "sources": [
+   "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Stash your cash from the first hour",
+  "summary": "Use the floorboards in Jason's bedroom until the mission Buck Me gives you a bank account.",
+  "body": "Everything you earn early sits in your pocket and is lost if you die or get arrested. Interact with the loose floorboards in Jason's bedroom to hide money, and drop cash there whenever you pass. The bank account arrives with **Buck Me**, one to two hours in; after that, use ATMs.",
+  "confidence": "high",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Buy a suppressor first",
+  "summary": "Cheap at the Key Lento Ammu-Nation right after the tutorial, and it keeps police away.",
+  "body": "Gunshots that get reported bring police, and loud fights near gang sites bring them quickly along with reinforcements. A suppressor is affordable straight after the tutorial and makes early Illegal Operation raids far safer. Add a red dot sight once you settle on a gun; an optic also enables first-person aiming with a right-stick click.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Clear Key Lento before moving on",
+  "summary": "Do the local diving, fishing and neighbour tasks early; the drive back later is about ten minutes.",
+  "body": "The opening area covers roughly the first fifth of the story. Explore the main strip and both bars, try the treasure dives and fishing, and help Shirley next door. Once the story moves to the mainland, returning is a long drive, and there is no free fast travel.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Do Lucia's Chapter 1 errands",
+  "summary": "Optional tasks before Lucia arrives give the relationship a head start and then disappear.",
+  "body": "Before Lucia joins, a set of optional chores is available: tidy Jason's house, fix up the Ganado, get a haircut, buy her a necklace, roses and clothes, and stock the fridge. They vanish once she arrives. Missing them only costs a small early relationship boost, so they are worthwhile but not critical.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.gtabase.com/gta-6/side-missions/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Learn Focus and the map colours",
+  "summary": "Click both sticks for Focus; white doors open, red doors are alarmed, dark blue buildings have interiors.",
+  "body": "- **Focus:** click L3 and R3. Enemies show red, interactable items yellow, cash green. Outside combat it has no time limit.\n- Use it to spot enemies through walls, safe-code notes, animal tracks and valuables in trunks.\n- **Doors:** white can be entered, red will set off an alarm.\n- **World map:** dark blue buildings have an entrance or interior; light blue ones are scenery.\n- **Minimap:** a white line marks the way in.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Use the clock",
+  "summary": "Days are long; sleep at Jason's house to pick a time, and rob at night.",
+  "body": "The day-night cycle is much longer than in older GTA games. Check the time on the phone with D-pad up. Some shops shut at night and some missions run only at certain hours. Sleeping at Jason's house lets you choose a new time of day, and quieter night streets make robberies easier. Manual saves are supported.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://beebom.com/gta-6-live-updates/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Controller settings worth checking",
+  "summary": "Default scheme puts sprint on L3; Classic suits GTA veterans. Dexerto suggests lower aim sensitivity than look sensitivity.",
+  "body": "- The **Default** control scheme maps sprint to L3. A **Classic** scheme exists for long-time players.\n- Dexerto's suggested values: look sensitivity 8 horizontal and 7 vertical, aim sensitivity 5 and 5, look acceleration 6, aim acceleration 4.\n- On PS5 it suggests turning adaptive trigger resistance and vibration off and setting both stick deadzones to 2.\n\nThese are one outlet's preferences, not tested by a second source; adjust to taste.",
+  "confidence": "low",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Getting started",
+  "title": "Register a car and plan a garage",
+  "summary": "Register one dependable car at Pay 'n' Spray early and buy a garage after leaving Key Lento.",
+  "body": "A registered car can be modified and delivered through Scooter Bros, so pick something practical and pay the fee; rough cars are cheap to register. Keep a spare outfit in the trunk for escaping police. After you leave Key Lento, buy a garage for free storage, loadout access and a loot drop-off.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "How progression works",
+  "summary": "No skill tree: three trained stats per character plus a behaviour-based Criminal Profile.",
+  "body": "There is no XP or perk tree. Each of Jason and Lucia has:\n\n- **Strength**, which sets maximum health.\n- **Cardio**, which sets maximum stamina.\n- **Focus**, which sets how long slow-motion aiming lasts.\n\nRed Bull lists four levels for Strength and Cardio. On top of that, the Criminal Profile shapes how Focus refills. Stats are viewed in the Jason & Lucia menu. Outlets label the stats slightly differently (Health and Stamina in one guide), but describe the same system.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Strength (health)",
+  "summary": "Lift weights to raise max health; gains fade if you stop.",
+  "body": "- Train with the weights outside Jason's house early, or at a gym later.\n- The minigame uses both triggers: squeeze quickly, release slowly, and finish the set before stamina runs out.\n- Which exercise you pick does not change the result.\n- Stop when the fitness ring closes, then have a protein bar or shake to lock in the gain.\n- The workout window resets about once per in-game day.\n- Strength drops again if you neglect it.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Cardio (stamina)",
+  "summary": "Treadmills and exercise bikes are fastest; running, cycling, swimming and paddling also count.",
+  "body": "- Outdoor exercise works but takes a long time to close the fitness ring.\n- A gym membership gives treadmills and stationary bikes, where one session is usually enough. Keep the cursor in the marked zone.\n- There is no gym in the starting area.\n- Like Strength, Cardio decays without regular training.\n- A trophy exists for maxing both gym stats on both characters.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Focus stat",
+  "summary": "Calm activities and playing to your Criminal Profile extend Focus.",
+  "body": "- Activities credited with raising Focus: shooting ranges, pool, golf putting, fishing and meditation.\n- Red Bull's beginner guide says Focus gains are permanent, unlike the gym stats.\n- Its abilities guide adds that some players see Focus grow mainly from acting in line with their Criminal Profile, with minigames giving little.\n- The meter refills from Focus-marked food and drink.\n\nThe exact growth rules are not settled between sources.",
+  "confidence": "low",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://beebom.com/gta-6-tips-and-tricks/amp/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Daily routine and temporary buffs",
+  "summary": "Sleeping, eating and showering give short buffs to health, stamina and Focus.",
+  "body": "- Buff icons: pink heart for health, blue lightning for stamina, purple eye for Focus.\n- They last for the session or until you die.\n- A simple loop: sleep at night, train in the morning, eat, shower.\n- Feeding Jason's pet snake Dolores early gives a small Focus buff.\n- Check each new safehouse for the activities it offers.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/us-en/gta-6-beginners-guide"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Quiet build: Professional or Hardened",
+  "summary": "Stealth and non-lethal play earns Focus from takedowns and considerate actions.",
+  "body": "For players who prefer stealth and clean robberies:\n\n- Keep kills low and avoid harming bystanders to hold a Professional or Hardened profile.\n- Focus is rewarded for non-lethal takedowns and thoughtful actions.\n- In Focus, yellow weak points disable without killing; limb and joint hits injure, head and heart hits kill.\n- Pair it with a suppressor, the snap gun and a disguise.\n- Police respond less aggressively at these levels.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Loud build: Violent or Psycho",
+  "summary": "Aggressive play earns Focus from headshots but draws harsher police response.",
+  "body": "For players who favour open combat:\n\n- Violent and Psycho profiles reward headshots with Focus.\n- Invest in Strength for a bigger health bar and carry an optic-equipped rifle.\n- At Psycho you can no longer surrender to police.\n- Staying at Psycho too long tips into **Irredeemable**, which is permanent and gives no passive Focus bonus, and may badly damage the relationship. Ease off before that if you want to keep options open.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dexerto.com/wikis/gta-6/criminal-profile-system/",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Character build",
+  "title": "Building both characters together",
+  "summary": "Train and play as a pair so gains are shared.",
+  "body": "- Joint gym sessions train both characters regardless of who you control.\n- Activity and Criminal Profile gains from shared robberies and side operations apply to both.\n- Each character still has a separate profile, so one played violently and one played cleanly will diverge.\n- Unique weapons unlock for both, but each keeps their own modifications and equipped choices.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork",
+   "https://www.redbull.com/us-en/gta-6-beginners-guide",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-weapons-locations-unlocks/"
+  ]
+ }
+]

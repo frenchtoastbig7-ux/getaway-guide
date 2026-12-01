@@ -1,0 +1,399 @@
+package com.sovereignedge.pocketguide.data
+
+import android.content.ContentValues
+import android.content.Context
+import android.database.Cursor
+import android.database.sqlite.SQLiteDatabase
+import android.database.sqlite.SQLiteOpenHelper
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.conflate
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onSubscription
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.withContext
+
+/**
+ * What a guide page is about. Everything except [REFERENCE] happens somewhere, so it carries a region and can be
+ * ticked off; [MISSION] rows are also kept in story order, which is how the app knows where the player is.
+ */
+enum class Kind(val label: String, val blurb: String) {
+    MISSION("Story", "Missions in play order"),
+    LOOT("Loot", "Weapons, cash stashes and gear to pick up"),
+    EASTER_EGG("Easter eggs", "Secrets, references and oddities"),
+    COLLECTIBLE("Collectibles", "Everything that counts toward completion"),
+    ACTIVITY("Activities", "Side jobs, races, hobbies and things to do"),
+    REFERENCE("Reference", "Characters, vehicles, weapons and more");
+
+    val checkable: Boolean get() = this != REFERENCE
+
+    companion object {
+        /** The topics offered when a region is tapped on the map. */
+        val REGIONAL = listOf(MISSION, LOOT, EASTER_EGG, COLLECTIBLE, ACTIVITY)
+    }
+}
+
+/**
+ * One guide page: a mission, a collectible or a reference article. [body] is Markdown, empty until written.
+ * Pages are shared by every playthrough; only [doneAt] belongs to the playthrough the row was read for.
+ */
+data class Entry(
+    val id: Long,
+    val kind: Kind,
+    /** One of [Regions], or empty when it isn't tied to a place. */
+    val region: String,
+    val category: String,
+    val title: String,
+    val summary: String,
+    val body: String,
+    val sort: Int,
+    /** When this was ticked off in the playthrough it was read for, or 0. */
+    val doneAt: Long = 0,
+    /** Where the text came from: the built-in guide, the player, or an AI draft. */
+    val source: Source = Source.PACK,
+) {
+    val done: Boolean get() = doneAt != 0L
+}
+
+/**
+ * Who wrote an entry. Updates to the built-in guide replace [PACK] rows only, so anything the player wrote or had an
+ * AI draft is never overwritten by an app update.
+ */
+enum class Source { PACK, USER, AI }
+
+/** A pin on the map. [x] and [y] are fractions of the map's width and height, so they survive a new image of the same map. */
+data class Marker(
+    val id: Long,
+    val category: String,
+    val title: String,
+    val note: String,
+    val x: Float,
+    val y: Float,
+    val doneAt: Long = 0,
+) {
+    val done: Boolean get() = doneAt != 0L
+}
+
+/** One run through the game: how the player wants to play it, and (through the progress table) how far they are. */
+data class Playthrough(
+    val id: Long,
+    val name: String,
+    /** How they want to play, e.g. "Story first" or their own words. */
+    val style: String,
+    /** The character build they are aiming for, in their own words. */
+    val build: String,
+    /** Free-form "where I am right now" note. */
+    val notes: String,
+    val created: Long,
+)
+
+/** A row on its way into the guide: from the built-in pack, typed by the player, or returned by an AI. */
+data class Draft(val category: String, val title: String, val summary: String, val region: String = "", val body: String = "")
+
+private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", null, 2) {
+    override fun onCreate(db: SQLiteDatabase) {
+        db.execSQL(
+            """CREATE TABLE entries (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                kind TEXT NOT NULL,
+                region TEXT NOT NULL DEFAULT '',
+                category TEXT NOT NULL,
+                title TEXT NOT NULL,
+                summary TEXT NOT NULL DEFAULT '',
+                body TEXT NOT NULL DEFAULT '',
+                sort INTEGER NOT NULL DEFAULT 0,
+                source TEXT NOT NULL DEFAULT 'PACK'
+            )""",
+        )
+        db.execSQL("CREATE INDEX entries_kind ON entries(kind, sort)")
+        db.execSQL(
+            """CREATE TABLE markers (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                category TEXT NOT NULL,
+                title TEXT NOT NULL,
+                note TEXT NOT NULL DEFAULT '',
+                x REAL NOT NULL,
+                y REAL NOT NULL
+            )""",
+        )
+        db.execSQL(
+            """CREATE TABLE playthroughs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                name TEXT NOT NULL,
+                style TEXT NOT NULL DEFAULT '',
+                build TEXT NOT NULL DEFAULT '',
+                notes TEXT NOT NULL DEFAULT '',
+                created INTEGER NOT NULL
+            )""",
+        )
+        // What has been ticked off, per playthrough. type is 'e' for an entry and 'm' for a map pin.
+        db.execSQL(
+            """CREATE TABLE progress (
+                playthrough_id INTEGER NOT NULL,
+                type TEXT NOT NULL,
+                item_id INTEGER NOT NULL,
+                at INTEGER NOT NULL,
+                PRIMARY KEY (playthrough_id, type, item_id)
+            )""",
+        )
+    }
+
+    override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
+        // v2: entries remember who wrote them. Everything in a v1 database was an AI draft.
+        if (oldVersion < 2) db.execSQL("ALTER TABLE entries ADD COLUMN source TEXT NOT NULL DEFAULT 'AI'")
+    }
+}
+
+/** Plain SQLite with Flows that re-query whenever anything is written (the same pattern as the other Pocket apps). */
+class Repo(context: Context) {
+    private val helper = GuideDb(context.applicationContext)
+    private val db get() = helper.writableDatabase
+    private val changes = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+
+    private fun changed() {
+        changes.tryEmit(Unit)
+    }
+
+    /**
+     * Re-runs [query] after every write. The first run is triggered from onSubscription, that is, once this collector
+     * is already listening, so a write that lands while the first query is running is not lost.
+     */
+    private fun <T> observe(query: () -> T): Flow<T> =
+        changes.onSubscription { emit(Unit) }.map { query() }.conflate().flowOn(Dispatchers.IO)
+
+    // ---------- Entries ----------
+
+    /** Entries of [kind] with their done state in [playthrough] (0 = no playthrough, nothing is done). */
+    fun entries(kind: Kind, playthrough: Long): Flow<List<Entry>> = observe { entriesNow(kind, playthrough) }
+    fun entry(id: Long, playthrough: Long): Flow<Entry?> = observe { queryEntries("e.id = ?", id.toString(), playthrough).firstOrNull() }
+    /** Everything that happens somewhere (all kinds but Reference), for the map's per-region counts and the story position. */
+    fun placed(playthrough: Long): Flow<List<Entry>> = observe { queryEntries("e.kind != ?", Kind.REFERENCE.name, playthrough) }
+    fun entryNow(id: Long): Entry? = queryEntries("e.id = ?", id.toString(), 0).firstOrNull()
+    fun entriesNow(kind: Kind, playthrough: Long = 0): List<Entry> = queryEntries("e.kind = ?", kind.name, playthrough)
+
+    private fun queryEntries(where: String, arg: String, playthrough: Long): List<Entry> =
+        db.rawQuery(
+            "SELECT e.*, COALESCE(p.at, 0) AS done_at FROM entries e " +
+                "LEFT JOIN progress p ON p.type = 'e' AND p.item_id = e.id AND p.playthrough_id = ? WHERE $where ORDER BY e.sort, e.id",
+            arrayOf(playthrough.toString(), arg),
+        ).use { c -> buildList { while (c.moveToNext()) add(c.toEntry()) } }
+
+    private fun Cursor.toEntry() = Entry(
+        id = getLong(getColumnIndexOrThrow("id")),
+        kind = Kind.valueOf(getString(getColumnIndexOrThrow("kind"))),
+        region = getString(getColumnIndexOrThrow("region")),
+        category = getString(getColumnIndexOrThrow("category")),
+        title = getString(getColumnIndexOrThrow("title")),
+        summary = getString(getColumnIndexOrThrow("summary")),
+        body = getString(getColumnIndexOrThrow("body")),
+        sort = getInt(getColumnIndexOrThrow("sort")),
+        doneAt = getLong(getColumnIndexOrThrow("done_at")),
+        source = runCatching { Source.valueOf(getString(getColumnIndexOrThrow("source"))) }.getOrDefault(Source.PACK),
+    )
+
+    /**
+     * Adds rows from the player or an AI, skipping any whose title is already present for [kind] so that adding twice
+     * never duplicates or overwrites what is there. Returns how many were new.
+     */
+    suspend fun addDrafts(kind: Kind, drafts: List<Draft>, source: Source = Source.AI): Int = withContext(Dispatchers.IO) {
+        val existing = entriesNow(kind)
+        val seen = existing.map { it.title.normalised() }.toMutableSet()
+        var sort = (existing.maxOfOrNull { it.sort } ?: 0) + 1
+        var added = 0
+        db.beginTransaction()
+        try {
+            for (draft in drafts) {
+                val title = draft.title.trim()
+                if (title.isEmpty() || !seen.add(title.normalised())) continue
+                db.insert("entries", null, draft.values(kind, source, sort++))
+                added++
+            }
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+        if (added > 0) changed()
+        added
+    }
+
+    /**
+     * Loads the built-in guide. Rows are matched by kind and title: new ones are added in the pack's order (which is
+     * the story order for missions), rows that still hold pack text are refreshed, and rows the player edited or had
+     * an AI rewrite are left alone. Ticks are untouched, so an app update never loses progress.
+     */
+    suspend fun importPack(rows: List<Pair<Kind, Draft>>) = withContext(Dispatchers.IO) {
+        db.beginTransaction()
+        try {
+            val existing = Kind.entries.associateWith { kind -> entriesNow(kind).associateBy { it.title.normalised() }.toMutableMap() }
+            rows.forEachIndexed { index, (kind, draft) ->
+                val title = draft.title.trim()
+                if (title.isEmpty()) return@forEachIndexed
+                val known = existing.getValue(kind)[title.normalised()]
+                when {
+                    known == null -> {
+                        val id = db.insert("entries", null, draft.values(kind, Source.PACK, index))
+                        existing.getValue(kind)[title.normalised()] = Entry(id, kind, "", "", title, "", "", index)
+                    }
+                    known.source == Source.PACK -> db.update("entries", draft.values(kind, Source.PACK, index), "id = ?", arrayOf(known.id.toString()))
+                    // Text is the player's or an AI's: keep it, but give it the pack's place in the order.
+                    else -> db.update("entries", ContentValues().apply { put("sort", index) }, "id = ?", arrayOf(known.id.toString()))
+                }
+            }
+            // Anything not in the pack goes after it, in the order it was added.
+            db.execSQL("UPDATE entries SET sort = sort + ? WHERE source != 'PACK' AND sort < ?", arrayOf(PACK_SPAN, PACK_SPAN))
+            db.setTransactionSuccessful()
+        } finally {
+            db.endTransaction()
+        }
+        changed()
+    }
+
+    private fun Draft.values(kind: Kind, source: Source, sort: Int) = ContentValues().apply {
+        put("kind", kind.name)
+        put("region", Regions.canonical(region))
+        put("category", category.trim().ifEmpty { "General" })
+        put("title", title.trim())
+        put("summary", summary.trim())
+        put("body", body.trim())
+        put("sort", sort)
+        put("source", source.name)
+    }
+
+    /** Saves the page text and records who wrote it. */
+    suspend fun setBody(id: Long, body: String, source: Source) = withContext(Dispatchers.IO) {
+        db.update("entries", ContentValues().apply { put("body", body); put("source", source.name) }, "id = ?", arrayOf(id.toString()))
+        changed()
+    }
+
+    suspend fun deleteEntry(id: Long) = withContext(Dispatchers.IO) {
+        db.delete("entries", "id = ?", arrayOf(id.toString()))
+        db.delete("progress", "type = 'e' AND item_id = ?", arrayOf(id.toString()))
+        changed()
+    }
+
+    // ---------- Progress ----------
+
+    suspend fun setEntryDone(playthrough: Long, entryId: Long, done: Boolean) = setDone(playthrough, "e", entryId, done)
+    suspend fun setMarkerDone(playthrough: Long, markerId: Long, done: Boolean) = setDone(playthrough, "m", markerId, done)
+
+    private suspend fun setDone(playthrough: Long, type: String, itemId: Long, done: Boolean) = withContext(Dispatchers.IO) {
+        if (playthrough == 0L) return@withContext
+        if (done) {
+            db.insertWithOnConflict("progress", null, ContentValues().apply {
+                put("playthrough_id", playthrough)
+                put("type", type)
+                put("item_id", itemId)
+                put("at", System.currentTimeMillis())
+            }, SQLiteDatabase.CONFLICT_IGNORE)
+        } else {
+            db.delete("progress", "playthrough_id = ? AND type = ? AND item_id = ?", arrayOf(playthrough.toString(), type, itemId.toString()))
+        }
+        changed()
+    }
+
+    // ---------- Playthroughs ----------
+
+    fun playthroughs(): Flow<List<Playthrough>> = observe { queryPlaythroughs(null, emptyArray()) }
+    fun playthroughNow(id: Long): Playthrough? = queryPlaythroughs("id = ?", arrayOf(id.toString())).firstOrNull()
+
+    private fun queryPlaythroughs(where: String?, args: Array<String>): List<Playthrough> =
+        db.query("playthroughs", null, where, args, null, null, "created, id").use { c ->
+            buildList {
+                while (c.moveToNext()) add(
+                    Playthrough(
+                        id = c.getLong(c.getColumnIndexOrThrow("id")),
+                        name = c.getString(c.getColumnIndexOrThrow("name")),
+                        style = c.getString(c.getColumnIndexOrThrow("style")),
+                        build = c.getString(c.getColumnIndexOrThrow("build")),
+                        notes = c.getString(c.getColumnIndexOrThrow("notes")),
+                        created = c.getLong(c.getColumnIndexOrThrow("created")),
+                    ),
+                )
+            }
+        }
+
+    /** Inserts (id 0) or updates; returns the playthrough's id. */
+    suspend fun savePlaythrough(playthrough: Playthrough): Long = withContext(Dispatchers.IO) {
+        val values = ContentValues().apply {
+            put("name", playthrough.name.trim().ifEmpty { "Playthrough" })
+            put("style", playthrough.style.trim())
+            put("build", playthrough.build.trim())
+            put("notes", playthrough.notes.trim())
+        }
+        val id = if (playthrough.id == 0L) {
+            db.insert("playthroughs", null, values.apply { put("created", System.currentTimeMillis()) })
+        } else {
+            db.update("playthroughs", values, "id = ?", arrayOf(playthrough.id.toString()))
+            playthrough.id
+        }
+        changed()
+        id
+    }
+
+    /** Removes the playthrough and everything ticked off in it. The guide pages and pins themselves stay. */
+    suspend fun deletePlaythrough(id: Long) = withContext(Dispatchers.IO) {
+        db.delete("playthroughs", "id = ?", arrayOf(id.toString()))
+        db.delete("progress", "playthrough_id = ?", arrayOf(id.toString()))
+        changed()
+    }
+
+    // ---------- Markers ----------
+
+    fun markers(playthrough: Long): Flow<List<Marker>> = observe {
+        db.rawQuery(
+            "SELECT m.*, COALESCE(p.at, 0) AS done_at FROM markers m " +
+                "LEFT JOIN progress p ON p.type = 'm' AND p.item_id = m.id AND p.playthrough_id = ? ORDER BY m.id",
+            arrayOf(playthrough.toString()),
+        ).use { c ->
+            buildList {
+                while (c.moveToNext()) add(
+                    Marker(
+                        id = c.getLong(c.getColumnIndexOrThrow("id")),
+                        category = c.getString(c.getColumnIndexOrThrow("category")),
+                        title = c.getString(c.getColumnIndexOrThrow("title")),
+                        note = c.getString(c.getColumnIndexOrThrow("note")),
+                        x = c.getFloat(c.getColumnIndexOrThrow("x")),
+                        y = c.getFloat(c.getColumnIndexOrThrow("y")),
+                        doneAt = c.getLong(c.getColumnIndexOrThrow("done_at")),
+                    ),
+                )
+            }
+        }
+    }
+
+    /** Inserts (id 0) or updates the pin itself; its done state is set separately per playthrough. Returns its id. */
+    suspend fun saveMarker(marker: Marker): Long = withContext(Dispatchers.IO) {
+        val values = ContentValues().apply {
+            put("category", marker.category.trim().ifEmpty { "Other" })
+            put("title", marker.title.trim())
+            put("note", marker.note.trim())
+            put("x", marker.x)
+            put("y", marker.y)
+        }
+        val id = if (marker.id == 0L) db.insert("markers", null, values) else {
+            db.update("markers", values, "id = ?", arrayOf(marker.id.toString()))
+            marker.id
+        }
+        changed()
+        id
+    }
+
+    suspend fun deleteMarker(id: Long) = withContext(Dispatchers.IO) {
+        db.delete("markers", "id = ?", arrayOf(id.toString()))
+        db.delete("progress", "type = 'm' AND item_id = ?", arrayOf(id.toString()))
+        changed()
+    }
+
+    suspend fun wipe() = withContext(Dispatchers.IO) {
+        listOf("entries", "markers", "playthroughs", "progress").forEach { db.delete(it, null, null) }
+        changed()
+    }
+
+    private fun String.normalised() = lowercase().filter { it.isLetterOrDigit() }
+
+    private companion object {
+        /** Sort positions below this belong to the built-in pack. */
+        const val PACK_SPAN = 100_000
+    }
+}

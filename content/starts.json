@@ -1,0 +1,250 @@
+[
+  {
+    "title": "Prologue",
+    "region": "",
+    "start": "Opens automatically on a new game in Lucia's cell at Hamlet Correctional in Hamlet; sources place Hamlet in Vice-Dale County and do not assign it to one of the six regions.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/missions/gta-6/prologue",
+      "https://beebom.com/gta-6-prologue/",
+      "https://gta.wiki/w/Hamlet"
+    ]
+  },
+  {
+    "title": "Gone Fishing",
+    "region": "",
+    "start": "Starts on a boat with Cal Hampton right after the Prologue; sources disagree on the water (Gambit Bay, Pelican Valley or the Keys), so the region is left open.",
+    "confidence": "low",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/gone-fishing",
+      "https://nerdschalk.com/gone-fishing-mission-walkthrough-gta-6/",
+      "https://gta.wiki/w/Gone_Fishing"
+    ]
+  },
+  {
+    "title": "Deposit Cash Into BuckMe",
+    "region": "",
+    "start": "Can be done anywhere at any ATM; there is no map marker, and the BuckMe app's ATM finder points to the nearest one.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme"
+    ]
+  },
+  {
+    "title": "Save for the Future",
+    "region": "",
+    "start": "Can be progressed anywhere; it has no map marker and is tracked from the mission list throughout the story.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/save-for-the-future"
+    ]
+  },
+  {
+    "title": "Clear Skies",
+    "region": "Leonida Keys",
+    "start": "Meet Donnie at the seaplane (Sherwin Boatworks) in Southwind, then find Brian at the tiki bar up the street.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/clear-skies",
+      "https://gta.wiki/w/Clear_Skies",
+      "https://gta.wiki/w/Goose_Key",
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mariana-county-map-guide/"
+    ]
+  },
+  {
+    "title": "Swamped",
+    "region": "Leonida Keys",
+    "start": "Walk into the back room of Brian's Marina on Key Lento, where Brian gives the job.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/swamped",
+      "https://gta.wiki/w/Swamped",
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mariana-county-map-guide/"
+    ]
+  },
+  {
+    "title": "Starting From Zero",
+    "region": "",
+    "start": "Begins automatically at the junkyard as soon as Sunset ends; a wiki places the opening at the Fuzzard Drain Canal in Vice-Dale County, but no source names one of the six regions.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/starting-from-zero",
+      "https://lootmapped.com/gta-6/walkthrough/starting-from-zero/",
+      "https://gta.wiki/w/Starting_From_Zero"
+    ]
+  },
+  {
+    "title": "Bird in the Hand",
+    "region": "Vice City",
+    "start": "Starts automatically in Giorgio Gallo's penthouse, where Giorgio wakes you.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/bird-in-the-hand",
+      "https://lootmapped.com/gta-6/walkthrough/bird-in-the-hand/",
+      "https://gta6.house/library/locations/giorgios-penthouse",
+      "https://informant.gg/walkthrough/giorgios-penthouse"
+    ]
+  },
+  {
+    "title": "Taking Liberties",
+    "region": "Vice City",
+    "start": "Starts automatically in Giorgio's penthouse after Bird in the Hand; Giorgio is in the spa.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/taking-liberties",
+      "https://lootmapped.com/gta-6/walkthrough/taking-liberties/",
+      "https://gta6.house/library/locations/giorgios-penthouse",
+      "https://informant.gg/walkthrough/giorgios-penthouse"
+    ]
+  },
+  {
+    "title": "Doggie Bag",
+    "region": "Vice City",
+    "start": "Talk to Vinny on the balcony by the pool in Giorgio's penthouse.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/doggie-bag",
+      "https://lootmapped.com/gta-6/walkthrough/doggie-bag/",
+      "https://gta6.house/library/locations/giorgios-penthouse",
+      "https://informant.gg/walkthrough/giorgios-penthouse"
+    ]
+  },
+  {
+    "title": "VC Baby",
+    "region": "Vice City",
+    "start": "Walk over to Mattia and Kat on the sofas in Giorgio's penthouse.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/vc-baby",
+      "https://lootmapped.com/gta-6/walkthrough/vc-baby/",
+      "https://gta6.house/library/locations/giorgios-penthouse",
+      "https://informant.gg/walkthrough/giorgios-penthouse"
+    ]
+  },
+  {
+    "title": "Operation Savage Glory",
+    "region": "Vice City",
+    "start": "Starts automatically at Giorgio's penthouse once Doggie Bag and VC Baby are done; meet Vinny upstairs.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/operation-savage-glory",
+      "https://lootmapped.com/gta-6/walkthrough/operation-savage-glory/",
+      "https://gta6.house/library/locations/giorgios-penthouse",
+      "https://informant.gg/walkthrough/giorgios-penthouse"
+    ]
+  },
+  {
+    "title": "Honest Abe",
+    "region": "Vice City",
+    "start": "Triggers the first time you leave the penthouse after Operation Savage Glory; head to Abe Gonzalez's office in Downtown Vice City.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/honest-abe",
+      "https://lootmapped.com/gta-6/walkthrough/unfinished-business/"
+    ]
+  },
+  {
+    "title": "Unfinished Business",
+    "region": "Vice City",
+    "start": "Starts at Abe's office in Downtown Vice City once you have paid his fee and are ready to continue.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/unfinished-business",
+      "https://lootmapped.com/gta-6/walkthrough/protective-custody/",
+      "https://www.gtabase.com/gta-6/missions/honest-abe"
+    ]
+  },
+  {
+    "title": "Protective Custody",
+    "region": "Vice City",
+    "start": "Follows straight on from Unfinished Business at Abe's office in Downtown Vice City, with the first playable part back at Giorgio's penthouse.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/protective-custody",
+      "https://gta.wiki/w/Protective_Custody"
+    ]
+  },
+  {
+    "title": "The End of the Road",
+    "region": "Leonida Keys",
+    "start": "Starts straight after Protective Custody in the Keys, at Cal's hideout, which one guide places in the hangar at Brian's Marina.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/missions/the-end-of-the-road",
+      "https://lootmapped.com/gta-6/walkthrough/the-end-of-the-road/"
+    ]
+  },
+  {
+    "title": "Skunk Apeology 101",
+    "region": "Grassrivers",
+    "start": "Read one of Kirk's Skunk Ape flyers (one is at Skeeter's bar in Hamlet) and call him; at night he waits by his truck in the swamps near Pelican River.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+      "https://egamers.io/how-to-begin-kirks-skunk-ape-mission-in-gta-6/",
+      "https://gta.wiki/w/Pelican_Valley",
+      "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mariana-county-map-guide/"
+    ]
+  },
+  {
+    "title": "Join a Street Race",
+    "region": "Vice City",
+    "start": "A few minutes after Dealer's Choice, Manuel adds Jason to a group chat and the race is marked in Salton, where you meet Yago at the start line.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+      "https://www.gtabase.com/gta-6/strangers-missions/",
+      "https://www.powerpyx.com/?p=369795"
+    ]
+  },
+  {
+    "title": "Bumper to Bumper",
+    "region": "Vice City",
+    "start": "Go to Yago's restaurant in Little Cuba a few in-game days after Join a Street Race (Jason only).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper"
+    ]
+  },
+  {
+    "title": "Brother to Brother",
+    "region": "Vice City",
+    "start": "Start at the back door of the El Rincon Notorio restaurant in Little Cuba after Yago's message (Jason only).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+    ]
+  },
+  {
+    "title": "Mall Rats",
+    "region": "Vice City",
+    "start": "Billy's job is marked in Ocean Beach; meet him alone behind the Malibu.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/mall-rats",
+      "https://gta.wiki/w/Mall_Rats",
+      "https://www.gtabase.com/gta-6/map-locations/"
+    ]
+  },
+  {
+    "title": "The Impaler",
+    "region": "Ambrosia",
+    "start": "After Mall Rats, wait for Billy's call and reply to Wyman's text; the job is then marked at the police impound in Ambrosia.",
+    "confidence": "high",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/the-impaler",
+      "https://egamers.io/?p=131713"
+    ]
+  },
+  {
+    "title": "Hometown Heroes",
+    "region": "Ambrosia",
+    "start": "After The Impaler, wait for Billy's text; the job starts at the Thrillbilly Mud Club in Kelly County, which one wiki places in Ambrosia.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gtabase.com/gta-6/strangers/hometown-heroes",
+      "https://egamers.io/?p=131713",
+      "https://gta.wiki/w/Thrillbilly_Mud_Club"
+    ]
+  }
+]

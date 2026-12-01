@@ -1,0 +1,1784 @@
+[
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Prologue",
+  "title": "Prologue",
+  "summary": "Lucia sits down with a prison counselor to talk about her arrest and her chances of early release.",
+  "body": "**Where it starts:** Opens automatically on a new game in Lucia's cell at Hamlet Correctional in Hamlet; sources place Hamlet in Vice-Dale County and do not assign it to one of the six regions.\n\n**Objectives**\n1. Turn away from the window, focus on a cellmate and talk to her.\n2. Follow the guard out of the cell, through the common area and down the corridor to the counselor's office.\n3. In the flashback, walk from the coffee shop to the Payday Loan store, aim at the teller and take the cash he puts on the counter.\n4. Win the button prompt to shake off the customer who grabs Lucia.\n5. Run from the police, then head back to the coffee shop marker.\n\n**Where players get stuck**: The chase cannot be won. Officers use stun guns and the sequence is scripted to end in an arrest, so do not waste time hunting for an escape route; just keep moving toward the marker. Running out of health only changes the short scene that follows.\n\n**Missable**: Nothing reported. There are no medal goals, and finishing leads straight into Gone Fishing.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/prologue",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Gone Fishing",
+  "summary": "A smuggling run goes wrong and Jason has to go into Kingfishers territory in the swamps to get Donnie back.",
+  "body": "**Objectives**\n1. Follow the plane by boat; slow down beside each floating package so Cal can pull it aboard.\n2. Follow the route into the swamp and use the binoculars to watch the Kingfishers' dock.\n3. Land at the side dock and go through the camp on foot. Stealth is optional: crouch and take guards down from behind.\n4. Reach the shack at the far end, untie Donnie, then win the fist fight with the large enemy who walks in.\n5. Take the Zombix healing item, leave with Donnie and get to the seaplane.\n6. Take off under fire, fly to Brian's marina, land on the water and taxi in. Drive Cal home, then go to Jason's house.\n\n**Where players get stuck**: the plane. A rough take-off or landing destroys it and fails the mission; descend gently.\n\n**Missable**: Donnie points out a red-and-white trailer with cash inside on the way to the plane. One guide says taking it, or staying fully stealthy, earns Professional reputation.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://nerdschalk.com/gone-fishing-mission-walkthrough-gta-6/",
+   "https://egamers.io/gta-6-gone-fishing-mission-guide-how-to-rescue-donnie-from-the-kingfishers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Gear Up",
+  "summary": "Jason visits the local Ammu-Nation to pick up a new long gun.",
+  "body": "**Objectives**\n1. Set a waypoint to the Ammu-Nation near Jason's house and drive there in the car parked outside.\n2. Go in and talk to Andrew behind the counter.\n3. Open the shop menu, go to Longarms and buy one of the two marked guns: the shotgun (cheaper) or the tactical rifle.\n4. Walk out of the store and deal with the three Kingfishers who ambush Jason.\n\n**Where players get stuck**: Money is tight, so only those two longarms are affordable; the shotgun leaves more cash for a mod. For the ambush, one guide suggests fists and dodging rather than gunfire to avoid police attention. Losing the fight is not a fail: Jason wakes up at home and the mission still counts as done.\n\n**Missable**: The longarm you pick is the mission's reward, and you only get one of the two here. No medal objectives; a phone call closes the mission.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/gear-up",
+   "https://beebom.com/gta-6-gear-up-mission/",
+   "https://bloxodes.com/articles/gta-6-gear-up-mission-walkthrough",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Unwanted Attention",
+  "summary": "Jason and Cal go to the Hamlet police impound to recover a car owed to Brian.",
+  "body": "**Objectives**\n1. Meet Cal on the beach in the north of Key Lento and drive to the impound lot in Hamlet.\n2. Find the Imponte Phoenix inside the lot and drive it out.\n3. Lose the police.\n4. Respray the car at the Hamlet Pay 'n' Spray.\n5. Deliver it to Brian's garage for the payout (listed as $150), then change your look at the gun store next door.\n\n**Where players get stuck**: the lot is guarded and knocking guards out brings police, so either stay quiet or grab the car and go. The exit is scripted, so you are always spotted at the gate; drive out of the flashing search area without wrecking the car.\n\n**Tip**: after a chase your clothes, hat and vehicle stay recognisable, so changing them lowers the heat.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/unwanted-attention"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Lab Fees",
+  "summary": "Jason collects Brian's rent from a gift shop.",
+  "body": "**Objectives**\n1. Phone Brian from Contacts once you reach the gift shop marker, since the door is locked until he opens it.\n2. Ask the clerk about the rent. When a bat lands on the counter, press Triangle/Y to take it and menace him.\n3. Type 0420 into the keypad on the inner door, then gather all four packets of acid from the lab.\n4. Go back outside and ring Brian again to arrange the drop-off.\n5. Head south to Brian's lockup (green icon), key in 7700 and leave the acid inside the stash box.\n\n**Where players get stuck**: Nothing happens at the shop until you make the call to Brian yourself. Keep the codes apart: 0420 opens the lab, 7700 opens the lockup. Should the clerk be knocked out before he gives you the lab code, a notepad in that room has it too.\n\n**Missable**: Before you go, take the cash from the register and from the box on the lab table. The $600 payout reaches the mailbox at Jason's house later. Brian's lockup becomes your first fence for stolen goods.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/lab-fees",
+   "https://beebom.com/gta-6-lab-fees-mission/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Pipework",
+  "summary": "A rent collection from Brian's tenant Mandy turns into a home-repair job.",
+  "body": "**Objectives**\n1. Talk to Mandy outside her house, then follow her inside.\n2. Listen to her in the bedroom, or cut in and ask where the plunger is.\n3. Pick up the plunger from the bathroom floor, across the hall from the bedroom.\n4. Go to the kitchen, interact with the sink and pump the plunger with the right stick (R3).\n5. When Jason switches to the wrench, hold R2/RT to open the pipe and clear the blockage.\n6. Sit through the conversation and leave the house.\n\n**Where players get stuck**: Nothing here can really be failed. The usual hold-up is waiting on Mandy's chatter: you do not need to hear her out, so ask about the plunger straight away. The plunger on its own never clears the sink; keep going until the wrench prompt appears.\n\n**Missable**: On the way out, pick up the cigar box Mandy throws into the street to get the Macizo Cigar. It is optional and easy to walk past. Brian texts afterwards to confirm the rent. No medal objectives.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/pipework",
+   "https://beebom.com/gta-6-pipework-mission/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Just a Scratch",
+  "summary": "Jason takes his damaged Ganado to Joey at Coastal Auto Care for repairs.",
+  "body": "**Objectives**\n1. Take the '70 Ganado parked at Jason's house and drive to Coastal Auto Care (the map marker reads \"Fix Your Car\").\n2. Stop by the shutter door and talk to Joey, who is standing outside.\n3. When the door opens, drive the car into the garage.\n4. In the shop menu choose Full Engine, which is a free repair here.\n5. Open Cosmetics > Respray and pick any colour to finish.\n\n**Where players get stuck**: You need the Ganado itself. If it is already wrecked or lost, make a manual save and load it; Jason reappears at home with the car outside. The shop menu only opens once the car is inside, so wait for Joey to raise the door.\n\n**Missable**: Ultimate Edition owners can fit the free Retro Build under Pro Builds > Full Kits. Do not sink much money into upgrades: this car is replaced later and they go with it. The mission teaches how mod shops and resprays work. No medal objectives.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/just-a-scratch",
+   "https://bloxodes.com/articles/gta-6-just-a-scratch-mission-walkthrough",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Hey Arnold!",
+  "summary": "Jason and Cal go looking for Arnold, Brian's broker, who has stopped answering.",
+  "body": "**Objectives**\n1. Talk to Brian at the poolside bar on Surfside Dr, Key Lento, and take his truck.\n2. Drive to One Stop Liquor and wait for Cal to get in.\n3. Drive to the radar station; the search area for Arnold covers Maroon Key and Abismo Key.\n4. After the scene there, chase Arnold's truck and its motorcycle escort. Equip the pistol from the weapon wheel to shoot back.\n5. Keep following across the damaged causeway and the beach into Key Lento's residential streets until his truck stops.\n6. Chase him on foot through the backyards to a boat dock; the lock-on camera prompt appears here.\n7. Decide what happens to Arnold.\n\n**The choice**: guides that tested it report that sparing or shooting him both complete the mission, with no lasting story consequence beyond your criminal profile.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://nerdschalk.com/hey-arnold-mission-walkthrough-first-part-gta-6/",
+   "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Island Dreams",
+  "summary": "Kenton hires Jason to take a bachelor party diving on a shipwreck.",
+  "body": "**Objectives**\n1. Meet Kenton at his Island Dreams shop by the beach and take the three bachelor-party guests out on the boat.\n2. Drive to the marked dive spot and jump in with the scuba gear.\n3. Lead the group through the trench to the shipwreck.\n4. Sweep the search area with the metal detector until its light turns from red to green, then collect all three treasures from the chest.\n5. Free the guest trapped under a grate on the wreck.\n6. Swim everyone back to the boat.\n\n**Where players get stuck**: the chest does not appear until the detector light is green. When a shark shows up, two harpoon hits drive it off.\n\n**Notes**: how you handle the shark only changes the closing scene. Sea life you study on the dive counts toward the animal total for 100% completion. Listed payout: $400.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/island-dreams"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Feng Shui",
+  "summary": "Jason and Cal rearrange the furniture at Jason's place before Lucia arrives.",
+  "body": "**Objectives**\n1. Go into Jason's house, fetch a beer out of the fridge, then settle on the couch next to Cal.\n2. Shift the living-room furniture with Cal, one piece at a time: TV, coffee table, couch, chair.\n3. Return to the couch and play Tenebrae Lux, following the trail toward the lighthouse until Jason gives up on it.\n4. Play the top-down shooter Street Trash III until you die or the timer runs out.\n\n**Where players get stuck**: You cannot fail here. Cal fusses over the coffee table whatever you answer, and it stays wherever you first set it, so there is no correct spot to hunt for. Neither minigame can be won: Tenebrae Lux just needs you to spend time in it, and the shed puzzles on the left are optional.\n\n**Missable**: There are no rewards or medal goals. A phone call the next morning ends the mission, and a batch of optional errands opens before the next story mission.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/feng-shui",
+   "https://bloxodes.com/articles/gta-6-feng-shui-mission-walkthrough",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Coming Home",
+  "summary": "Jason collects Lucia on her release and takes her out to celebrate in Key Lento.",
+  "body": "**Objectives**\n1. Finish any preparation you want, then pass time (sleep at Jason's house) until Lucia calls.\n2. Pick her up at Hamlet Correctional.\n3. Celebrate at the Rusty Anchor in Key Lento: buy two beers ($6), take the second bottle off the counter and carry both to Lucia outside.\n4. Hang out with friends, dance, and meet Mattia.\n5. Handle the trouble that follows, then get away from the police.\n\n**Where players get stuck**: in the bar fight, hold block when an opponent's shoulders begin to turn, then counter.\n\n**Optional before you start**: five errands (Pick Up Groceries, Buy Flowers, Buy Lucia a Necklace, Get The Chop, Get Lucia's Clothes) and repairs to the house improve the relationship with Lucia. The necklace is reported to matter again in Chapter 2, so it is worth buying.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/coming-home"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Clean Up After Donnie",
+  "summary": "Jason follows a tracker signal to recover a package lost in one of Donnie's deliveries.",
+  "body": "**Objectives**\n1. Follow the Donnie's Drop marker to the fishing dock in the swamp southwest of Hamlet, beside Boone Speedway.\n2. Examine the opened package on the shore by the dock, then ask the fisherman where the contents went.\n3. Take the boat by the dock and follow the marker downriver to the shack.\n4. Take out the three Kingfishers guarding it, go in through the front door and bag the cocaine sitting on a cooler.\n5. Ride a boat to Donnie's trailer in Key Lento (green fence icon) and put the bag in the stash container.\n\n**Where players get stuck**: Use Focus (L3+R3) if you cannot spot the package. At the shack, talking never works; start shooting from behind while the guards are distracted. One guide reports two more Kingfishers arriving by airboat after Donnie calls, so stay in cover until the water is clear. Their airboat gives a direct route to Key Lento.\n\n**Missable**: The $600 is paid later through the mailbox at Jason's house. Donnie's trailer stays open as a second fence and pays more for narcotics than Brian's lockup.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie",
+   "https://beebom.com/gta-6-clean-up-after-donnie-mission/",
+   "https://bloxodes.com/articles/gta-6-clean-up-after-donnie-mission-walkthrough",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Buck Me",
+  "summary": "Jason meets Lucia at the bank so she can open an account for her community-service pay.",
+  "body": "**Objectives**\n1. Go to the Fleeca Bank southwest of Jason's house in Key Lento (marked \"Set Up Bank Account\") and talk to the teller.\n2. Follow the manager into his office and sit down; Lucia joins the meeting.\n3. When he asks about a deposit, choose whether Jason mentions his savings or stays quiet.\n4. Back home, open your phone and launch BuckMe (purple \"B\" icon).\n5. Select the Checking Account and use \"Buck Yourself\" to move the $100 welcome bonus into Family Savings.\n6. Sit with Lucia on the couch, then go to bed to end the mission.\n\n**Where players get stuck**: The app intro is long and cannot be rushed; the transfer option sits inside the Checking Account menu, not on the home screen.\n\n**Missable**: The dialogue choice does not change the manager's answer, but mentioning the savings improves Jason's relationship with Lucia, as do the foot massage and joining her in bed. Family Savings cannot be withdrawn; reaching savings goals (first one $5,000) unlocks discounts and a higher checking limit. Unlocks the BuckMe app.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/buck-me",
+   "https://beebom.com/gta-6-buck-me-mission/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Down to Earth",
+  "summary": "Jason heads to the marina for a new job from Brian, and Lucia comes along.",
+  "body": "**Objectives**\n1. Meet Brian at his marina office, then walk out to the boat with him.\n2. Use the pressure washer (L2 to aim, R2 to spray) on the hull until Lucia turns up and Brian gives you the errand.\n3. Get into the Dodo seaplane alongside Lucia and fly it to Bobcat Bay, in north-west Mariana County.\n4. Touch down on the water near the marked boat and take the floating package once Jason is able to reach it.\n5. Return fire at the smugglers using Focus (L3+R3) until Lucia has the plane back in the air.\n6. Visit three drop markers. Land for the first two; for the third, fly low past the moving boat.\n7. Set down at the dock next to Jason's house, crawl under the house, stash the narcotics in the washing machine, and then meet Lucia outside.\n\n**Where players get stuck**: Pitch controls start inverted, so pull back to climb and, to descend, ease forward while holding L2. Do not attempt a landing for the third drop.\n\n**Missable**: Your handling of the smugglers feeds Jason's criminal profile; one guide says shooting limbs and leaving them alive counts as professional, while kills count as violent. The pay is $500 into BuckMe, plus $800 more when Donnie buys the leftover cocaine. The mission unlocks Focus and the first Meditation Spot at Jason's house, which one guide flags as missable.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/down-to-earth",
+   "https://beebom.com/gta-6-down-to-earth-mission/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Deposit Cash Into BuckMe",
+  "summary": "Jason pays cash into his BuckMe account at any ATM.",
+  "body": "**Where it starts:** Can be done anywhere at any ATM; there is no map marker, and the BuckMe app's ATM finder points to the nearest one.\n\n**Objectives**\n1. On your phone, launch BuckMe and pick \"ATM Finder - Set Destination\"; one ATM sits right beside Jason's house.\n2. At that ATM, put in part of the cash Jason has on him.\n\n**Where players get stuck**: No map marker points to this task, so it is easy to miss. Look for it under the storybook icon on the map screen.\n\n**Missable**: Nothing. If Jason dies, cash in his pockets is lost, whereas money held in BuckMe stays safe.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Save for the Future",
+  "summary": "Jason moves money into Family Savings to hit the next goal and unlock BuckMe perks.",
+  "body": "**Where it starts:** Can be progressed anywhere; it has no map marker and is tracked from the mission list throughout the story.\n\n**Objectives**\n1. Open the BuckMe app on your phone and move money from checking into Family Savings.\n2. Keep topping it up until you reach the current goal; the next goal appears after more story progress.\n\n**Where players get stuck**: Money moved into Family Savings cannot be taken back out, so only transfer what you can spare.\n\n**Missable**: Not needed to advance the story. Goals raise your checking limit and add perks: $5,000 (limit $15,000), $10,000 (20% off RydeMe rides), $100,000 (20% off garages), $500,000 (10% off liveries), then $1,000,000 and $2,000,000. Aim for at least $5,000 saved before the end of Chapter 1, when carried cash is lost.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/save-for-the-future",
+   "https://www.powerpyx.com/?p=369740",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Day Release",
+  "summary": "Kat and Mattia invite Jason and Lucia out for a day of partying, starting at the Rusty Anchor.",
+  "body": "**Objectives**\n1. Walk into the Rusty Anchor in Key Lento and get a drink from the bartender in the back.\n2. Take the speedboat moored behind the bar out to the yacht near Vice City.\n3. Compete against Mattia on jet skis; winning or losing makes no difference.\n4. Playing Lucia, shoot the champagne bottles as they fly up, and afterwards select a dress.\n5. Look for Mattia in the lowest deck's middle room, two decks below.\n6. Chase Mattia's car, then race along the pink route to the Huxley Motel.\n7. Go into the Nine1Nine club, sit with Mattia at his table, and dance with Jason.\n8. Inside the hotel apartment, walk down the hall to its far end; Jason is behind the right-hand door.\n\n**Where players get stuck**: To reach Mattia's room you descend one staircase, circle round the deck, then take another staircase down. Wrecking the car is the chief way to fail the driving part.\n\n**Missable**: Lucia can get free sunglasses on the yacht's middle deck from the couple at the railing near the downward stairs, while you are hunting for Mattia. The jet ski ride with Jason and the hand-holding afterwards both raise the relationship. The outfit you choose changes nothing but looks.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/day-release",
+   "https://www.powerpyx.com/?p=369742",
+   "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Clear Skies",
+  "summary": "Jason and Donnie take on a job for Brian in Southwind.",
+  "body": "**Where it starts:** Meet Donnie at the seaplane (Sherwin Boatworks) in Southwind, then find Brian at the tiki bar up the street.\n\n**Objectives**\n1. Steer the seaplane from the road onto the water and lift off.\n2. Head southeast to the intercept point, line up right over Pilot Pete's aircraft, and escort it to the swamp airstrip.\n3. Continue to the second airstrip, located northwest within the swamps, set down and trail Donnie on foot.\n4. Once the Final Chapter bikers open fire, battle from behind cover, move on through the building adjacent along the strip, and free Donnie from his ropes.\n5. Keep the bikers back until Donnie makes it to the plane.\n6. Grab a motorcycle, ride to the rendezvous east of Watson Bay, and get on the plane.\n\n**Where players get stuck**: A take-off from the road works but is risky, and the mission fails if the plane is destroyed, so bring it down gently too. If Donnie dies you restart at a checkpoint, so kill the enemies around him first. During the ride out, skip the pursuers and just keep going.\n\n**Missable**: Nothing lasting. Parked biker motorcycles offer an easy chance to scan fresh vehicles using the WAiNK app, and the bodies can yield a Shrewsbury Hobo shotgun. You earn $1,400. The ending flows straight into Building a Life.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/clear-skies",
+   "https://www.videogameschronicle.com/guide/gta-6-clear-skies-mission-walkthrough/",
+   "https://www.powerpyx.com/?p=369744",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Building a Life",
+  "summary": "Jason and Lucia work on their home, and Jason teaches Lucia to handle a gun.",
+  "body": "**Objectives**\n1. Wait at Jason's house for the dialogue to finish, then use the coffee table's left side and add the screws.\n2. Jason spots that the parts are out of order, so undo them.\n3. Pick up the glass top out of the cardboard box located behind Lucia, place it on the table, and enjoy the cutscene.\n\n**Where players get stuck**: You cannot fail this one. It starts by itself as soon as Clear Skies is over.\n\n**Missable**: Nothing. Finishing it puts the new coffee table in Jason's house.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/building-a-life",
+   "https://www.powerpyx.com/?p=369745",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Swamped",
+  "summary": "Jason meets Brian at the marina before a trip out to see the Kingfishers.",
+  "body": "**Where it starts:** Walk into the back room of Brian's Marina on Key Lento, where Brian gives the job.\n\n**Objectives**\n1. Take the wheel of Brian's truck, with Brian as passenger, and head for the Kingfishers camp in north-west Mariana County.\n2. Speak to the gang member at the gate, then trail Brian on foot.\n3. Hold back as Brian speaks with Doug, then examine the pig pen.\n4. Beat back the Kingfishers and keep close to Brian, who shows as the green dot on the minimap.\n5. Get in the helicopter at the camp's left side and pursue the boat with Lori aboard.\n6. From the helicopter, fire at enemies on the ground to keep Lori safe.\n7. Keep chasing by boat, come up beside Lori's boat, hold the prompt to leap across, then mash the button to finish the last enemy.\n\n**Where players get stuck**: The leap across only triggers when you are right beside Lori's boat. Linger too long and gunfire destroys your engine, which sends you back to a checkpoint. Aim carefully from the helicopter: the mission fails if Lori is hit or the kidnappers escape.\n\n**Missable**: Once home, telling Lucia about Brian's retirement improves the relationship, while saying nothing earns nothing. You are paid $1,000.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/swamped",
+   "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/",
+   "https://www.powerpyx.com/?p=369746",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Don Gone",
+  "summary": "Brian sends Jason to clear out Donnie's trailer in Key Lento.",
+  "body": "**Objectives**\n1. Go inside Donnie's trailer in Key Lento and grab the bag lying on the bed.\n2. Pack six highlighted things: the picture hanging over the bed, the flight schedule beneath the Patriot Beer neon sign on the nightstand, the clothing on the shelf across from the bed, the ID on the shelf beside the door (right side), the phone message, and the map stuck to the fridge.\n3. Exit the trailer, then either battle the three Aviators in front or sprint to Donnie's car.\n4. Drive the car north out of Key Lento.\n5. Get rid of it by burning it (pour out the trunk's gas can over it and ignite), shooting the engine, or sinking it in the sea.\n\n**Where players get stuck**: When an item is hard to find, slow motion highlights whatever is left to pack. The trailer has no code and no hidden compartment.\n\n**Missable**: Before wrecking the car, open its trunk and take Donnie's H&L .38; this unique weapon is gone for good otherwise. GTABase also lists Donnie's aviator sunglasses as a missable reward but does not say how to get them. You are paid $200.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/don-gone",
+   "https://www.videogameschronicle.com/guide/gta-6-don-gone-mission-walkthrough/",
+   "https://www.theclick.gg/?p=119106",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Recalibration",
+  "summary": "Jason and Lucia try to lift Cal's spirits.",
+  "body": "**Objectives**\n1. Reach the marked liquor store and pull any six-pack out of the fridge; the price is deducted as you take it.\n2. Drive to Cal's house; he is out back, stretched on a lounger at the waterside.\n3. Take the boat out to the marked fishing spot, roughly two minutes off.\n4. Throw the lure, then rotate the right stick in a clockwise direction and hit the button as soon as a fish bites. Then pull the left stick against the fish's swimming direction while spinning the right stick to haul it in.\n5. Bring the boat back to Cal's dock and grill the three pieces of fish on the barbecue at his right, turning each until both sides are cooked.\n6. Go with Lucia round the front of the house and drive her home.\n\n**Where players get stuck**: When reeling, point the left stick away from the fish's direction and keep the right stick spinning fast. On the grill, rotate the pieces so they cook evenly.\n\n**Missable**: It doubles as the fishing tutorial. The next story mission is the point of no return for Chapter 1: free roam as Jason stops for a long time and any cash you carry is lost. First finish your Key Lento business, save manually in a separate slot, and make sure Family Savings holds $5,000 or more.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/recalibration",
+   "https://www.videogameschronicle.com/guide/gta-6-recalibration-mission-walkthrough/",
+   "https://www.powerpyx.com/?p=369749",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Tourist Trap",
+  "summary": "Mattia offers Jason and Lucia a simple-sounding pickup job at the Visitor Center; this is the Chapter 1 point of no return.",
+  "body": "**Before you start**: this is the Chapter 1 point of no return. Once you accept, you cannot free roam again until Chapter 2, and Chapter 1 side content (Kenton's dives, fishing with Cal, the Kingfishers hideouts) closes for now. Make a manual save in a separate slot. One guide warns that pocket cash and the Key Lento house are lost afterwards, so move money into Family Savings first.\n\n**Objectives**\n1. Pick Lucia up from her beach clean-up shift in the south of Key Lento and accept Mattia's job.\n2. Go to the Visitor Center in disguise and take the bag from the locker at the end of the long walkway.\n3. Head back to the car and follow the scripted events.\n4. Fight your way to the docks while helping your partner, firing a pistol as you go.\n5. Escape by boat to open water and follow the marker to Cal's house.\n\n**Tips**: Lucia starts this section with base health and Focus, so use cover. A shotgun can be picked up on the way out of the building.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/tourist-trap",
+   "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Home Sweet Home",
+  "summary": "Lucia gathers some of Jason's belongings from the house before leaving town.",
+  "body": "**Objectives**\n1. As Lucia, enter Jason's house in Key Lento.\n2. Fight off the two intruders inside.\n3. Leave through the front door quickly; there is no time to reach the cash.\n4. Stay crouched and move through the dark toward the main road through the middle of Key Lento.\n5. Get out of the police search area, either by stealing a car or on foot while staying out of sight; the cutscene near its edge ends the mission.\n\n**Where players get stuck**: Lingering in the house after the fight; getting out matters more than collecting things. During the search, stay low and avoid lit areas and police sightlines rather than fighting.\n\n**Missable**: Before leaving the house, grab Tomás' photo from the small shelf left of the front door. Calling Andy and reaching her car without being spotted unlocks Andy's Jacket for Lucia, which cannot be obtained otherwise. The mission runs straight into Discharge Time.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/home-sweet-home",
+   "https://www.videogameschronicle.com/guide/gta-6-home-sweet-home-mission-walkthrough/",
+   "https://www.powerpyx.com/?p=369751",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 1: Just Like Paradise",
+  "title": "Discharge Time",
+  "summary": "Lucia makes a trip to Vice City Hospital.",
+  "body": "**Objectives**\n1. Playing Lucia at Vice City Hospital, turn left at the start and climb the stairs to the second floor.\n2. Trace the pink floor line through the left-hand door (the receptionist can also direct you) to Jason's room, 203.\n3. As Lucia pushes the wheelchair, you control Jason and fire at the attackers.\n4. When Lucia goes off in search of a vehicle, take the shotgun from the enemy entering the room and turn it on the reinforcements; every shot sends the wheelchair rolling back.\n5. With Jason thrown to the floor, drag yourself ahead to the gun.\n6. Fire from the rear of the ambulance at the police cars chasing you until the cutscene begins.\n\n**Where players get stuck**: Plenty of enemies swarm you during the wheelchair shootout, so dying is easy; pick targets with the slow-motion focus aim. The shotgun's recoil moves you a bit each time you fire.\n\n**Missable**: Nothing has been reported. It is Chapter 1's final mission and flows straight into Chapter 2.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/discharge-time",
+   "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/",
+   "https://www.powerpyx.com/?p=369752",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "What's in the Bag?",
+  "summary": "Jason and Lucia wake up in a Port Gellhorn motel and look inside the bag.",
+  "body": "**Objectives**\n1. As Lucia, open the bag in the motel room and look through what came out of the locker.\n2. Pick up the small statue and turn it over to read the note on its base.\n3. Inspect the hard drive, which cannot be read yet because there is no computer.\n\n**Missable**: Nothing in the mission itself; it starts automatically and cannot be failed. Both items can be viewed again later from the stash hidden under the bathtub. One guide warns that two collectible cards at the motel (one in the reception office bathroom, one in the kitchen fridge) can no longer be reached once Chapter 2 ends, so pick them up while you are staying here.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/whats-in-the-bag",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Ambulance Chaser",
+  "summary": "Lucia has to get rid of an ambulance parked nearby before the police find it.",
+  "body": "**Objectives**\n1. Exit the motel room and go to the barn directly east of the motel, entering via the back stairs.\n2. Once the ambulance drives away, hop on the ATV parked in the barn and follow it.\n3. Stay near it, avoiding crashes, until it strikes a tree farther south and halts.\n4. Take the red gas can lying behind the ambulance, douse the vehicle in fuel, and use the ignite prompt.\n5. Get away from the spot at once, since the explosion draws the police.\n\n**Where players get stuck**: The ambulance slipping out of view. Keep it in sight instead of trying to ram it, because it stops on its own. To finish faster, back away and shoot the oxygen tank at the rear rather than pouring fuel.\n\n**Missable**: The entire task. Skip it before Slam Dunk and the police discover the ambulance, so the objective vanishes. A failure damages Jason and Lucia's relationship and may raise the motel rent.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Play Nurse",
+  "summary": "Lucia keeps checking on Jason at the motel while he recovers. (One guide lists this task as \"Take Care of Jason\".)",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Overnight Charges",
+  "summary": "Lucia asks at the front desk what the motel room is costing.",
+  "body": "**Objectives**\n1. Leave the room and go into the reception office to the left.\n2. Talk to Linda, the manager, to learn what is owed: $900, which is the rent plus 10%.\n3. If Jason bought Lucia the necklace in Chapter 1, it is handed over as collateral and the task ends; you get it back when the bill is paid.\n\n**Missable**: Before leaving reception, inspect the wall map to reveal the Port Gellhorn area, read the flyer to add the optional McKittrick Farm job, and look at the missing posters to mark the missing tourists activity. A player comment says skipping this visit raises the bill, which the guides do not confirm.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/overnight-charges",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Just Moved In",
+  "summary": "Lucia picks up supplies from the convenience store near the motel.",
+  "body": "**Objectives**\n1. Cross the road to the gas station opposite the motel and step into the Alpha convenience store.\n2. Take the eight marked items from the shelves: a makeup bag, hair clippers, bandanas, gauze, soup, fruit, protein bars and soda.\n3. Bring everything back to the motel room.\n\n**Where players get stuck**: Hunting for a checkout. Each item is paid for the moment you pick it up, so the clerk can be ignored. The whole list adds up to about $55, so check that you can afford it.\n\n**Missable**: Nothing permanent. Returning with the supplies improves Jason and Lucia's relationship.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/just-moved-in",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Girls' Trip",
+  "summary": "Lucia asks around the motel for painkillers.",
+  "body": "**Objectives**\n1. Look around the motel grounds and speak with Zach, who stands between your room and reception and directs you to Room 10.\n2. Buy pills from Vicki for $50 and carry them to Jason.\n3. Return to Room 10 and confront Vicki.\n4. Take Vicki's car to Delights, west of the motel, go in after her, and come back to the car.\n5. Look in on Dunk's trailer first, then the boatyard, then the car wash.\n6. At the car wash, handle the Kolts, raise the shutter, and follow Dunk's car until it halts at a farm.\n7. Take Dunk home to his trailer.\n\n**Where players get stuck**: The stand-off at the car wash. Choose \"Defuse\" two times to skip any fight and gain Professional reputation; provoking them leads to a brawl.\n\n**Missable**: Taking the peaceful route at the car wash is optional. Vicki pays the $50 back through BuckMe, and completing the mission opens up the remainder of Chapter 2, beginning with Moses.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/girls-trip",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Moses",
+  "summary": "Lucia takes a low-key car to Moses's shop to sort out a ride.",
+  "body": "**Objectives**\n1. Bring any car into Moses's garage in Port Gellhorn.\n2. Go with Moses to the yard behind it, and use the WAiNK app on the three parked vehicles to learn which ones have trackers.\n3. Take the Slim Jim lying next to Moses and work it into the Montagne XL's door, tilting the right stick until the bar changes colour.\n4. Return inside the garage, respray a car with no tracker, and pick Register so it becomes Lucia's personal vehicle.\n\n**Where players get stuck**: A car is refused for registration when it has a tracker or was stolen too near the shop. Inexpensive cars tend to be clean; grab one on the town's main road and scan it before bringing it in. Cars with advanced trackers cannot be dealt with until Chapter 3.\n\n**Missable**: Nothing. The Slim Jim stays with you, you obtain your first registered vehicle, and from now on Moses buys untracked stolen cars, which is the quickest money in this chapter. After each sale the garage closes for one or two minutes.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/moses",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "New Look",
+  "summary": "Lucia gets a new hairstyle at Pearl House Hair Salon.",
+  "body": "**Objectives**\n1. Go to Pearl House Hair Salon in Port Gellhorn.\n2. Talk to the stylist and pay for any hairstyle to finish the task.\n\n**Where players get stuck**: Not having the cash. Bring around $150, or pick the cheapest paid style. Selling collectible cards at a pawn shop is one quick way to make up the difference.\n\n**Missable**: Nothing. A player comment says the salon can be closed for a day if you have just caused a police investigation nearby; sleeping once reopens it.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/new-look",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "How Do I Look?",
+  "summary": "Lucia buys a change of clothes, at full price or cheaply at Bargain World.",
+  "body": "**Objectives**\n1. Travel to Bargain World, a clothes shop in Port Gellhorn's south.\n2. Purchase a top plus either pants or shorts; any pairing is accepted.\n\n**Where players get stuck**: Spending too much while the motel bill is still owed. The cheapest option is the $46 Bargain World Ensemble displayed on the mannequin.\n\n**Missable**: Nothing.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Got Pills?",
+  "summary": "Lucia waits for a call from Dunk about a lead on painkillers. (One guide lists this task as \"Painkiller Supplier\".)",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Daily Driver",
+  "summary": "Moses sends Lucia to repossess an '82 Canis Crawler from clients who have not paid.",
+  "body": "**Objectives**\n1. Open the photo attached to Moses's text so you know which vehicle you are after.\n2. Go to the search area by the old Traders' Union building and find the white '82 Crawler parked in the middle of it.\n3. Get in and drive off; fighting the people guarding it is optional.\n4. Drive the Crawler into Moses's garage in Port Gellhorn.\n\n**Where players get stuck**: Getting drawn into a firefight and wrecking the car. Running straight to the Crawler and leaving is enough, and the payout shrinks if it arrives damaged.\n\n**Missable**: The good-condition bonus. The base payment is about $1,250, with extra for a clean delivery. Finishing gives you the Port Gellhorn garage for vehicle storage and the Vice City Real Estate app for buying more garages.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/daily-driver",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Behind on Payments",
+  "summary": "Lucia earns money to settle the overdue motel bill.",
+  "body": "**Objectives**\n1. Raise $900, the amount owed after Overnight Charges; once Moses is done, selling untracked stolen cars to him is the quickest way, and other chapter jobs also count.\n2. Go to the motel reception and pay Linda.\n\n**Where players get stuck**: Leaving it too long. The bill can go up if you are slow to pay, so settle it as soon as you have the cash.\n\n**Missable**: Paying returns Lucia's necklace if it was left as collateral. This debt is separate from the $15,000 savings target later in the chapter.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/behind-on-payments",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Slam Dunk",
+  "summary": "Lucia goes to Dunk's trailer to hear his plan for getting stronger painkillers.",
+  "body": "**Objectives**\n1. Meet Dunk at his trailer, follow him to the spot behind the dumpster and wait for Doctor Bill at the convenience store.\n2. Follow Bill out of the store to his car.\n3. Drive to the docks and roll slowly through the gate behind the man walking in front of you.\n4. When shooting starts, reverse out of the compound and lose the pursuers.\n5. Pick Bill up after he bails out of the car.\n6. Drive to the airstrip southwest of Port Gellhorn and clear every enemy, including those inside the buildings.\n7. Enter the main building in the centre, then drive Dunk back to his trailer.\n\n**Where players get stuck**: The airstrip fight. Stay behind cover, heal with Zombix, and check the buildings for stragglers before moving on. Do not linger afterwards, because police arrive soon.\n\n**Missable**: Extra cash can be looted at the airstrip before you leave. Dunk sends $1,700 by BuckMe the next day, two robbery spots get marked on the map, and Ambulance Chaser is lost if still undone.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/slam-dunk",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Breakfast Run",
+  "summary": "Lucia heads back to the motel to check on Jason.",
+  "body": "**Objectives**\n1. When Jason has called, go back to the motel room as soon as its icon goes pink, then drive on to Hank's Waffles.\n2. Point your gun at the employees, wait until the register money is set on the counter, and take it.\n3. Get out before the one-minute timer expires; the game moves you to the next location by itself.\n4. Do the same job at the liquor store, then at the thrift store: scare the clerk, collect the cash and return to the car.\n5. Lose the two-star wanted level.\n\n**Where players get stuck**: The last getaway. Narrow off-road trails shake the police much more easily than main roads do. During every robbery, watch the timer at the bottom right.\n\n**Missable**: Nothing. Jason's call may take around half an in-game day, and arrives sooner if you complete other main missions. Finishing grants the Trust trophy, lets you play Jason again, and gives each character a personal vehicle.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/breakfast-run",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Coffee Break",
+  "summary": "After a string of robberies, Jason and Lucia plan their next move over coffee.",
+  "body": "**Objectives**\n1. Go to the motel kitchen, found at the building's southern corner.\n2. Buy Lucia a $2 coffee from the coffee machine.\n3. Return to your car and open the partner menu by holding D-pad Right.\n\n**Missable**: Nothing. Afterwards you can swap between Jason and Lucia whenever you like and direct your partner. A number of optional jobs show up on the map together, doable in whatever sequence you prefer: Impounded Vehicle, Thrillbillies, Hit Kingpin Bowling and Hit Avery Pawn. BuckMe also upgrades your account to Silver with a $100,000 limit, and pays $2,000 interest should you have hit the Chapter 1 savings goal of $5,000.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/coffee-break",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Prepare for Vice City",
+  "summary": "Jason and Lucia need to earn at least $15,000 while Dre'Quan arranges somewhere for them to stay.",
+  "body": "**Objectives**\n1. Build up at least $15,000 between Jason and Lucia.\n2. Earn it through the jobs marked on the map: Afternoon Delight, Thrillbillies, Twist Wrist, Smash, Grab, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle and Veteran Hunted, plus car sales to Moses.\n3. Finish any other outstanding main missions, then go to the motel room once it is marked as the next objective.\n\n**Where players get stuck**: Losing money on death and spending on things that do not pay back. Deposit cash into BuckMe as you earn it. Afternoon Delight alone pays $10,000, so do it early. Hitting the total is not enough by itself; the remaining main missions must also be done, and some in-game time may need to pass.\n\n**Missable**: Nothing in this task, but it leads straight into the chapter's point of no return, so finish Port Gellhorn side content first.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/prepare-for-vice-city",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Afternoon Delight",
+  "summary": "Vicki asks Jason and Lucia to rob her boss at the club where she works and split the cash.",
+  "body": "**Objectives**\n1. Travel to Delights; Lucia enters through the front door.\n2. Playing Jason, hold off until the two bouncers at the back wander away, scale the fence and enter via the open door.\n3. Inside the dressing room, decide between helping with the show and declining.\n4. Make your way to the back office and unlock the safe using the code 2008.\n5. Fight out of the club and flee from the bikers by car.\n6. Give the bag to Vicki. If Jason took part in the show, stop at the store and buy him clothes first.\n\n**Where players get stuck**: Cracking the safe sets off all the security, so be ready to fight at once. Declining to help is faster, though the bikers pursue harder afterwards.\n\n**Missable**: Assisting with the show brings extra scenes and the optional clothes stop; the main payout is identical either way. Vicki transfers $10,000 through BuckMe the following day, and the club holds at least $1,800 more in cash.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/afternoon-delight",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Port Gellhorn",
+  "category": "Chapter 2: Paradise Lost",
+  "title": "Checking Out",
+  "summary": "Jason and Lucia leave the motel for Vice City; this is the Chapter 2 point of no return.",
+  "body": "**Objectives**\n1. Once you have $15,000 saved and every main mission is done, go back to the motel room and use the bathroom door.\n2. Playing Jason, take the bed's shotgun, battle on to the motel cafeteria and rejoin Lucia.\n3. Switch to Lucia, keep firing, kill the biker who rides at you and seize his motorcycle.\n4. Trail Jason's car, shown as the pink dot on the minimap, with no crashes.\n5. When the prompt shows, pull level and hold Square on PlayStation to leap over.\n6. Fire at the tires of the police cars behind you as Jason drives.\n\n**Where players get stuck**: The motorcycle chase. Reckless riding knocks Lucia off, and a death here can set off a bug that removes Jason's marker; if that occurs, restart the mission. Jason might lack healing items, so throw any grenades you carry.\n\n**Missable**: After this, there is no returning in Chapter 2, and the motel is no longer your home. Beforehand, pick up the two motel cards (Vicki and Victor Maravilla), grab whatever you want from the room, bank your money and save manually in a different slot.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/checking-out",
+   "https://gamingpromax.com/gta-6-chapter-2-paradise-lost-walkthrough/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Welcome to Vice City",
+  "summary": "Jason and Lucia arrive in Vice City and meet Jason's old friend Dre'Quan at the Jack of Hearts.",
+  "body": "**Objectives**\n1. Drive into Vice City and stop at the Jack of Hearts club in Crosstown.\n2. Talk to the bouncer, then walk round to the other entrance to meet Dre'Quan.\n3. Optional: accept his cash and throw it for the dancers (walk up, focus on a dancer, throw).\n4. Follow Dre'Quan upstairs.\n5. Drive to the apartment, park in the covered space and go in by the front door: second floor, first door ahead.\n\n**Choice**: turning down the cash gives a shorter version of the mission.\n\n**Good to know**: cars you own are stored at the apartment's covered parking for the rest of the chapter. After the mission a text explains that Pay 'n' Spray shops will now buy and register cars fitted with standard trackers.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Dealer's Choice",
+  "summary": "Jason does a drug deal alongside Dre'Quan to repay a favor owed to Boobie.",
+  "body": "**Objectives**\n1. Go up to the studio at the Jack of Hearts and sit in on Dre'Quan's recording session.\n2. Drive him to the pick-up apartment and wait for Tyrone.\n3. Choose whether to sell the product pure or cut.\n4. Make the sale.\n5. Deal with the man who stops you on the way back.\n6. Drive Dre'Quan to a shop in Southside.\n\n**The choice**: pure product sells without trouble. Cut product gets noticed; offering half price settles it calmly, while holding firm (also the default if the timer runs out) starts a shootout. If that happens, take the money bag from the car's trunk and leave quickly before a two-star wanted level arrives. A peaceful deal earns a Professional reputation bonus. Effects are limited to this mission.\n\n**Notes**: the man on the return trip attacks whatever you say; use fists and get in the car. Leaving the studio session early skips its dialogue choice.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/dealers-choice"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Meet the Heders",
+  "summary": "Jason and Lucia go on a double date with Brian and Lori Heder.",
+  "body": "**Objectives**\n1. Begin with the bag of clothes in the Bayside apartment bedroom. Drive to the rooftop bar in the east of Vice City, then ride the elevator up.\n2. Bring back two drinks, hand one to Lucia, and then stand with Brian at the railing.\n3. Playing Lucia, cross the bridge and look for the white van parked on the right-hand lot; open its back doors to get the disguise.\n4. Head south to the dockyard gate, hold until you are waved through, then park.\n5. Locate the SCOOP container atop the middle stack and use the cut-off tool on its lock.\n6. Take a bike nearby, catch up to the truck, leap onto its trailer, and keep holding the prompt in the car until it backs out.\n7. Shake the police, then drive into the lockup at the northwest corner of the city.\n\n**Where players get stuck**: Cutting the lock is much quicker when the moving bar stays within the marked zone. During the getaway, keep to the highway and avoid collisions until the police lose interest. Should the truck get away, the car can still be obtained from a heavily guarded compound in Salton.\n\n**Missable**: Lucia asks for the Surf and Turf, and ordering it earns a small relationship boost; hurrying her over and over damages it. Both characters keep the cut-off tool for use on other SCOOP containers.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/meet-the-heders",
+   "https://www.theclick.gg/?p=119693",
+   "https://www.powerpyx.com/?p=374603",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Dubious Provenance",
+  "summary": "Jason and Lucia take a statue to an antique store in Capri to have it appraised.",
+  "body": "**Objectives**\n1. Pick up the bag in the Bayside apartment closet, travel to Capri's antique store and try its front door.\n2. Choose whether Halifax keeps the statue, taking his watch as collateral in return.\n3. Come back later after Evelyn has gone. Circle behind the building, climb the stairs, drop onto the lower roof and get in through the window that sits over the air conditioner.\n4. Open up for Jason, then look in the desk drawer in the north corner.\n5. Search room 111 of the Sweet Bay Inn next door, and decide whether Halifax deserves your trust.\n6. Head for the address Evelyn provides: a house in the town's northwest.\n7. Pursue Halifax on a Seashark, then on foot and by bike; as Lucia, use Focus and hit his leg.\n8. Approach him, ring Jason from Lucia's phone and make the closing decision.\n\n**Where players get stuck**: Later parts unlock only after some waiting. Guides disagree about the motel decision; trusting Halifax is the safe pick if you want to see the final part.\n\n**Missable**: Halifax offers the Crowex Octane watch just once. Refuse it and never call him back, and the remainder of the mission disappears when Chapter 3 finishes. The final decision changes nothing except your Criminal Profile. A storage container later holds roughly $2,500 in valuables.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/dubious-provenance",
+   "https://egamers.io/gta-6-dubious-provenance-guide-give-halifax-the-statue-then-shoot-or-spare-him/",
+   "https://www.powerpyx.com/?p=369784",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Mami Knows Best",
+  "summary": "Lucia catches up with her mother, Mia, who has started a real-estate business.",
+  "body": "**Objectives**\n1. Playing Lucia, meet Mia in Peacock Bay, then take her car to the Hamlet house that is up for sale.\n2. Trail Mia through each room, return to the entrance and give her a hand up.\n3. Haul the junk lying on the front lawn over to the blue dumpster.\n4. Go with Mia to the backyard and help drag the mattress from the pool.\n5. The moment the alligator seizes Mia, shoot it.\n6. Once the neighbours have visited, operate the excavator parked over the road to tear into their house and the cars sitting in the driveway, squeezing the claw shut to snatch and crush those cars.\n7. Drive Mia's car to her nearby office.\n\n**Where players get stuck**: Only the alligator can really fail you. Aim and shoot at once, since a slow reaction means Mia dies and the mission ends. For the excavator, just do enough damage to progress; you needn't flatten everything.\n\n**Missable**: How much of the house you destroy is up to you, though the damage lasts for the rest of the game. When the mission ends, Lucia rings her aunt Lorena, and that call lets you transfer $5,000 to her via the BuckMe app, paid in one lump or split across several amounts.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/mami-knows-best",
+   "https://www.powerpyx.com/?p=369785",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Tyrone",
+  "summary": "Jason visits Tyrone to ask about work.",
+  "body": "**Objectives**\n1. Sometime following Dealer's Choice, Tyrone tells Jason that more work is available. This one is Jason-only, so switch to him.\n2. Drive to Tyrone's apartment, the one you went to alongside Dre'Quan, knock, and hold on briefly until you are admitted.\n3. Speak with Tyrone to complete the mission.\n\n**Where players get stuck**: There is no way to fail. Tyrone's greeting varies with whatever you sold him during Dealer's Choice, yet the meeting proceeds regardless.\n\n**Missable**: Going forward, Tyrone will purchase items that Jason gathers from the street, apart from a single exception, which the following mission, Here, Kitty Kitty, picks up.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/tyrone",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Here, Kitty Kitty",
+  "summary": "Jason tracks down Charles to find out where a drug called Kitty Litter is coming from.",
+  "body": "**Objectives**\n1. As Jason, exit Tyrone's apartment in La Perle and hang on for the text showing Charles's photo and Rockridge address.\n2. Once at Charles's home, you can hand the man at the entrance $20 for a tip, or force your way inside and examine the receipt from Aline's Thrift Store lying in the bedroom.\n3. Travel to the homeless camp at the La Perle's northwest edge and smash open the door on the ground floor.\n4. Pursue Charles up the stairs at the far end until you reach the top floor.\n5. After he vaults the wall, descend the stairs again, search his body and collect the bag of Kitty Litter.\n\n**Where players get stuck**: Paying off the man only shows up when Jason holds a minimum of $20; if not, breaking in works and yields the same result. Camp residents can attack mid-chase, so use melee to knock them out instead of firing.\n\n**Missable**: Nothing permanent has been reported; the bribe leaves the chase and the reward unchanged. This mission only appears after you have finished the opening part of Dubious Provenance, and completing it turns Tyrone into a goods drop-off contact.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/here-kitty-kitty",
+   "https://www.theclick.gg/?p=119726",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Send Money to Lorena",
+  "summary": "Jason sends a payment to Lorena.",
+  "body": "**Objectives**\n1. There is nowhere to go for this one: take out the phone.\n2. Pay Lorena through the BuckMe app.\n\nGuides only describe this as a phone payment, with $5,000 going to Lorena across this task and the follow-up. Which character has to send it is not confirmed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Car Service",
+  "summary": "Lucia steals a car for Raul.",
+  "body": "**Objectives**\n1. Roughly a day after Meet the Heders, Raul texts from a blocked number. As Lucia, travel to the marker in Salton, in the south of Vice City.\n2. Check the trunk of the car close to where you start, where you will find a silenced Klose K17 pistol along with flash grenades.\n3. Get up on the white van at the chop shop's north side and move around the yard along the metal roof.\n4. Reach the Schafter V12, which sits next to a small room, in the center of the covered section.\n5. Drive away and lose any police.\n6. Take the car to Leonida Auto World, at the far northwest end of Vice City, and enter its parking lot.\n\n**Where players get stuck**: Two men are loading a van mid-yard and two guards cover the gates. Once a fight breaks out, extra gang members turn up by car, so keep things quiet with the suppressed pistol. A dog frequently rests close to one of the gate guards; harming it badly hurts your criminal profile, so ignore it unless it attacks.\n\n**Missable**: The payout is $3,000. After that, Randy at Leonida Auto World accepts stolen cars carrying standard trackers, as well as the vehicles on his request list.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/car-service",
+   "https://www.theclick.gg/?p=119694",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Send More Money to Lorena",
+  "summary": "Jason sends Lorena a second payment.",
+  "body": "**Objectives**\n1. When the second request comes in, open the phone again.\n2. Send the payment through BuckMe, the same way as the first.\n\nOne guide says the process and amount match the first payment. What triggers the request is not documented.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Top Billing",
+  "summary": "Jason, Lucia and Dre'Quan go to a Real Dimez concert.",
+  "body": "**Objectives**\n1. Following Car Service, take up Dre'Quan's invitation to the Jack of Hearts and find him backstage; the hallway is on the right of the stairs.\n2. Playing Lucia, speak to the host on the front door regarding the Dimez, and afterwards head out to the parking lot.\n3. Get into the car and tail Roxy up to the point a train blocks you.\n4. Pull over at Peewees, place the group's order, then go back to Bae-Luxe's car.\n5. Drive south, close to the VCIA, to the house party and enter via the rear.\n6. Jacki stands in the doorway, so head to the kitchen and release her dog into the yard.\n7. Once Kamal gets to his feet, strike him with a melee attack.\n8. Switch to Jason and throw the switch on the left of the green power box at the street corner; then, as Lucia, walk out behind Roxy.\n\n**Where players get stuck**: Talking your way past Jacki is impossible; the dog scratching at the kitchen door is the answer. Miss the prompt on Kamal and you must force the door of his room and handle him in there.\n\n**Missable**: A man at Peewees begs for money or food; whether you give fries, cash or nothing, only the dialogue differs.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/top-billing",
+   "https://www.theclick.gg/?p=119708",
+   "https://www.powerpyx.com/?p=369798",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Boobie Time",
+  "summary": "Jason drives Boobie around Vice City.",
+  "body": "**Objectives**\n1. Having finished the first part of Dubious Provenance, visit the Jack of Hearts as Jason, tag along behind Boobie and drive his car.\n2. Go a few blocks south to the first pickup and stay in the car while he chats in the lot.\n3. Head southwest to the next stop, sound the horn and hold on.\n4. Continue south into the city centre and stop next to the club by the river.\n5. After the bag of cash is snatched, hop on a Seashark and pursue the thieves along the river.\n6. Run over the bag to pick it up, return upstream and climb into Boobie's car.\n7. Cross the river by car to reach the smoke shop, and enter it together with Boobie.\n\n**Where players get stuck**: The thieves end up looping into a dead end, so stay on their tail along the river. Lose them from a distance and the bag falls into the water; Focus helps you find it.\n\n**Missable**: To get a Professional profile, retrieving the cash is worth more than killing the thieves. Later, Yasmani at the smoke shop becomes a goods drop-off who gives better prices than other fences for jewellery and marked bills.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/boobie-time",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Yasmani's Jewelry Jobs",
+  "summary": "Jason and Lucia rob a series of jewelry stores and sell the takings to Yasmani. (One guide counts this as optional side work rather than a main mission.)",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "First Impressions",
+  "summary": "Jason and Lucia meet Raul for the first time.",
+  "body": "**Objectives**\n1. Following Car Service, visit the garage on Waxman Island and key 2404 into the wall panel.\n2. Playing Lucia, take the car to the meeting spot on Ocean Beach's south side and collect Raul.\n3. When the police show up, fire back as Jason while Lucia drives.\n4. Following the crash, prevent officers reaching the car, switch to Lucia and back out onto the street.\n5. Head towards Rialto Islands and leap the half-raised bridge.\n6. Enter the marked lot, exit fast and grab the van close by.\n7. Leave Raul in Bayside.\n\n**Where players get stuck**: If Jason's health drops during the standoff, heal him from the inventory. While driving, avoid police cars; jumping the bridge is what shakes the chase.\n\n**Missable**: The reward is $3,000. For a Professional or Hardened rating, put cruisers out of action by shooting the tires and engines, and aim at officers' legs; shooting the drivers works too but moves the rating towards Violent.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/first-impressions",
+   "https://www.theclick.gg/?p=119710",
+   "https://www.powerpyx.com/?p=369799",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Caught Slipping",
+  "summary": "Jason and Lucia interrupt a burglary.",
+  "body": "**Objectives**\n1. Once Boobie Time and First Impressions are complete, go back to the Bayside apartment and smash through the stuck door.\n2. Playing Jason, run after the first thief across the neighbouring construction site.\n3. Pull your gun, use Focus, hit the legs, and then sprint over to search the bag.\n4. Switch to Lucia, chase the second thief, bring them down in the same manner, and search the bag they drop.\n5. Meet Jason again outside the apartment, then drive south towards Big House Storage.\n6. Go in after Jason and ride the elevator to the storage unit.\n\n**Where players get stuck**: Failing to keep a thief in view does not end the mission, since the game hands you the other character. If Lucia's thief escapes, they flee to a parked car, and threatening them there makes them drop the bag. One player says it may not start right away, and could begin only when you next return to the apartment.\n\n**Missable**: No permanent losses have been reported.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/caught-slipping",
+   "https://www.powerpyx.com/?p=369808",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Crosstown Traffic",
+  "summary": "Lucia tails a gang member for Raul while Jason meets Karim.",
+  "body": "**Objectives**\n1. Once Car Service is done and Raul has called, begin either as Lucia at Stockyard's Courtyard Bar or as Jason at La Perle's boatyard.\n2. Jason rides a bike downriver after the boats.\n3. Lucia heads for the following metro station, using a scooter, a bike or a run beneath the elevated tracks, then goes up the stairs and gets on the last car.\n4. Move forward to the head of the car, scare the gang member and take his phone.\n5. Jason shoots the pair of gunmen on the dock, continues on following Karim's directions (turning right at the bridge) and leaps over to the target boat.\n6. Lucia knocks out the gang members in melee and presses the emergency Stop button at the train's rear.\n7. Cover the boat from the back seats while Jason steers.\n\n**Where players get stuck**: On the bike, follow the dirt trails beside the bank to keep up. In the boat fight, deal with the nearest boat's crew prior to the gunner on the target. Press Stop before the train arrives at the next station. In the final chase, the back seats hold an assault rifle and body armor; firing at the helicopter pilot through the windshield brings it straight down.\n\n**Missable**: Pays $3,000.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/crosstown-traffic",
+   "https://www.theclick.gg/?p=119711",
+   "https://www.powerpyx.com/?p=369800",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Credit Check",
+  "summary": "Raul invites Jason and Lucia to his base to meet the crew.",
+  "body": "**Objectives**\n1. With Jason and Lucia both present, walk up to the intercom at the marker next to the Vice Vinyl mod shop and use it.\n2. Speak to Raul, head up and choose two masks from Andrea's table, and then grab the Dye Pack Jammer off Karim's desk.\n3. Use the car parked outside to reach the Fleeca in Washington Beach. Put the mask on through the inventory, threaten the guards and clear the four marked drawers behind the counter.\n4. At the second Fleeca, your partner stays in the car while you go in through the back door, force the teller to reveal the safe code, blast the inner door and empty the small safe.\n5. At the final and biggest branch, further to the south, park so the car faces the road, put on the mask once more and clear all four drawers.\n6. When the alarm goes off, fight your way out, part ways with your partner, shake the police, return to the Bayside apartment and answer the door.\n\n**Where players get stuck**: Raul is assessing how neatly you operate. Killing civilians or lingering until the police response grows large can cause the job to be cancelled; disarm or kneecap any guard who pulls a weapon. Leave the third bank's safe alone, as the police are inbound already.\n\n**Missable**: Pays $6,000. Grants the Dye Pack Jammer and marks banks and Payday Loans stores as robbery targets.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/credit-check",
+   "https://www.theclick.gg/?p=119724",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Clonin' Keys, Makin' Gs",
+  "summary": "Jason and Lucia steal a high-end Zorrusso for Randy. (Some guides list this mission as \"Steal the Zorrusso for Randy\".)",
+  "body": "**Objectives**\n1. Travel to Ocean Beach's Hathaway Apartments and scale the wall into the parking garage; Randy gets called on his own.\n2. Open the phone and install the Key Cloner app that Randy sends over (both characters get it).\n3. Look for the Zorrusso on the ground floor's east side, open the door, and operate the Key Cloner: when the indicator goes pink, push in the direction shown, the same way as with the Slim Jim.\n4. Take the car to Randy's showroom, loop around the lot and enter the garage.\n5. Walk with Randy to the board and listen to him explain his Wish List.\n\n**Where players get stuck**: The car's tracker is the red icon over the minimap. Crawl along and the tracker's bar fills up, which reports where you are to the police and gives you a two-star wanted level. Keep the speed up; near the showroom the icon goes grey. When it does fire, police head to the place where it triggered, so you can wipe it by crossing into another district, provided nobody is chasing you at that moment.\n\n**Missable**: The payout is $21,250, plus a $10,000 bonus that applies only when the car arrives without damage. It unlocks the Key Cloner for high-end cars, Randy as a buyer of cloned cars, and the optional Wish List deliveries, which count towards the Supply & Demand trophy.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/steal-the-zorrusso-for-randy",
+   "https://www.theclick.gg/?p=119727",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Sinfrontera National Bank",
+  "summary": "Jason and Lucia scope out the bank as preparations for a heist begin.",
+  "body": "**Objectives**\n1. Once Raul has called, travel to Tequesta's Sinfrontera National Bank, climb the main stairs and enter by the front doors.\n2. Playing Lucia, stay at Jason's side and interact with the table nearby, so that both of you rest against it as customers would.\n3. Switch on Focus, then hold the inspect button at each highlighted point. These are the cameras above the counter, a man in a pink suit standing right behind Jason, a pair of guards by the elevators, and the security panel sitting in between those elevators.\n4. Raul will call you up; go upstairs to join him and Andrea, and take the chair.\n\n**Where players get stuck**: While you scout, stay away from the elevators and any other secure zones, because a guard will halt you for questions.\n\n**Missable**: This mission lists no cash reward, trophies or bonus objectives. Security Expert, the next mission, starts right after it.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Security Expert",
+  "summary": "Jason and Lucia meet a security specialist who could help with the heist.",
+  "body": "**Objectives**\n1. This mission follows straight on from Sinfrontera National Bank. Drive south to the marked house in Waning Sands, drive by it at a crawl, as Jason instructs, and park close by.\n2. Go in on foot behind Jason, who takes you round the rear.\n3. Hold until the guard exits by the back door and walks off, then enter while Jason watches.\n4. Make your way over the hallway into the bedroom area and open the closed door in the northeast corner.\n5. Carry the specialist out behind Jason through the back door, past the side of the house, and place her in the trunk of your car.\n6. Get away fast and drive to Stockyard's planning room.\n\n**Where players get stuck**: Being seen while leaving. Keep close behind Jason while you carry her and the guards stay unaware. You can go loud, but expect two guards in front, another behind, and at least one extra arriving by car, and the shooting draws the police.\n\n**Missable**: There is a collectible watch in the bedroom; take it before you pick her up. Use a car with three seats. No reward is listed.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/security-expert",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Heist Planning",
+  "summary": "Raul puts a crew together for the bank job and sets out the preparation work.",
+  "body": "**Objectives**\n1. You take no direct action here. The entry becomes available once you have finished both Sinfrontera National Bank and Security Expert, and it just tracks progress on the heist preparation (\"Complete prep work\").\n2. Work through the prep missions as they turn up on the map. These are Company Property, then Safe Word, followed by The Missing Link, with Hidden Charges last.\n3. Raul will contact you when every prep mission has been completed, and that closes the entry.\n\n**Missable**: Your results in the prep missions carry forward, so read the notes for Company Property and Hidden Charges before you hurry through them.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/heist-planning",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Ride or Die",
+  "summary": "Jason helps Dre'Quan out.",
+  "body": "**Objectives**\n1. A day or so after Credit Check, Dre'Quan sends a text. Go by yourself as Jason to Crosstown's Jack of Hearts and take a seat on the ledge outside.\n2. Make your way to the Eris store along Downtown's waterfront and obtain a pair of DWNPLY sneakers from the man upstairs holding the bag, to the DJ's right.\n3. Meet Dre'Quan again just inside the club's door, trail him upstairs, and pick Show Shoes with the bouncer.\n4. Go up to DWNPLY, who stands left of the bar, and hold the button to take his keys as he signs.\n5. Sprint to the parking lot, press the horn button, and track the sound to the illuminated VIP spots on the east side.\n6. Swerve to throw the man off the hood, escape the red area, then bring the car to the Stockyard Speedshop.\n\n**Where players get stuck**: The sneakers are priced at $1,580. Bargaining doesn't work, but you can follow the seller outside and grab a basketball off the stand at your right and throw it at him, which makes him drop the bag. While he signs, choosing \"For Me\" shortens the first window, though two further attempts remain.\n\n**Missable**: The staff room on the store's first floor holds a collectible Vice City Narcos card. If you have no sneakers whatsoever, paying the bouncer a $250 bribe does the job as well.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/ride-or-die",
+   "https://www.theclick.gg/?p=119728",
+   "https://www.powerpyx.com/?p=369803",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Company Property",
+  "summary": "Jason and Lucia meet Brian and help with a weapons shipment; saving the cargo is reported to affect the crew's gear in the heist.",
+  "body": "**Objectives**\n1. Once Security Expert is done, find Brian at the bar in Skeeter's, which is in southern Hamlet, and go with him out to his truck.\n2. Drive south of Hamlet to the airfield and put two crates in the truck's rear.\n3. During the airfield raid, follow Pete as Jason into the hangar via the right-hand garage door. Across from that door lie an assault rifle and some health items.\n4. Remain with Pete as he heads out the back and south along the road, then up onto a rooftop, and afterwards among the trees and over the runway to reach the second hangar.\n5. Taxi the plane out, turn onto the runway to the left, accelerate fully and lift off early.\n6. Lucia, in the truck bed, uses the LMG to stop pursuers before they ram you.\n7. Jason lands the damaged plane in the colorful field on the river's right bank.\n\n**Where players get stuck**: The truck defense. Each ram may knock cargo loose, so fire at vehicles before they get close, and reload only when nothing sits right behind you. Ammo never runs out.\n\n**Missable**: The amount of cargo you rescue determines your explosive charges in Hidden Charges (three at most), and keeping every piece gives a Professional bonus. Don't leave Pete behind in the escape; doing so permanently locks some later optional content.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/company-property",
+   "https://www.powerpyx.com/?p=374606",
+   "https://www.theclick.gg/?p=119700",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "The Missing Link",
+  "summary": "Lucia meets Andrea and follows a lead to a cockfight.",
+  "body": "**Objectives**\n1. Once Company Property is done, you play alone as Lucia, heading to Sloppy Molly's in Watson Bay; afterwards trail Andrea across the road and into the warehouse.\n2. Hold until you get the prompt, then join Andrea by the north door, where the bouncer in the white suit stands, and accompany her towards the back.\n3. In the back room, switch your poses to the left and to the right, shooting the photos Monty asks for.\n4. Win the brawl that comes next, then shoot a path out of the building while Andrea does the carrying.\n5. Drive on to the Vice City marker; the pursuers fall away shortly after Hamlet, and about midway the game tells you to change to Jason.\n6. Playing Jason, march the prisoner to the backyard at gunpoint and move the loader up and down as Raul puts his questions.\n\n**Where players get stuck**: In the large cockfight room, further gunmen pour in via the right-hand garage, so watch the doorways and corners. With the loader, never go all the way down into the water, or the interrogation goes badly.\n\n**Missable**: When the first enemy falls, go back to the photo room and take the pistol lying on the floor: Monty's 1922, a variant weapon found nowhere else. Getting through every question cleanly earns a Professional bonus. A last choice closes the mission whichever way you go.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/the-missing-link",
+   "https://www.theclick.gg/?p=119725",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Safe Word",
+  "summary": "Lucia steals a practice safe and learns safecracking.",
+  "body": "**Objectives**\n1. Once Company Property is done, speak with Nicole at Raul's Stockyard compound, then drive the large truck outside to Peacock Estates, at the city's far south.\n2. Playing Jason, crouch past the front gate and down the house's right side; when you get stopped, trail the assistant to the shoot in the backyard.\n3. Go along with it: work the pool skimmer, follow the prompts and then deal with the scripted fight.\n4. Circle back to the door that was blocked before, pass through the initial pair of double doors, step into the office on the hallway's right, and take the remote from the left-hand desk drawer.\n5. Open the window and fix the winch; then Lucia holds the button to pull the safe out.\n6. Tow it west to Felipe's garage and afterwards practice safecracking at the compound.\n\n**Where players get stuck**: The tow. Steer left and right to whip the safe into pursuers, but keep clear of cyclists and the cemetery gravestones, which earn a Psycho rating. For the drill stage, hold the gauges steady and never allow the drill light to turn red.\n\n**Missable**: Cracking the practice safe yields Gil's Kalinga .50 (variant pistol) and $1,500. Lingering on the shoot irritates Lucia. You can put the practice off, and there is a Simplified Mini Games setting.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/safe-word",
+   "https://www.powerpyx.com/?p=369811",
+   "https://www.theclick.gg/?p=119722",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Cooties",
+  "summary": "Lucia helps out on a music-video shoot.",
+  "body": "**Objectives**\n1. Dre'Quan phones around two in-game days once Ride or Die is behind you; drive to the marker in Crosstown.\n2. Playing Lucia, get through the largely scripted shoot by holding the accelerator and drifting the car around the circle with the stick.\n3. When the car comes to a halt, step out, drag the first man away from Roxy, then take on the second one who comes for you.\n4. Optionally join with the bat, then give the spray can a shake and spray the side of the car.\n5. Once the shoot is cut short, keep driving until no chasing car remains and you've left the red area shown on the map.\n6. Make for the studio. The mission finishes with a cutscene when the car breaks down on the way.\n\n**Where players get stuck**: Escaping only registers when you've lost every pursuer and exited the red zone, so keep moving instead of stopping to brawl. Ignore the car's condition; it isn't supposed to make it to the studio.\n\n**Missable**: It unlocks Bae-Luxe's Bat as a weapon. Cooties is also among the missions required before Karim calls you in for Hidden Charges.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/cooties",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "South Leonida Real Estate",
+  "summary": "Lucia meets Mia again and has a run-in with the M7 gang. (Guides place this mission at different points in the chapter.)",
+  "body": "**Objectives**\n1. Several in-game days after Mami Knows Best, read the notice on the door of Mia's Hamlet office, then drive to the house, peek inside and return outside.\n2. Take Mia's car and follow the other vehicle, keeping your distance.\n3. When the car halts in an alley that a van blocks, go on foot, using the door along the alley's southern side.\n4. Drive the group with care to every property Mia proposes, then follow her tour of the last house all the way through to the backyard.\n5. Once gunfire starts, clear the backyard first, then the house's front.\n6. Return indoors and shoot Viper to free Mia.\n\n**Where players get stuck**: While following, a marker above the car turns yellow as it fills when you are too near, so ease back; losing them doesn't fail the mission, as Mia phones Lucia. In the shootout you begin with just a pistol, so grab guns dropped by downed enemies (the man at left is carrying a Kozlov Hind assault rifle) and use the trauma kit that is in the master bedroom.\n\n**Missable**: Mia's $2,000 commission comes in many in-game days afterwards rather than when the mission ends. In the standoff, you may shoot immediately or hold until Mia opens a gap.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Hidden Charges",
+  "summary": "Jason and Lucia set up explosives ahead of the heist.",
+  "body": "**Objectives**\n1. Once Company Property and Cooties are done, take Karim's call and head to Stockyard's planning room (on the map it's labelled \"Prepping the Explosives\").\n2. Take the loaded van downtown and leave it in the alley's marked garage.\n3. East tower: go into the western building (the one with the helipad), take the elevator up to the roof, then climb onto the helipad, walk over the walkway and go up to the tower.\n4. South tower: change characters, pass the pool on foot to reach the elevator, go to the roof and climb the ladder.\n5. West tower: carry a bag to the construction site on the north side, ride the elevator inside on the left, walk around the grey tower and climb the ladder up to the box.\n6. A box on the rooftop contains a parachute; take one, jump, and leave the area where police are searching.\n\n**Where players get stuck**: Construction site workers report you right away, so be quick. Dividing the towers between Jason and Lucia means fewer trips back to the van.\n\n**Missable**: Three charges is the most you can carry, and each cargo box lost in Company Property takes one away. A charge is lost for good if you are killed or busted while holding it. Every charge you plant gives extra time in the chapter's heist.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/hidden-charges",
+   "https://www.theclick.gg/?p=119737",
+   "https://www.powerpyx.com/?p=369816",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "Bricked Up",
+  "summary": "Jason and Lucia do a job for Boobie.",
+  "body": "**Objectives**\n1. When Hidden Charges and the rest of the Chapter 3 missions are finished, Boobie contacts you; meet him at the Bayside apartment.\n2. Drive to Rockridge's Venture Apartments, stop the car beyond the red area and go to the front entrance on foot.\n3. Inside the lobby, go right and speak to the man beside the elevator; then upstairs, knock at the red door that has the slot.\n4. When the building gets raided, battle back along the hallway towards the elevators and go down via the stairs or the elevator.\n5. Clear out the third and second floors, enter the apartment Raymond indicates and help Lucia through the window.\n6. As Lucia, take a car from the lot to the south, pick up Jason beneath the window, lose the police and finish at the Jack of Hearts.\n\n**Where players get stuck**: You only have pistols at first, so take the police long guns; a flashlight-equipped one is useful on the dark third floor. If the elevator stalls, keep hammering the button until the doors give way. A helicopter tails you from the chase's beginning, so look out for roadblocks.\n\n**Missable**: Before moving on from the first room, pick up the red bag at the table's far end; if you skip it, you forfeit the $3,500 payout and a Professional bonus. A car left within the red area gets impounded.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/bricked-up",
+   "https://www.powerpyx.com/?p=369817",
+   "https://www.theclick.gg/?p=119738",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 3: Tits Ass Drug Money",
+  "title": "The Cartel Heist",
+  "summary": "With the plan set, the crew moves on the Sinfrontera National Bank.",
+  "body": "**Requirement**: finish Hidden Charges and every other Chapter 3 main mission, then meet Raul at the planning room in Stockyard.\n\n**Preparation that pays off**: save all the cargo in Company Property (lost cargo means weaker crew weapons) and destroy every cell tower in Hidden Charges.\n\n**Objectives**: blow the cell towers, take the lobby, go down to the vault floor, clear the building and roof, crack the vault, bag the cash, then escape.\n\n**Where players get stuck**\n- Lobby: disarm guards by shooting the gun out of their hands to keep the Professional rating; deal first with anyone heading for the door.\n- Vault floor: protect the crew member disabling security or the alarm goes off and the payout drops.\n- Drill: both bars move and both need adjusting.\n- Loot: take the ten large stacks first. Bagging all ten before the alarm gives the clean getaway and the larger first payment (listed as $150,000 against $100,000); missing one forces a long fight out.\n- Escape: wait until the helicopter sits directly behind the bus before using explosives, or use Focus on the pilot.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/the-cartel-heist"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Ocean Beach",
+  "summary": "Jason and Lucia set themselves up in Ocean Beach.",
+  "body": "**Objectives**\n1. Pack your things and leave the Bayside apartment.\n2. Take the car to the Vice Beach side, find the Y Hotel, leave the car with the valet and go in.\n3. Look for Valentina on the lobby's right-hand side and trail her to the elevator, where she presents Santino, the concierge.\n4. Ride up to floor 7, then go left along the corridor to Room 701 at its far end.\n5. Tag along behind Lucia while she opens up each room of the suite, and use the bedroom wardrobe.\n6. Once Lucia steps out onto the balcony, return indoors; two glasses are waiting on the counter, and you carry one out to her.\n\n**Where players get stuck**: Failing is not possible here. Players mostly lose time locating the room (left from the elevator, last door) and on the final step, since the glasses sit indoors on the counter, not out on the balcony.\n\n**Missable**: Nothing can be lost. Do try the bedroom wardrobe, since new outfits open up from this chapter. The Y Hotel suite becomes the pair's base, and Another Life follows straight away.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/ocean-beach",
+   "https://www.theclick.gg/?p=119984",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Another Life",
+  "summary": "Lucia looks back on her past.",
+  "body": "**Objectives**\n1. This mission comes straight after Ocean Beach and has you playing Lucia in a flashback; start by picking up the phone from the table.\n2. Head down the hallway to its last room and lift Tomas from his crib.\n3. Bring him into the living room and interact with the objects there to calm him down.\n4. Once the prompt shows, raise the volume of the radio on the counter.\n5. Follow the prompts on screen to dance with Tomas around the living room, then sit through the closing scenes.\n\n**Where players get stuck**: This is a brief interactive story scene that cannot be failed. Should nothing seem to happen in the living room, keep trying the highlighted objects until the radio prompt shows up.\n\n**Missable**: Nothing is missable. Finishing it awards the \"Vice City, Baby!\" trophy/achievement, and GTABase lists a BuckMe Black account (with a $2,000,000 limit) as the reward.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/another-life",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Company Cars",
+  "summary": "Jason and Lucia pick up new vehicles.",
+  "body": "**Objectives**\n1. Once Pool Day is over, head down to the lobby of the Y Hotel and speak to Santino, the concierge.\n2. Tell him you are ready to leave; after that, a ride in the hotel's car service takes you to Status Auto Imports.\n3. At the dealership, speak with the salesman who is arguing beside the red car, then walk across the showroom behind Rob.\n4. Pick Jason's car first by getting into the driver's seat and confirming, and repeat the process for Lucia.\n5. Go outside, catch Lucia and race her to the Y Hotel.\n\n**Where players get stuck**: Right after Pool Day Santino's marker may still display a lock icon, but talking to him starts the mission regardless. You cannot really botch the race, and car damage is irrelevant.\n\n**Missable**: Your two picks are the lasting choice here. If speed matters most, the best base stats belong to the Pfister Comet S2; the truck and SUV make a more rounded pair. You can upgrade, customise or sell both cars. Showroom cars can additionally be scanned with the WAiNK app to add them to your collection. Finishing unlocks Lawyer Up, and afterwards the hotel's car service gives you a free ride from the hotel entrance.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/company-cars",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Lawyer Up",
+  "summary": "Jason and Lucia meet a lawyer, Abe Gonzalez.",
+  "body": "**Objectives**\n1. Once Pool Day is done, wait until Valentina calls about a lawyer, then drive to Abe Gonzalez's office in Downtown Vice City.\n2. Talk to the receptionist, then head to the rear of the office and meet Sandy, who assists Abe.\n3. Climb the stairs to Abe's office and sit through the meeting; the cutscene finishes the mission.\n\n**Where players get stuck**: You cannot fail this. It stays hidden until Valentina's call arrives, so with no marker on the map, do other activities until she rings.\n\n**Missable**: Nothing is missable. Note what comes later: once Party Hard is over, Abe contacts you again and wants $75,000 to continue his work, so set aside that much cash. Completing this mission leads on to Valentina's security job, Party Hard.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/lawyer-up",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Party Hard",
+  "summary": "Jason and Lucia work personal security for a celebrity.",
+  "body": "**Objectives**\n1. Link up with Valentina at VCIA, then drive Andrés de León out of the airport, keeping behind the lead car.\n2. Pull over at the marker in Little Cuba so he can get his drink, then continue on to Downtown and the Megamundo offices.\n3. Go in after Andrés, ride the elevator and head to the marked conference room.\n4. When the event comes under attack, disarm and knock out the gunman inside the room, clear out the hallway and loot the radio off the marked body.\n5. Playing Lucia, hug the room's left wall to get to the stairwell and follow the prompts during the fight there.\n6. As Jason, fight your way through the offices to the stairs; as Lucia, shoot the attacker by the elevator and crawl through the vent up to the party floor.\n7. Use the silenced pistol to clear the party floor, then head downstairs, untie Valentina and check the marked door.\n8. Playing Jason, run to the roof, leap onto the helicopter and fight the men aboard.\n9. Fly back and set down on the Megamundo rooftop helipad.\n\n**Where players get stuck**: The party floor. You get no spare ammo for the silenced pistol and being noticed alerts everyone, so stay in cover, drop gunmen singly and avoid the hostages.\n\n**Missable**: Nothing reported. Photo/Shoot opens afterwards.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/party-hard",
+   "https://www.powerpyx.com/?p=369826",
+   "https://www.theclick.gg/?p=120010",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Heavy Lifting",
+  "summary": "Jason and Lucia have a delivery to make.",
+  "body": "**Objectives**\n1. After Raul requests the hard drive, ride the elevator in the storage building up and retrieve it from the locker.\n2. Drive to Raul's houseboat in Leonard County and take the stairs on its right up to the top deck.\n3. Sail south until you reach Ajax Gym, and moor at the dock close by.\n4. Playing Jason, speak to the receptionist who is wearing the blue tank top, then go on J-Wang's tour.\n5. Playing Lucia, change at the marked locker, then hurry to search the backpack in the locker beside it on the left.\n6. Upstairs, Jason keeps up on the treadmill while Lucia uses the leg extension machine; after that, go to the tanning salon.\n7. Enter the tanning room that is second on the right, put the lifting strap you find on the floor onto the tanning bed, then search the bag and read the WhatUp messages on the phone.\n8. Exit, meet Jason near the water, and follow the bodybuilders' car through the night to the Grand Majestic Aparthotel.\n9. Go in after them, ride the next elevator to the top floor and step out onto the roof.\n\n**Where players get stuck**: The tail. The marker above the target car has to stay white; it fills with yellow if you get too close, so back off and put another vehicle in between.\n\n**Missable**: Nothing reported.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/heavy-lifting",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Photo/Shoot",
+  "summary": "Jason, Lucia and Dre'Quan shoot a promo.",
+  "body": "**Objectives**\n1. Once Party Hard is done, head to the marked building in Tequesta and trail Dre'Quan into the elevator and up to the roof.\n2. After the helicopter lifts off you control Lucia: hold up the phone camera and photograph the Dimez posing in the chopper.\n3. When the lobby scene goes badly, pilot the helicopter as Jason and keep sight of the car that is fleeing.\n4. Once the car disappears into a building, carry on as Lucia, riding a bike at street level, and stay on its tail.\n5. Fight through the gang on foot to get to Dre'Quan.\n6. Clear the alley beneath the highway and get to the car at its far end.\n\n**Where players get stuck**: Firing on the car you are chasing achieves nothing, so simply keep it in view. More cars join after the second jump; these can be shot, ideally before they ram you. In the last fight, reinforcements arrive by car on the right, and others pour from the left-hand garage doors.\n\n**Missable**: Nothing reported as missable. The rewards are $6,000 and two unlocked weapons, Roxy's W-10 and Bae-Luxe's W-10.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/photo-shoot",
+   "https://www.powerpyx.com/?p=369828",
+   "https://www.theclick.gg/?p=120013",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Making Gainz",
+  "summary": "As part of Raul's new plan, Lucia visits a gym to get close to someone.",
+  "body": "**Objectives**\n1. Let a pair of in-game days pass after Heavy Lifting, then bring only Lucia to the planning room.\n2. Inside Ajax Gym, head up the stairs, locate Nate next to the weight benches and keep addressing him until he answers.\n3. Work through the exercises in order: the bench press he is spotting, the squat rack, the outdoor deadlift area, and last the free exercise bike over by the pool.\n4. During the lengthy training montage, keep finishing workouts and speaking to Nate.\n5. Exit the gym and meet Jason on the building's north side; then, playing Jason, go by car to the planning room and operate the intercom.\n6. As Lucia again, change at the locker found on the Trauma Floor's right side, speak to Nate, then train by Raina, next by Nate and Francisco, and finally on the stage deadlift.\n7. Reply to Kordell in whatever way suits you, speak with the remaining crew and exit the gym.\n\n**Where players get stuck**: Nate initially ignores Lucia; several conversations with him are needed before the mission advances.\n\n**Missable**: Two things. As of this mission's start, Jason and Lucia can't be seen in public together until VCIA Takedown, so finish any couple activities beforehand. Also, Nate's steroid offer is a permanent decision: refusing is the default, whereas accepting alters Lucia's physique for the remainder of the game.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/making-gainz",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Too Much Baggage",
+  "summary": "Jason scouts the airport and works the baggage side.",
+  "body": "**Objectives**\n1. Once Making Gainz is done, drive to Vice City International Airport, talk to the guard, leave the car in the lot and walk to the office nearby to meet Andrea.\n2. While riding in with Omar, view each white box that the glasses highlight in first person until it goes green.\n3. Trail Omar, board the baggage tug and reverse it up to the pair of trailers to couple them, then take it to the plane at the airport's southern end.\n4. Toss the bags across to Omar with the power bar.\n5. Invent a reason to step away, exit the bay and walk south along the wall to the final set of double doors on your left.\n6. Inside, keep along the left-hand wall until the hallway, pass through the blue door into the security office, step into the restroom, which is on your right, and place the device behind the toilet.\n7. Return to Omar, look straight at him as he talks and let him know you are after the job.\n\n**Where players get stuck**: The bag throws. The bar drifts onward after you let go, so release a little before it hits the middle part. Coupling the trailers also needs a slow, straight reverse.\n\n**Missable**: Nothing reported. This mission and Cash Injections must both be completed before Dirty Work.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/too-much-baggage",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Watch It",
+  "summary": "Jason and Dre'Quan meet a club owner.",
+  "body": "**Objectives**\n1. Once Making Gainz is finished, go to the marked store, walk upstairs, hold back as Dre'Quan handles the clerk, then trail him to the car.\n2. Head south to the Cruda parking lot, use the ramps up to the top level and park next to the marked car.\n3. When the meeting becomes a brawl, help Dre'Quan knock out the pair of men.\n4. Deal with the gunmen who pull up in a car and with the others coming up the stairs.\n5. Return to the car and get away before the police turn up.\n6. Go to Nola, close to the southern tip of Ocean Beach, and pick one of the two mannequin outfits.\n7. Head north to the Doight d'Or hotel and follow Dre'Quan through it and out the rear.\n\n**Where players get stuck**: The rooftop fight gets out of hand fast: the gunmen's car opens fire as soon as it pulls in, so take cover the moment the brawl is over and keep an eye on the stairwell for the next group. Leave promptly afterwards, or a wanted level will follow.\n\n**Missable**: Nothing reported. Dre'Quan covers the cost of the outfit you choose and keeps the other for himself.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/watch-it",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Cash Injections",
+  "summary": "Lucia spends time with Nate and helps out an associate.",
+  "body": "**Objectives**\n1. After Nate sends a text, call him (or let about a day pass until he rings) and meet him at Ocean Beach's Muscle Beach gym.\n2. Trail him to his car, drive some blocks north to the alley behind and lift the trunk for the bag when he requests it.\n3. As the deal goes bad, hit the prompt that knocks the gun out of the hand of whoever stands beside you, then take on the enemies around Nate.\n4. Take the car that was left in the alley and keep behind the one that drove off.\n5. At the motel, clear out the gunmen and get to Nate's car in the lot.\n6. Leave immediately, shaking off the police if they notice you.\n7. Head to the ice cream shop at the northern end of Vice Beach.\n\n**Where players get stuck**: In the chase the driver can't be stopped by gunfire, so focus on keeping pace. At the motel, enemies shoot from the top floor and emerge through side doors, so look at both before you cross the lot.\n\n**Missable**: Nothing reported. Both this mission and Too Much Baggage are required before Dirty Work.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/cash-injections",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Amateur Hour",
+  "summary": "Lucia helps Cisco confront a director.",
+  "body": "**Objectives**\n1. Lucia has done her first workout with the crew; now return to Ajax Gym, where Francisco is on the Trauma Floor stage deadlifting, and speak with him.\n2. Put on a different outfit at Lucia's locker, then trail Cisco through the Trauma Floor's back door to his car.\n3. Drive briefly north to the marked location on Washington Island, park, and take a seat on the bench there until the camper turns up.\n4. Return to Cisco's car and go after the camper; you can both fire at it.\n5. When it comes to a halt, take Cisco back behind Ajax Gym and park in his space.\n\n**Where players get stuck**: Shooting the bodywork makes the chase last forever. Target the camper's tyres instead; once they burst, it stops almost immediately.\n\n**Missable**: Nothing reported as missable. The reward is $1,000.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/amateur-hour",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Dirty Work",
+  "summary": "Jason and Lucia deal with Raina and make new connections.",
+  "body": "**Objectives**\n1. Finish Cash Injections and Too Much Baggage first, then head to the planning room as Jason or Lucia.\n2. Head for Tequesta's Velvet Palm Motel by car.\n3. Playing Lucia, find a lookout spot; the containers that Jason points to give an unobstructed view of the motel's windows.\n4. Playing Jason, hit the button whenever the prompt shows, until he gets a window open.\n5. Playing Lucia, take a photo of the scene through that window.\n6. Playing Jason, circle the building in the car and pick up Lucia in the alley.\n7. On the following day, with Lucia at the gym, head upstairs, go out to the pool and speak to Nate on a lounger.\n\n**Where players get stuck**: Jason's part is a repeating button prompt; answer it every time it appears, or the window will not open. For the photos, a bad lookout spot blocks the view, so stand on the containers.\n\n**Missable**: Nothing reported. The mission stays hidden until both prerequisite missions are done.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/dirty-work",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Adventures in Babysitting",
+  "summary": "Jason works security at a nightclub.",
+  "body": "**Objectives**\n1. Head to Andrés' house on Starfish Island, trail Paulo around to the back, then drive to the nightclub The Vault.\n2. Handle the drunk at the door, bring a drink from the bartender on the left of the first dance floor, then take the group photo.\n3. On the upper level, invite the girls to the booth, confirm the order at the bar, speak to the security staff at the other booth and take your seat again.\n4. Trail Andrés to the DJ booth and the office, then question his friends and locate him in the final restroom stall.\n5. Fetch the package from the car at the far end of the alley outside and take it to the bar in the south-east corner.\n6. Battle out of the club next to Andrés, taking up weapons that enemies drop.\n7. Operate the rooftop LMG during the car getaway, then follow Paulo through the building and over the train tracks to the helipad on the roof.\n8. From the air, shoot down the helicopters chasing you.\n\n**Where players get stuck**: Jason's vision blurs during the club shootout; mash the prompt when he gets tackled. He takes heavy damage on the LMG, so watch his health. Go for the helicopters' tail rotors, and with the rocket launcher hold fire until the lock square goes red.\n\n**Missable**: Hitting civilians in the shootout hurts your Criminal Profile rating.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/adventures-in-babysitting",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Fresh Evidence",
+  "summary": "Jason and Dre'Quan go after some compromising material.",
+  "body": "**Objectives**\n1. Meet Dre'Quan in his Jack of Hearts office and follow him to the car in the alley.\n2. Drive to Starfish Island, scale the wall and boxes to get into the workout room, knock out the guard and stash him in the closet.\n3. Use the Snap Gun on the door at the walkway's end, then pick the key card up off the bedside table in the bedroom.\n4. Drop off the balcony onto the cabanas, then throw a bottle from the pool bar to draw the two guards away.\n5. Grab raw meat from the fridge in the living room and toss it over to the other side of the room to clear your way to the elevator.\n6. In the mural room in the basement, put the right toy into the slot in the wall to open the hidden room.\n7. Copy the files, take guns off the wall, fight your way back up and out, and flee by speedboat from the dock until the police lose track of you.\n\n**Where players get stuck**: A tiger roams the hallway and blocks it, so take the balcony route and use the meat rather than passing it. In the mural puzzle, you want the blue toy showing a hand with a microphone, far right, midway down.\n\n**Missable**: Pays $10,000. Adventures in Babysitting and Watch It must be done first.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/fresh-evidence",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Power Play",
+  "summary": "Jason and Lucia help Kordell's crew and gather intel; an optional mission, Bad Driver!, is reported to become unavailable after this.",
+  "body": "**Objectives**\n1. Playing Lucia, reach the crew's Salton base, chat with the receptionist and take the left-hand hall.\n2. Playing Jason, climb the ladder on the building's right-hand side, cross the roof, drop to the far side and go in through the open door.\n3. On the ground floor, use the Snap Gun on the right-hand door, flip over the whiteboard and photograph its reverse.\n4. Playing Lucia, set out the truck's cones across the road, then pick up an assault rifle from the box that Kordell kicks over.\n5. Keep the police back at the intersection while the crew gets on with the job.\n6. Trail Kordell beneath the highway, up through the construction site and over to the highway.\n7. Take a car and shake off the cops.\n\n**Where players get stuck**: Only the whiteboard's back counts; the room's other items are optional photos. For the getaway, skip the cars pointing at you (those lanes are blocked), run to the far end and pick the compact car that points along the road, then turn right at the first chance once on the highway, which gets you around the roadblock.\n\n**Missable**: Pays $40,000. Child's Play must be completed before this mission.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/power-play",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Child's Play",
+  "summary": "Jason and Lucia help an acquaintance out after an incident.",
+  "body": "**Objectives**\n1. Head to Megamundo HQ in Downtown, playing either character.\n2. Go by car to the quarry, which lies south of VCIA, and continue to the meeting point.\n3. Playing Lucia, mark enemies with the binoculars, then stay to the right, climb stairs and a ladder through the metal structures and get to the room on the upper floor beneath the line of red lights.\n4. Playing Jason, shoot the group ahead of you and retreat to the cars.\n5. Playing Lucia, carry Rafa north on the walkway to the ladder, go down to ground level and then south-east to the door.\n6. Pursue the escaping vehicle first by car and then by bike, with Lucia doing the shooting.\n7. Sprint over to the SUV that sits on the train tracks, cut the seatbelt, then go after the final target up onto the highway.\n\n**Where players get stuck**: During the stealth climb, wait for the two guards heading downstairs to go by before using the silenced pistol on the two at the walkway's corner. Lucia's aim suffers while she carries Rafa; mash the prompt if she is grabbed. A helicopter joins the chase, so shoot its pilot or gunmen.\n\n**Missable**: The map hints at a timer but there isn't one; the game just forces this mission ahead of Power Play. Pays $30,000 and awards the Family Matters trophy.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/childs-play",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Headliners",
+  "summary": "Jason and Lucia help with the Real Dimez launch party at VYB.",
+  "body": "**Objectives**\n1. Meet Dre'Quan at the entrance of Club VYB in Washington Beach and follow the tour.\n2. As Lucia, try the lights in the DJ booth, then exit.\n3. As Jason, hand out the three VIP tables and confirm.\n4. As Lucia, visit Maleek Rivers' booth and, if he was admitted, KD's table for a photo.\n5. As Jason, meet Dre'Quan in the lobby, open the door of the car to his right and lead the guests down to the VIP area.\n6. Remove one of your three groups to free a table.\n7. As Lucia, drop from the balcony and pull the performer off the front right of the stage.\n8. Win Jason's fist fight upstairs, finish Lucia's scene in the green room, then watch the show.\n\n**Where players get stuck**: The upstairs brawler hits hard and takes a long time to drop; dodge patiently and use the knife from the bar counter when it appears.\n\n**Missable**: Table choices set the payout (up to about $50,000). Each guest has an upfront OFFER and FOLLOWERS that earn later; Donatello Lambrini, the Game Developer and KD are a strong trio, and evicting the Game Developer keeps their $50,000. Unlocks Brass Knuckles and the DWNFALL trophy.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/headliners",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Close Surveillance",
+  "summary": "Jason flies a spy drone to watch a group of bodybuilders.",
+  "body": "**Objectives**\n1. Playing Jason, meet Karim beside his van, on the highest level of the marked garage in Ocean Beach.\n2. Pilot the drone to the rooftop bar at The Calique and locate the two targets, who are under the little white shelter, on its northern side.\n3. Hover near enough to fill the listening bar while staying unseen, then spot their car in the alley right of the elevator.\n4. Follow the car from above as it travels to an apartment building.\n5. Go into apartment 405 through the open door on the third balcony that Karim marks.\n6. Set up cameras in these spots: the living room (next to the TV, plus the shelf opposite), the corner of the kitchen counter, atop the fridge, the front-door shelf and the shelf on the bed's right side.\n7. Flip through the cameras to watch, then fly back to the van.\n8. Drive Lucia to the alley close to Ajax Gym.\n\n**Where players get stuck**: Climb and descend with the triggers. While following the car, keep the bar green but never go down to street level. Indoors, keep an eye on the awareness indicator and remain in another room than the resident's, waiting until he leaves the kitchen and opens the bedroom.\n\n**Missable**: Landing the drone at the van (green square) earns a Professional bonus on your Criminal Profile.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/close-surveillance",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Delivery Method",
+  "summary": "Jason goes undercover to help Andrea.",
+  "body": "**Objectives**\n1. Playing Jason, meet Andrea in the planning room.\n2. Take the delivery bike south to the airport's security gate, turn right when you are waved through and go inside the TSS office.\n3. Speak to the receptionist and, once she walks off, plug the flash drive into her PC, then remove it when the hack completes.\n4. Trigger the fire alarm that sits behind reception and wait until everyone has left the building.\n5. Go up to the second-floor Airport Security Department and repeat the process on the computer in the rear office on the left.\n6. Hop back on the bike and leave the airport.\n\n**Where players get stuck**: The hack upstairs is in effect on a timer. If you hang around, a worker returns to the building and you are caught and reported for trespassing. Head directly to the rear office on the left and go as soon as you pull the drive, while staff are still gathered at the muster point over the parking lot.\n\n**Missable**: Entering and leaving without being seen earns a Professional bonus on your Criminal Profile. Becomes available after Power Play.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/delivery-method",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Team Building",
+  "summary": "Lucia meets Kordell and has to prove herself.",
+  "body": "**Objectives**\n1. Playing Lucia, speak to Kordell at Ajax Gym, go out after him and climb into his car in the alley.\n2. Drive to the warehouse, go around its left side and enter by the doorway.\n3. Win the cage fight by defeating the first opponent, then the second, and then taking down the rest together with Kordell.\n4. Return to Kordell's car and drive to the Riverbank Waterside Bar.\n5. Go in behind Kordell to finish the mission.\n\n**Where players get stuck**: The cage fight comes in one stretch without pause. Rely on the block and dodge prompts shown on screen, and answer with melee strikes after a well-timed dodge instead of exchanging blows.\n\n**Missable**: Nothing reported as missable; there is no trophy or listed reward. Becomes available after Power Play.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/team-building",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Fully Catered",
+  "summary": "Jason and Lucia steal a catering truck.",
+  "body": "**Objectives**\n1. Playing either character, head for the airport marker.\n2. Go around to the right of the building that houses the parked trucks, climb up its lower part and cross the roof.\n3. Lower yourself on the left of the catering truck in the middle and break into it.\n4. Take the truck away from the airport, to the drop-off marker in Rockridge.\n5. Once back in the planning room, transfer bundles from the pile into the bags a few times.\n\n**Where players get stuck**: Workers will report you for trespassing if they spot you, because the yard is a restricted zone. Cross the roof slowly; the middle truck's left side tends to be free of staff, and the Slim Jim speeds up the break-in.\n\n**Missable**: Nothing reported as missable; there is no trophy or listed reward. It shows up after Power Play, typically soon following Delivery Method and Close Surveillance.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/fully-catered",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "VCIA Takedown",
+  "summary": "The airport heist goes ahead once every setup mission is complete.",
+  "body": "**Requirement**: all twelve setup missions must be done first: Making Gainz, Too Much Baggage, Amateur Hour, Cash Injections, Dirty Work, Adventures in Babysitting, Power Play, Close Surveillance, Delivery Method, Team Building, Fully Catered and Headliners. Start it from the planning room as either lead.\n\n**Shape of the mission**: enter the airport and reach the cargo terminal, follow the vault manager, reach the network terminal, open the vault, load the plane, fight through police, then a chase sequence on the ground and in the air, ending with a landing in Vice City Bay.\n\n**Where players get stuck**\n- Network terminal: Jason has five minutes on the rooftop with guards on the raised platforms.\n- Police fight: officers come out from behind containers and vehicles.\n- Plane chase: pull alongside the right-hand landing gear so Lucia can board.\n- Truck chase: use Focus on the gunman throwing objects from the back.\n\n**Optional**: stopping the truck's driver without killing him earns a Professional bonus, and an LMG can be picked up and kept during the late defence section. Listed payout: $250,000.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/vcia-takedown"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Tie Up Loose Ends",
+  "summary": "Jason and Lucia wait to hear from Raul after the heist.",
+  "body": "**Objectives**\n1. Once the heist is over, just wait; no map marker exists, only a pink entry in the map's story list.\n2. When Valentina rings with news, call her back using either phone (or pick the objective on the map and it dials for you).\n3. Do other activities until a note turns up at the front desk of the Y Hotel; picking it up completes this mission.\n\n**Where players get stuck**: Sitting and waiting for the message that the objective mentions gets you nowhere. Phoning Valentina back is what brings the next step much sooner; without it, the wait drags on.\n\n**Missable**: Not missable. Yasmani's optional bank job, That's Where the Money Is..., becomes available during this wait and pays well.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/tie-up-loose-ends",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Sunset",
+  "summary": "Jason and Lucia go looking for answers; this is the Chapter 4 point of no return.",
+  "body": "**Objectives**\n1. Answer Valentina's call at the Y Hotel and, as Lucia, ring her back to speed things up.\n2. Pick up the note at the Y Hotel front desk (changing outfits beforehand is possible).\n3. Drive to Ocean Beach Marina and search the houseboat; look in the little bathroom past the left-hand second door.\n4. Battle along the docks to the far end, swapping characters when needed.\n5. Get away by boat, taking turns at steering and shooting, using weapons from the gun locker.\n6. Engage the autopilot, steer between the barges, jump off and keep out of sight.\n\n**Where players get stuck**: The dock fight starts with a high wanted level and enemies attacking from several directions, so keep to cover and take out the police helicopter early. On the boat, ammo is scarce and the game switches characters when the assault rifle is empty.\n\n**Missable**: This is the chapter's point of no return, so complete any side activities you care about before you pick up the note.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/sunset",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Chapter 4: Vice City, Baby",
+  "title": "Starting From Zero",
+  "summary": "The closing mission of Chapter 4.",
+  "body": "**Where it starts:** Begins automatically at the junkyard as soon as Sunset ends; a wiki places the opening at the Fuzzard Drain Canal in Vice-Dale County, but no source names one of the six regions.\n\n**Objectives**\n1. Take the car near the junkyard and drive to Aqua Stadium without the police seeing you.\n2. Climb into the stands and look for Andrea toward the south-west end.\n3. Ditch your car, walk south to the boat storage area and steal the car that is parked in front of the building.\n4. Drive to Big House Storage Inc in Crosstown and go inside.\n5. Follow Mattia's text to the hotel: Lucia rides the elevator and follows the hostess, while Jason goes up to the terrace.\n6. Make the timed choice in the penthouse, then follow Giorgio on the tour and Dardan to the bedroom.\n\n**Where players get stuck**: The police are combing the entire city. If they see you en route to the stadium, the meeting is skipped and you get the item from a drop. Buying new outfits at a clothing store beforehand makes the pair harder to identify, though that is optional. Either way, the penthouse choice leaves the outcome unchanged.\n\n**Missable**: Finishing it closes Chapter 4 and awards the Top Of The World, Ma trophy.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/starting-from-zero",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Bird in the Hand",
+  "summary": "Jason and Lucia steal a new vehicle.",
+  "body": "**Where it starts:** Starts automatically in Giorgio Gallo's penthouse, where Giorgio wakes you.\n\n**Objectives**\n1. Get changed at the wardrobe, descend, and use the door beside the elevators to reach Giorgio in the gym.\n2. Fly to the coast guard base. As Lucia, study every guard group, the drawbridge and the boat moored at the dock.\n3. Switch to Jason and fly toward Vice City's western edge, to the bridge, then south to the marker close to Key Lento.\n4. Skydive down, land by parachute on the boat, and steer it to the marked location south of the base.\n5. After dark, get through the grate and trail Vinny along the sewer.\n6. Reach the hangar by crossing the base, travelling in the back of the truck that Vinny indicates.\n7. Ascend the ladders along the hangar's side and lower yourself through the hatch in the roof.\n8. Back as Lucia, work the console at the walkway's far end to open the hangar doors.\n9. Fend off the soldiers, take the helicopter, and then destroy the helicopters chasing you and both jets.\n\n**Where players get stuck**: Crossing the base is simpler than it appears. Keep to the shadows, whistle so soldiers come one at a time, and wait for trucks to pass before the final dash. With the jets, keep the launcher aimed until the square goes red, then fire.\n\n**Missable**: Get to the roof hatch without being spotted for the Professional bonus.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/bird-in-the-hand",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Taking Liberties",
+  "summary": "A new plan comes together.",
+  "body": "**Where it starts:** Starts automatically in Giorgio's penthouse after Bird in the Hand; Giorgio is in the spa.\n\n**Objectives**\n1. Find Giorgio in the spa.\n2. Go with him to his office.\n\nThis one is all conversation: there is nothing to fail and nothing to miss. Finishing it opens Doggie Bag and VC Baby.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://www.dexerto.com/wikis/gta-6/mission-list/",
+   "https://www.gtabase.com/gta-6/missions/taking-liberties",
+   "https://lootmapped.com/gta-6/walkthrough/taking-liberties/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Doggie Bag",
+  "summary": "Jason and Lucia meet Vinny and search for contraband. (Guides disagree on whether this comes before or after VC Baby.)",
+  "body": "**Where it starts:** In Giorgio's penthouse: Vinny is out by the pool, on the balcony, and speaking to him begins it.\n\n**Objectives**\n1. Playing Lucia, go into the open garage of the docked cruise ship and follow the left-hand hallway so the worker by the shelves does not see you.\n2. Unlock the blue Storage door with the Snap Gun, put the worker inside to sleep, and let the guards leave the gangway before you cross to the ship.\n3. Climb to the upper deck, then take the elevator in the next big area up to the top deck.\n4. Step outside and follow the deck to the southeast until you reach the pool area at the rear, where Rocco the dog waits.\n5. Let Rocco approach, focus on him, give him the drugged biscuit, and lift him after he falls asleep.\n6. Carry him along the deck's edge to the landing zone in the far southeast and get in the helicopter.\n\n**Where players get stuck**: Patrols on the top deck. Descend the stairs to the lower walkways, which are farther from the guards. Lucia's silenced pistol uses non-lethal rounds in this mission, so a headshot takes a guard down quietly.\n\n**Missable**: Loose cash lies in the storage room beyond the blue door. No trophy is attached to this mission; both it and VC Baby have to be completed to unlock Operation Savage Glory.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/doggie-bag",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "VC Baby",
+  "summary": "Mattia gets back in touch and asks for help.",
+  "body": "**Where it starts:** Walk over to Mattia and Kat on the sofas in Giorgio's penthouse.\n\n**Objectives**\n1. Follow Mattia and Kat to the elevator, where Mattia asks for help.\n2. Choose Help Him or Refuse. Refusing ends the mission immediately; helping continues with the steps below.\n3. While Lucia distracts Dardan in the living room, grab the key fob from the couch he was sitting on as soon as his phone goes into the pool.\n4. Return to Mattia at the car elevator, ride down to the garage and pick any of Giorgio's cars.\n5. Drive Mattia to the hospital in the northeast of the city within the time limit, a little under four minutes.\n6. Follow Mattia inside; you are returned to the penthouse afterwards.\n\n**Where players get stuck**: The timed drive is generous, so the real risk is crashing. Drive cleanly rather than flat out, and do not wreck the car.\n\n**Missable**: Neither option pays a reward; the choice only changes the closing scene of this mission. Arriving at the hospital in time earns the mission's top bonus. No trophy is tied to it. Finishing this and Doggie Bag opens Operation Savage Glory.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/vc-baby",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Operation Savage Glory",
+  "summary": "A valuable shipment has to be recovered.",
+  "body": "**Where it starts:** At Giorgio's penthouse, with no marker to visit: it begins by itself after both VC Baby and Doggie Bag, and Vinny is waiting upstairs.\n\n**Objectives**\n1. Playing Lucia, take the boat out to the pier of the bridge and set a charge on each side of the pillar, placing each when the gadget's light turns bright green.\n2. As Jason, snipe the cargo ship's deck clear from the helicopter.\n3. Follow Rocco across the deck, open the containers he stops at with the Cut-off Tool and plant explosives in each.\n4. Hold the deck until the helicopter returns on the left, board it and detonate.\n5. As Lucia, knock out the operator in the bridge control building, raise the bridge and blow up the controls.\n6. Dive after Vinny, mine the boat's hull and unscrew the grate bolts with the drill.\n7. Circle right to the offices, reach the large garage and open the shutter door.\n8. Switch between Jason sniping overhead and Lucia guarding the cargo, then hook the winch on.\n9. Ride the cargo net and use the grenade launcher on pursuers.\n10. Take an elevator out of the penthouse.\n\n**Where players get stuck**: On the net, move to the right side whenever Kevin warns about a tower or the train. When prompted, switch to Jason to shoot the rooftop RPG soldier.\n\n**Missable**: Awards the Snow Storm trophy, $50,000, the Pegassi Towers Residence and its garage, and returns your pre-Chapter 5 weapons, gear and outfits.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/operation-savage-glory",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Honest Abe",
+  "summary": "Jason and Lucia negotiate a deal with Abe.",
+  "body": "**Where it starts:** Once Operation Savage Glory is done, stepping out of the penthouse sets it off; Abe Gonzalez's office is in Downtown Vice City.\n\n**Objectives**\n1. Travel to Abe's office and sit through the meeting.\n\nA single scene with no gameplay to get wrong. Once you walk out of the office the open world is yours again.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/missions/gta-6/",
+   "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+   "https://www.gtabase.com/gta-6/missions/honest-abe",
+   "https://lootmapped.com/gta-6/walkthrough/unfinished-business/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Unfinished Business",
+  "summary": "A deal is nearly done and the player chooses how to settle things; this is the Chapter 5 point of no return.",
+  "body": "**Where it starts:** Starts at Abe's office in Downtown Vice City once you have paid his fee and are ready to continue.\n\n**Objectives**\n1. After Honest Abe, spend the spare time on whatever side content you still want; the story holds until you return to Abe.\n2. Have $150,000 ready, as that is Abe's fee, paid via BuckMe.\n3. Follow the Meet with Abe objective to his office. The game asks if you want to close out the story; choosing Postpone leaves you in free roam.\n4. Confirm and sign the deal, and the game takes you back to Giorgio's penthouse on its own.\n5. Watch the scene with Giorgio to complete this step; it runs directly into Protective Custody.\n\n**Where players get stuck**: Turning up without the $150,000 fee, so earn it first. The other pitfall is confirming by accident, after which the final two missions play back to back until the credits.\n\n**Missable**: This is the point of no return. Save manually in a spare slot beforehand, since missions cannot be replayed and each one overwrites the lone autosave. Family Savings money, the pair's relationship level and their Criminal Profiles all shape how the finale goes, so settle those first. No trophy comes with this mission.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/unfinished-business",
+   "https://www.gtabase.com/gta-6/missions/protective-custody",
+   "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-final-mission-guide-name-preparation/",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "Protective Custody",
+  "summary": "Jason and Lucia work together on one of the last jobs of the story.",
+  "body": "**Where it starts:** Follows straight on from Unfinished Business at Abe's office in Downtown Vice City, with the first playable part back at Giorgio's penthouse.\n\n**Objectives**\n1. As Lucia, pot the 8-ball on the penthouse pool table by banking the cue ball off three cushions.\n2. As Jason, sit on the marked bench at the far southeast corner of Panos Plaza, then walk back to Dardan.\n3. As Lucia, follow the prompts to get free in the transport, shoot the attackers at the door and run until you lose them.\n4. Ride the bike south along the highway.\n5. As Jason, follow Deputy Fitzroy, barricade the door with a locker, then fight upstairs and east to the railing.\n6. Arm up in the armory, fight down the alley to the warehouse and hold its door.\n7. As Lucia, cross the yards from the edge of Hamlet to the warehouse.\n8. Clear the marked enemies, then shoot the mounted gunner in the head between his bursts until the final scene.\n9. Make the closing choice: Shoot appears at once; Take Deal appears beside it only if you wait about a minute.\n\n**Where players get stuck**: Jason starts the precinct with one magazine, so run over fallen enemies for ammo. In the last fight, check vehicle trunks for armor, weapons and healing items.\n\n**Missable**: The closing choice affects which endings remain available, and only Shoot continues into The End of the Road.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/protective-custody",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Leonida Keys",
+  "category": "Chapter 5: Top of the World, Ma",
+  "title": "The End of the Road",
+  "summary": "The final mission of the story.",
+  "body": "**Where it starts:** Starts straight after Protective Custody in the Keys, at Cal's hideout, which one guide places in the hangar at Brian's Marina.\n\n**Objectives**\n1. Equip yourself in the hangar, then leave the pink area on the minimap.\n2. Playing Lucia, fire the helicopter's mounted gun at enemies on the tower balconies.\n3. Switch to Jason, fight toward the office at the rear and step behind the desk.\n4. Back as Lucia, take on the enemy helicopter, then deal with the enemies converging on Jason.\n5. As Jason, climb the collapsed part, circle past the elevators and take the hard drive.\n6. As Lucia, run to the crane's far end and jump when it begins to fall.\n7. As Jason, clear out the garage and haul Lucia from the rubble.\n8. Battle across the garage, scale the area beside the blue car, and drive around the building, shooting the helicopter's two gunmen as you make the jump.\n9. Drive to Cal's house, and from there toward Fleming Key.\n10. At the bridge roadblock, pick between Swim for It and No Surrender.\n\n**Where players get stuck**: Expect roughly 25 minutes before the choice, so bring armor and grenades. Extra body armor lies on the far side of the garage.\n\n**Missable**: The trophy here is named You Gotta Know When to Get Off. The outcome of Swim for It hinges on relationship level, Criminal Profiles and Family Savings ($2,000,000 for the fullest version). Afterwards the game rewinds you to the moment preceding the finale, so you can try it again.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/missions/the-end-of-the-road",
+   "https://gta.wiki/w/Missions_in_GTA_VI",
+   "https://www.gtabase.com/missions/gta-6/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Grassrivers",
+  "category": "Strangers & Freaks: Kirk",
+  "title": "Skunk Apeology 101",
+  "summary": "After picking up Kirk's flyer, look for evidence of the Skunk Ape.",
+  "body": "**Where it starts:** Read one of Kirk's Skunk Ape flyers (one is at Skeeter's bar in Hamlet) and call him; at night he waits by his truck in the swamps near Pelican River.\n\n**Objectives**\n1. Walk through the woods behind Kirk and his drone.\n2. At the nesting site, go through Kirk's conversation options.\n3. Go toward the sound until a circular search zone shows on the map.\n4. Within the zone, examine the feeding site at its centre, then the claw marks on a tree a little to the east.\n5. Chase the creature when it bolts; catching it is impossible.\n6. When you reach the tree line, inspect the carving on the tree and zoom in on it.\n7. When the wild boar appears, sprint back to Kirk's truck (the pink dot on the minimap).\n\n**Where players get stuck**: In daylight the marker does nothing, so sleep in your bed until night if it won't trigger. The woods are very dark: take out the flashlight using the weapon wheel's lower-right slot. The boar sequence is scripted and finishes identically however fast you run, so failing it is not a risk.\n\n**Missable**: Nothing reported as permanently missable. Pays $1,000 (a few players report $500), unlocks Kirk's next job, Search for Tree Effigies, and is listed as needed for 100% completion.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+   "https://egamers.io/how-to-begin-kirks-skunk-ape-mission-in-gta-6/",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Kirk",
+  "title": "Search for Tree Effigies",
+  "summary": "Find carved effigies on trees in Pelican Valley to help Kirk's hunt.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Kirk",
+  "title": "Help Kirk Find Mr. Mangrove",
+  "summary": "Join Kirk on another hunt near Cottonmouth Lake.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Mount Kalaga",
+  "category": "Strangers & Freaks: Bret",
+  "title": "Veteran Hunted",
+  "summary": "Jason helps an old army friend, Bret, with his hunting business near Mount Kalaga.",
+  "body": "**Objectives**\n1. Wait for Bret's text, which arrives some time after Coffee Break, and go to the marker in Lummox County as Jason on his own.\n2. Meet Bret, who hands over a Killtelligence SM-69 hunting rifle.\n3. Drive Bret's truck to the marked spot in the woods.\n4. Get out and use Focus to follow the scent trail, which shifts from white to yellow as you close in.\n5. Aim the rifle or binoculars at the deer and study it.\n6. Kill the deer with the hunting rifle.\n7. Pick up the carcass and load it into the truck bed.\n8. Drive back to the cabin and carry the deer into the processing area.\n\n**Where players get stuck**: The mission will not start as Lucia or with her tagging along. The trip back does not progress until the deer is in the truck, and the delivery only counts once you carry it into the processing area by hand.\n\n**Missable**: One shot to the head or heart keeps the carcass pristine; extra shots lower its quality. Study the deer before firing, since studied animals count toward the 100-animal completion goal. Pays $500 via BuckMe, leaves you with the rifle, and opens Bret's further hunting jobs (purple map markers).",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+   "https://egamers.io/gta-6-hunting-guide-how-to-finish-veteran-hunted-with-bret/",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Strangers & Freaks: Yago",
+  "title": "Join a Street Race",
+  "summary": "Race the Hit 'n' Run VC crew for cash.",
+  "body": "**Where it starts:** Shortly after Dealer's Choice, Manuel puts Jason in a group chat. The race then shows up on the map in Salton, with Yago waiting at the start line.\n\n**Objectives**\n1. At the meet, hire one of the three available cars; prices range from $600 to $900.\n2. Take your place on the starting line, where Yago gets introduced.\n3. Drive the race through to the finish line.\n4. Speak to Yago once it ends; he gets in touch later with additional work.\n\n**Where players get stuck**: Taking the cheapest hire makes the race clearly harder. The $900 car has the best stats of the three, making a win much likelier.\n\n**Missable**: Payout depends on where you finish, up to $3,000 for first place. The race is optional, but it is the sole route into Yago's strand, which continues through Bumper to Bumper, then Race Against Yago, then Brother to Brother, and counts toward the Strangers & Freaks trophy. This mission has no trophy of its own.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Strangers & Freaks: Yago",
+  "title": "Bumper to Bumper",
+  "summary": "Jason shows Yago the ropes.",
+  "body": "**Where it starts:** Go to Yago's restaurant in Little Cuba a few in-game days after Join a Street Race (Jason only).\n\n**Objectives**\n1. Inspect the car that Yago wants to race, then take it to the mod shop close by.\n2. At the shop, go into Pro Builds, then Full Kits, then choose Custom Street Racing Build; after that pick Performance, then Boost, then Nitrous Boost, and leave; Yago foots the bill.\n3. Drive to the marked meeting spot, which is where you first raced him.\n4. Park and trail Yago on foot as he speaks with the other drivers.\n5. Drive the race through to the finish.\n6. Get out of the police search area when the cops show up at the finish line.\n7. Head to the meetup point in the north of Vice City.\n\n**Where players get stuck**: A lock on the mission icon means Yago is unavailable for now: sleep in your apartment and return in the afternoon or evening. Police pursuit starts as you cross the finish line, so keep your speed up instead of easing off after the race.\n\n**Missable**: The race gives no prize money; the mission itself pays $500. Watch your phone after it: Race Against Yago turns up a few in-game days on, and once its message appears the clock is ticking.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper",
+   "https://www.powerpyx.com/?p=369814",
+   "https://www.theclick.gg/?p=119777",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Strangers & Freaks: Yago",
+  "title": "Brother to Brother",
+  "summary": "Jason backs Yago up when he calls.",
+  "body": "**Where it starts:** Jason only. When Yago's message arrives, go to Little Cuba and use the rear entrance of the restaurant El Rincon Notorio.\n\n**Objectives**\n1. Go to the deal spot in West Vice City and leave your car beside the race car.\n2. Walk with Yago and Manuel to the meeting with the Guardia Brother who runs things.\n3. As gunfire erupts, grab the bag from the spot where the dealer fell.\n4. Battle back to your car; stay close to Yago while you do, so that he remains covered.\n5. Pursue Yago's car until it crashes, then walk to the wreck.\n6. Make the closing decision at the wreck: use the button prompt to try forcing the door open, or leave.\n\n**Where players get stuck**: The entire gang fires simultaneously and the way back to the car is a running battle; the guide recommends staying close to Yago all the way so he stays protected.\n\n**Missable**: The bag only matters if you pick it up during the fight; afterwards you can sell it to a fence for cash. Leaving at the wreck adds a Ruthless mark to your Criminal Profile; guides say the scene's outcome is otherwise identical either way. You are rewarded with Yago's Elegy (keep it in a garage, or sell it to a Pay 'n' Spray) and strand progress toward the Strangers & Freaks trophy. The shootout also lets you collect gang weapons for the Weapons progress list.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+   "https://www.theclick.gg/?p=119784",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Vice City",
+  "category": "Strangers & Freaks: Billy",
+  "title": "Mall Rats",
+  "summary": "Join Billy's crew on a job.",
+  "body": "**Where it starts:** Billy's job is marked in Ocean Beach; meet him alone behind the Malibu.\n\n**Objectives**\n1. Take the dirt bike you are given and trail Billy's crew via a parking garage into the shopping mall.\n2. Stop outside the jewelry store, leave the bike and run in.\n3. Break the display cases and grab their contents.\n4. Clear the safe in the rear room, either by blowing it open with explosives or by waiting for Billy to extract the code from the staff.\n5. Ride out of the mall again and stick with Billy while the police respond outside.\n6. Follow the extra crew members to the van and ride the bike into its back.\n\n**Where players get stuck**: The job can't be started while your partner is with you, and Billy can take a long stretch of Chapter 3 to get in touch. During the escape, crashing is the chief danger: keep tight behind Billy and take his line instead of choosing your own route. Bring good weapons.\n\n**Missable**: One guide gives the safe code as 4207 but warns it may differ. Pays $12,000 and leads to The Impaler.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/mall-rats",
+   "https://www.powerpyx.com/?p=372109",
+   "https://www.theclick.gg/?p=119772",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Ambrosia",
+  "category": "Strangers & Freaks: Billy",
+  "title": "The Impaler",
+  "summary": "Retrieve a particular car from a police impound for Wyman and Billy.",
+  "body": "**Where it starts:** After Mall Rats, wait for Billy's call and reply to Wyman's text; the job is then marked at the police impound in Ambrosia.\n\n**Objectives**\n1. Scale the fence to enter the impound lot.\n2. Locate the lone black-and-white police cruiser at the rear, with two officers beside it.\n3. Take care of the two officers, either quietly or with weapons.\n4. Get into the car, press the button on the main gate's left side so that it opens, and drive away.\n5. Shake off the wanted level.\n6. Head for the drop-off that appears next, leave the car in the tunnel and walk off.\n\n**Where players get stuck**: Expect to have three wanted stars as you leave. The tunnel on the railway north of Ambrosia is the reliable way out, since the police will not trail you along the rails; zoom the map in and look for the thin grey lines of the tracks. The main gate remains closed until you hit the button next to it.\n\n**Missable**: Hand over the car undamaged. No cash reward or trophy is listed for this job; finishing it leads to Billy's last mission, Hometown Heroes.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/the-impaler",
+   "https://www.powerpyx.com/?p=372110",
+   "https://www.theclick.gg/?p=119768",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "Ambrosia",
+  "category": "Strangers & Freaks: Billy",
+  "title": "Hometown Heroes",
+  "summary": "Take part in the crew's biggest job.",
+  "body": "**Where it starts:** Billy texts some time after The Impaler. The meeting point is the Thrillbilly Mud Club; it is in Kelly County, and one wiki puts that in Ambrosia.\n\n**Objectives**\n1. Meet up with the crew; arriving as one protagonist means the opening scene brings in the other.\n2. Playing Jason, trail the bikers in the modified police car to the race track and drive across the hill to reach the course.\n3. Keep ramming the other racers until control passes to Lucia.\n4. Playing Lucia, ride after Billy, park the bikes outside and walk into the track's office.\n5. Clear out the safe, which has already been opened.\n6. Fight off the ambush on the return to the bikes, then ride with Billy and cover him when he halts.\n7. Playing Jason, drive to the sugar factory and battle up to the upper floors to locate Lucia.\n8. Shoot a path out of the building, commandeer whatever vehicle you like and get clear.\n\n**Where players get stuck**: The two escort sections are where you can fail: stay close to Billy when he stops for a crew member, and keep both Billy and your partner alive as you leave the factory, instead of rushing on ahead.\n\n**Missable**: You keep $10,000 and earn The Lone Rider trophy for completing Billy's strand. One guide notes this strand does not count toward the Strangers & Freaks trophy.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtabase.com/gta-6/strangers/hometown-heroes",
+   "https://www.powerpyx.com/?p=372111",
+   "https://www.theclick.gg/?p=119763",
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Andy",
+  "title": "Climbing the Cellerichain",
+  "summary": "Lucia delivers products for Cellerica.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Andy",
+  "title": "Pay the Cellerica Fee",
+  "summary": "Lucia pays her initiation fee.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Andy",
+  "title": "Peach!",
+  "summary": "Lucia attends her initiation at the Cellerica campus.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Andy",
+  "title": "Read the Label",
+  "summary": "Lucia returns one of the group's stolen vans.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Andy",
+  "title": "Puff Puff Pass",
+  "summary": "Lucia sorts out a problem for Cecilia at the Paper Boys warehouse.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Pilot Pete",
+  "title": "The Last Mile: Passing the Torch",
+  "summary": "Jason flies Pete's plane and makes his drops.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Pilot Pete",
+  "title": "The Last Mile: Backseat Pilot",
+  "summary": "Jason makes another round of drops from Wild Hog Airfield.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Pilot Pete",
+  "title": "Pete's Deliveries: Southpoint Airfield",
+  "summary": "Jason makes airdrops starting from Mariana County.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Pilot Pete",
+  "title": "Pete's Deliveries: Avery Allen & Co.",
+  "summary": "Jason makes airdrops starting from Kelly County.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ },
+ {
+  "kind": "MISSION",
+  "region": "",
+  "category": "Strangers & Freaks: Pilot Pete",
+  "title": "Deliver Packages",
+  "summary": "Jason completes Pete's final delivery run.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/side-missions/gta-6/strangers/"
+  ]
+ }
+]
