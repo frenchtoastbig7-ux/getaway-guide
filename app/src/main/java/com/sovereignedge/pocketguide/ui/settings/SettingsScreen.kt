@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -55,6 +57,8 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit, onXboxSync: () -> Unit = {
     var keyStatus by remember { mutableStateOf<String?>(null) }
     var testing by remember { mutableStateOf(false) }
     var confirmWipe by rememberSaveable { mutableStateOf(false) }
+    var showLicences by rememberSaveable { mutableStateOf(false) }
+    val uri = LocalUriHandler.current
 
     Scaffold(
         topBar = {
@@ -73,6 +77,8 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit, onXboxSync: () -> Unit = {
                 Toggle("Spoiler-free AI", "Asks any AI you use from here not to spoil the story past where you are.", settings.spoilerFree) { app.settings.setSpoilerFree(it) }
             }
 
+            // Only in builds made with an Xbox app registration; otherwise the feature does not exist for the player.
+            if (app.xbox.available) {
             GroupLabel("Catch up with the game")
             Section {
                 Text("Xbox achievements", style = MaterialTheme.typography.titleMedium)
@@ -83,6 +89,7 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit, onXboxSync: () -> Unit = {
                 )
                 Spacer(Modifier.height(12.dp))
                 OutlinedButton(onClick = onXboxSync) { Text("Sync from Xbox") }
+            }
             }
 
             GroupLabel("AI extras (optional)")
@@ -159,21 +166,42 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit, onXboxSync: () -> Unit = {
                 Text(
                     "An unofficial, fan-made companion. Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. " +
                         "Grand Theft Auto is a trademark of Take-Two Interactive Software, Inc. This app contains no game artwork or files.\n\n" +
-                        "The built-in guide was written for this app from public sources and can be wrong or out of date; AI drafts are marked as such.\n\n© 2026 Sovereign Edge Inc. Licensed under the Apache License 2.0.",
+                        "The built-in guide was written for this app from public sources and can be wrong or out of date; AI drafts are marked as such. " +
+                        "Site maps are traced from the community map at gtadb.org (CC BY 4.0).\n\n© 2026 Sovereign Edge Inc. Licensed under the Apache License 2.0.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+                Spacer(Modifier.height(8.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    TextButton(onClick = { uri.openUri(PRIVACY_URL) }) { Text("Privacy") }
+                    TextButton(onClick = { uri.openUri(SOURCE_URL) }) { Text("Source code") }
+                    TextButton(onClick = { showLicences = true }) { Text("Licences") }
+                }
             }
             Spacer(Modifier.height(32.dp))
         }
     }
+
+    if (showLicences) AlertDialog(
+        onDismissRequest = { showLicences = false },
+        confirmButton = { TextButton(onClick = { showLicences = false }) { Text("Close") } },
+        title = { Text("Open-source licences") },
+        text = {
+            Text(
+                OPEN_SOURCE.joinToString("\n\n") { (name, licence) -> "$name\n$licence" },
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+            )
+        },
+    )
 
     if (confirmWipe) ConfirmDialog(
         title = "Erase all guide data?",
         text = "Every playthrough, list, written page, tick and map pin is deleted, along with your map picture. This can't be undone. Your API key stays.",
         confirmLabel = "Erase",
         onConfirm = {
-            scope.launch {
+            // On the app's scope, not the screen's: leaving Settings mid-way must not stop the guide coming back.
+            app.scope.launch {
                 app.repo.wipe()
                 app.settings.setActivePlaythrough(0)
                 // The built-in guide comes straight back; only the player's own additions and progress are gone.
@@ -210,3 +238,16 @@ private fun Toggle(title: String, body: String, checked: Boolean, onChange: (Boo
         Switch(checked = checked, onCheckedChange = onChange)
     }
 }
+
+private const val PRIVACY_URL = "https://github.com/frenchtoastbig7-ux/getaway-guide/blob/main/PRIVACY.md"
+private const val SOURCE_URL = "https://github.com/frenchtoastbig7-ux/getaway-guide"
+
+/** What the app is built from, and under which licence. */
+private val OPEN_SOURCE = listOf(
+    "AndroidX and Jetpack Compose (Google)" to "Apache License 2.0",
+    "Kotlin and kotlinx.coroutines (JetBrains)" to "Apache License 2.0",
+    "OkHttp (Square)" to "Apache License 2.0",
+    "Anthropic Java SDK" to "MIT License",
+    "Jackson (FasterXML)" to "Apache License 2.0",
+    "Community map of Leonida, gtadb.org and contributors" to "Creative Commons Attribution 4.0; outlines simplified and redrawn",
+)

@@ -67,12 +67,12 @@ class XboxSync(
     fun onRedirect(uri: Uri?): Boolean {
         if (uri == null || !available || uri.scheme != XboxLive.redirectScheme(BuildConfig.XBOX_CLIENT_ID)) return false
         val pending = secrets.secret(PENDING)?.split('|')
+        // A redirect nobody asked for, or one whose state does not match, is ignored: it is not this sign-in, and
+        // a sign-in in progress carries on.
+        if (pending == null || pending.size != 3 || uri.getQueryParameter("state") != pending[0]) return true
         secrets.removeSecret(PENDING)
         val code = uri.getQueryParameter("code")
         when {
-            // A redirect nobody asked for, or one whose state does not match, is dropped: it is not this sign-in.
-            pending == null || pending.size != 3 || uri.getQueryParameter("state") != pending[0] ->
-                _state.value = State.Failed("That sign-in did not match the one this app started. Try again.")
             uri.getQueryParameter("error") == "access_denied" -> _state.value = State.Idle
             code.isNullOrEmpty() -> _state.value = State.Failed(uri.getQueryParameter("error_description")?.substringBefore('\n') ?: "Microsoft sign-in did not finish.")
             else -> scope.launch { fetch(code, pending[1], pending[2].toLongOrNull() ?: 0L) }

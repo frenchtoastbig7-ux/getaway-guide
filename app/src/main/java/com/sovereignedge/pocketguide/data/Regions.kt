@@ -53,7 +53,7 @@ object Regions {
             listOf(0.2642f to 0.9744f, 0.3302f to 0.9628f, 0.4057f to 0.9674f, 0.4245f to 0.9791f, 0.3585f to 0.9884f, 0.2830f to 0.9884f),
             listOf(0.0377f to 0.9302f, 0.0755f to 0.9070f, 0.1321f to 0.8977f, 0.1792f to 0.9186f, 0.1849f to 0.9535f, 0.1415f to 0.9767f, 0.0755f to 0.9791f, 0.0415f to 0.9593f),
             listOf(0.0283f to 0.9302f, 0.0244f to 0.9442f, 0.0151f to 0.9500f, 0.0058f to 0.9442f, 0.0019f to 0.9302f, 0.0058f to 0.9163f, 0.0151f to 0.9105f, 0.0244f to 0.9163f),
-        ), 0.7547f to 0.9302f, focus = 0.4245f to 0.9360f, zoom = 1.6f),
+        ), 0.3500f to 0.9150f, focus = 0.4245f to 0.9360f, zoom = 1.6f),
     )
 
     // ---------- Scenery: belongs to no region, drawn for recognisability ----------

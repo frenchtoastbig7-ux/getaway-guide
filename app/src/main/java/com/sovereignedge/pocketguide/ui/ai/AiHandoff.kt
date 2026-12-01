@@ -7,6 +7,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
+import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -40,39 +41,33 @@ import com.sovereignedge.pocketguide.ai.Prompts
 import com.sovereignedge.pocketguide.data.Entry
 import com.sovereignedge.pocketguide.data.Kind
 import com.sovereignedge.pocketguide.ui.common.AppIcon
+import com.sovereignedge.pocketguide.ui.common.GroupLabel
 import com.sovereignedge.pocketguide.ui.common.Monogram
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /**
  * An assistant the player may already pay for. The app never signs in to it or sees the answer: it hands the
- * question to the provider's own app (or website), where the player is signed in to their own subscription.
- * [prefill] is the provider's link that opens a new chat with the text already typed, where one exists.
+ * question to the provider's own app, or to its website in the phone's browser, where the player is signed in to
+ * their own subscription. [prefill] is the provider's link that opens a new chat with the text already typed.
  */
-enum class AiProvider(
-    val label: String,
-    val maker: String,
-    val appPackage: String,
-    val site: String,
-    val prefill: String?,
-    /**
-     * Whether the provider's site can be used in the in-app panel. Google refuses sign-in from browsers embedded in
-     * other apps, so Gemini opens in its own app or the phone's browser instead.
-     */
-    val inApp: Boolean,
-) {
-    CLAUDE("Claude", "Anthropic", "com.anthropic.claude", "https://claude.ai/new", "https://claude.ai/new?q=", true),
-    CHATGPT("ChatGPT", "OpenAI", "com.openai.chatgpt", "https://chatgpt.com/", "https://chatgpt.com/?q=", true),
-    GEMINI("Gemini", "Google", "com.google.android.apps.bard", "https://gemini.google.com/app", null, false),
+enum class AiProvider(val label: String, val maker: String, val appPackage: String, val site: String, val prefill: String?) {
+    CLAUDE("Claude", "Anthropic", "com.anthropic.claude", "https://claude.ai/new", "https://claude.ai/new?q="),
+    CHATGPT("ChatGPT", "OpenAI", "com.openai.chatgpt", "https://chatgpt.com/", "https://chatgpt.com/?q="),
+    GEMINI("Gemini", "Google", "com.google.android.apps.bard", "https://gemini.google.com/app", null),
+    ;
+
+    fun installed(context: Context): Boolean = runCatching { context.packageManager.getPackageInfo(appPackage, 0) }.isSuccess
 }
 
 /** Links longer than this are unreliable, so longer questions go by clipboard instead. */
 internal const val MAX_LINK_TEXT = 1800
 
 /**
- * Sends [prompt] to [provider]: shared straight into its app when installed, otherwise its website is opened, with
- * the text pre-typed where the provider supports that. The text is always put on the clipboard as well, so the
- * player can paste it if the hand-off lands on an empty chat.
+ * Sends [prompt] to [provider]. With its app installed, the question is shared straight into it. Otherwise the
+ * provider's website opens in a Custom Tab: the phone's own browser, shown over the guide, so the player's existing
+ * sign-in, "Continue with Google", passkeys and bot checks all work as they do in the browser. The guide cannot see
+ * into it. The text is always put on the clipboard too, for a chat that opens empty.
  */
 fun handOff(context: Context, provider: AiProvider, prompt: String) {
     context.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText("Question for ${provider.label}", prompt))
@@ -82,12 +77,15 @@ fun handOff(context: Context, provider: AiProvider, prompt: String) {
         context.startActivity(share)
         return
     } catch (_: ActivityNotFoundException) {
-        // Not installed (or it doesn't take shared text): fall through to the website.
+        // Not installed (or it doesn't take shared text): open the website instead.
     }
-    val link = provider.prefill?.takeIf { prompt.length <= MAX_LINK_TEXT }?.let { it + Uri.encode(prompt) } ?: provider.site
+    val prefilled = provider.prefill != null && prompt.length <= MAX_LINK_TEXT
+    val link = if (prefilled) provider.prefill + Uri.encode(prompt) else provider.site
     try {
-        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-        Toast.makeText(context, "Question copied. Paste it if the chat opens empty.", Toast.LENGTH_LONG).show()
+        CustomTabsIntent.Builder().setShowTitle(true).setShareState(CustomTabsIntent.SHARE_STATE_OFF).build()
+            .apply { intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) }
+            .launchUrl(context, Uri.parse(link))
+        if (!prefilled) Toast.makeText(context, "Question copied. Paste it into the chat.", Toast.LENGTH_LONG).show()
     } catch (_: ActivityNotFoundException) {
         Toast.makeText(context, "No browser to open ${provider.label}. The question is on your clipboard.", Toast.LENGTH_LONG).show()
     }
@@ -99,7 +97,7 @@ fun handOff(context: Context, provider: AiProvider, prompt: String) {
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (AiProvider, String) -> Unit, onOpenChat: () -> Unit) {
+fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenChat: () -> Unit, onOpenSettings: () -> Unit) {
     val context = LocalContext.current
     val entry by produceState<Entry?>(null, entryId) {
         value = entryId?.let { withContext(Dispatchers.IO) { app.repo.entryNow(it) } }
@@ -120,8 +118,8 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
         Column(Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp)) {
             Text("ASK YOUR OWN AI", style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
             Text(
-                "Opens the assistant you already pay for, here inside the guide, with your question and your playthrough filled in. " +
-                    "You sign in on its own page with your own account; the guide never sees your login or the chat.",
+                "Uses the assistant you already have: its app if it is on this phone, otherwise its website in your browser, " +
+                    "with your question and your playthrough filled in. You stay signed in with your own account; the guide never sees your login or the chat.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(horizontal = 24.dp),
@@ -133,13 +131,14 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
                 maxLines = 4,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 12.dp),
             )
+            GroupLabel("With your subscription")
             AiProvider.entries.forEach { provider ->
                 Row(
                     Modifier.fillMaxWidth()
                         .clickable(enabled = question.isNotBlank()) {
                             val prompt = Prompts.handOff(question.trim(), brief, entry, app.settings.current.spoilerFree)
                             onDismiss()
-                            if (provider.inApp) onOpenPanel(provider, prompt) else handOff(context, provider, prompt)
+                            handOff(context, provider, prompt)
                         }
                         .padding(horizontal = 24.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically,
@@ -149,7 +148,7 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
                     Column(Modifier.weight(1f)) {
                         Text(provider.label, style = MaterialTheme.typography.titleMedium)
                         Text(
-                            if (provider.inApp) provider.maker else "${provider.maker}  ·  opens outside the guide (Google blocks sign-in inside other apps)",
+                            if (provider.installed(context)) "${provider.maker}  ·  opens the ${provider.label} app" else "${provider.maker}  ·  opens ${Uri.parse(provider.site).host} in your browser",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -157,24 +156,29 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
                     AppIcon(R.drawable.ic_chevron, null, Modifier.size(20.dp))
                 }
             }
-            // Only for players who chose to add an API key: the chat built into the app.
-            if (app.settings.current.hasApiKey) {
-                Row(
-                    Modifier.fillMaxWidth().clickable { onDismiss(); onOpenChat() }.padding(horizontal = 24.dp, vertical = 10.dp),
+            // The other way in: an API key, billed by use. Players with one get the chat built into the app.
+            GroupLabel("With an API key")
+            val keyed = app.settings.current.hasApiKey
+            Row(
+                    Modifier.fillMaxWidth().clickable { onDismiss(); if (keyed) onOpenChat() else onOpenSettings() }.padding(horizontal = 24.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Monogram("K")
                     Spacer(Modifier.width(16.dp))
                     Column(Modifier.weight(1f)) {
-                        Text("Built-in chat", style = MaterialTheme.typography.titleMedium)
-                        Text("Uses your Claude API key", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(if (keyed) "Built-in chat" else "Add a Claude API key", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            if (keyed) "Answers here in the guide, billed to your API account"
+                            else "For a chat inside the guide and AI-written pages. Billed by use; Claude Max includes monthly API credits.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
                     }
                     AppIcon(R.drawable.ic_chevron, null, Modifier.size(20.dp))
                 }
-            }
             Spacer(Modifier.height(4.dp))
             Text(
-                "Tip: sign in with your email, not \"Continue with Google\", which Google blocks inside other apps. " +
+                "Subscriptions can't power features inside other apps, so the answer appears in the assistant itself. " +
                     "Getaway Guide is not affiliated with any of these services.",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,

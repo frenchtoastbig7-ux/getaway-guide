@@ -1,0 +1,4 @@
+• Walkthrough maps now show the real place: building outlines, roads and shoreline, north up and to scale, for 38 missions and 26 hideouts.
+• Ask your own AI opens Claude or ChatGPT in its app or your browser, so you stay signed in with your own account. A Claude API key is still an option.
+• New app icon.
+• Your playthroughs, ticks and notes are now included in Android's backup.

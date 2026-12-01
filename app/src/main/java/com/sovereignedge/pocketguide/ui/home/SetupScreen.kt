@@ -36,6 +36,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -72,7 +73,10 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
     var loaded by remember { mutableStateOf<Playthrough?>(null) }
     var name by rememberSaveable { mutableStateOf("") }
     var notes by rememberSaveable { mutableStateOf("") }
-    var setup by remember { mutableStateOf(Setup()) }
+    var setup by rememberSaveable(stateSaver = Saver<Setup, String>(save = { it.toJson() }, restore = { Setup.parse(it) })) { mutableStateOf(Setup()) }
+    // True once the stored playthrough has been read into the fields; after that, restored answers win.
+    var filledIn by rememberSaveable { mutableStateOf(false) }
+    var saving by remember { mutableStateOf(false) }
     // Whether the player has touched goals or suggestions themselves; until then they follow the chosen styles.
     var goalsTouched by rememberSaveable { mutableStateOf(playthroughId != 0L) }
     var confirmDelete by remember { mutableStateOf(false) }
@@ -81,9 +85,12 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
     LaunchedEffect(playthroughId) {
         if (!isNew) withContext(Dispatchers.IO) { app.repo.playthroughNow(playthroughId) }?.let {
             loaded = it
-            name = it.name
-            notes = it.notes
-            setup = it.setup
+            if (!filledIn) {
+                name = it.name
+                notes = it.notes
+                setup = it.setup
+                filledIn = true
+            }
         }
     }
     val leave: () -> Unit = { if (step > 0) step-- else onDone() }
@@ -218,10 +225,11 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
             Row(Modifier.fillMaxWidth().padding(vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 if (step > 0) OutlinedButton(onClick = { step-- }, modifier = Modifier.weight(1f).height(52.dp)) { Text("Back") }
                 Button(
-                    enabled = step > 0 || name.isNotBlank(),
+                    enabled = !saving && (step > 0 || name.isNotBlank()),
                     modifier = Modifier.weight(2f).height(52.dp),
                     onClick = {
-                        if (step < STEPS - 1) step++ else scope.launch {
+                        if (step < STEPS - 1) step++ else if (!saving) scope.launch {
+                            saving = true
                             val saved = (loaded ?: Playthrough(0, "", "", "", "", 0)).copy(
                                 name = name, style = setup.styleLine(), build = setup.buildLine(), notes = notes, setup = setup,
                             )
@@ -242,7 +250,7 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
         onConfirm = {
             scope.launch {
                 app.repo.deletePlaythrough(playthroughId)
-                if (app.settings.current.activePlaythrough == playthroughId) app.settings.setActivePlaythrough(0)
+                app.ensureActivePlaythrough()
                 onDone()
             }
         },

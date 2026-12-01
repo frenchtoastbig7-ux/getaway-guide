@@ -13,6 +13,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.io.File
 
 class GuideApp : Application() {
@@ -37,6 +38,17 @@ class GuideApp : Application() {
         generator = Generator(scope, repo, settings, claude)
         xbox = com.sovereignedge.pocketguide.sync.XboxSync(this, scope, repo, secrets)
         loadBuiltInGuide()
+        scope.launch(Dispatchers.IO) { ensureActivePlaythrough() }
+    }
+
+    /**
+     * Keeps a playthrough open whenever one exists: after a backup is restored (settings are not backed up) or the
+     * open one is deleted, the most recently created one takes over instead of the app looking empty.
+     */
+    suspend fun ensureActivePlaythrough() = withContext(Dispatchers.IO) {
+        val active = settings.current.activePlaythrough
+        if (active != 0L && repo.playthroughNow(active) != null) return@withContext
+        settings.setActivePlaythrough(repo.playthroughsNow().maxByOrNull { it.created }?.id ?: 0L)
     }
 
     /** Loads the bundled guide on first run and after an update that carries a newer one. */
@@ -50,6 +62,25 @@ class GuideApp : Application() {
                 }
             }.onFailure { android.util.Log.e("PocketGuide", "Built-in guide failed to load", it) }
         }
+    }
+
+    /**
+     * Debug builds only: a realistic playthrough on the built-in guide, for store screenshots. Partway through
+     * Chapter 2, with a build chosen and a few things found along the way.
+     */
+    suspend fun seedShowcase() {
+        val setup = com.sovereignedge.pocketguide.data.Setup(
+            styles = listOf("story", "stealth"),
+            goals = com.sovereignedge.pocketguide.data.Style.goalsFor(listOf("story", "stealth")),
+            jason = "quiet", lucia = "loud", stats = listOf("strength", "cardio"),
+        )
+        val id = repo.savePlaythrough(Playthrough(0, "Jason & Lucia", setup.styleLine(), setup.buildLine(), "", System.currentTimeMillis(), setup))
+        settings.setActivePlaythrough(id)
+        val story = com.sovereignedge.pocketguide.sync.Catchup.story(repo.entriesNow(Kind.MISSION, id))
+        story.take(31).forEach { repo.setEntryDone(id, it.id, true) }
+        repo.entriesNow(Kind.ROBBERY, id).filter { it.region == "Leonida Keys" }.take(2).forEach { repo.setEntryDone(id, it.id, true) }
+        repo.entriesNow(Kind.COLLECTIBLE, id).take(3).forEach { repo.setEntryDone(id, it.id, true) }
+        repo.addJournalNote(id, "Saved the Starlet Motel run for later. Need cash before Vice City.")
     }
 
     /** Debug builds only: obviously fake rows for looking at the screens without spending API credit. */

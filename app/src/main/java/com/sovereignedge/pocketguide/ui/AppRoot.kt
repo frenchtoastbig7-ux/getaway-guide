@@ -40,8 +40,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sovereignedge.pocketguide.GuideApp
 import com.sovereignedge.pocketguide.R
 import com.sovereignedge.pocketguide.data.Kind
-import com.sovereignedge.pocketguide.ui.ai.AiPanel
-import com.sovereignedge.pocketguide.ui.ai.AiProvider
 import com.sovereignedge.pocketguide.ui.ai.AiSheet
 import com.sovereignedge.pocketguide.ui.ask.AskScreen
 import com.sovereignedge.pocketguide.ui.entries.EntryDetailScreen
@@ -86,8 +84,6 @@ private sealed interface Route {
     /** The built-in chat, which only exists for players who added an API key. */
     data object Chat : Route { override val key = "chat" }
 
-    /** The in-app assistant panel. The question is not saved: after a restart the panel reopens on the provider's site. */
-    data class Ai(val provider: AiProvider, val prompt: String) : Route { override val key = "ai:${provider.name}" }
 
     companion object {
         fun parse(key: String): Route? {
@@ -102,7 +98,6 @@ private sealed interface Route {
                 "play" -> parts.getOrNull(1)?.toLongOrNull()?.let { Play(it) }
                 "page" -> parts.getOrNull(1)?.toLongOrNull()?.let(::Page)
                 "list" -> Kind.entries.firstOrNull { it.name == parts.getOrNull(1) }?.let { RegionList(it, parts.getOrElse(2) { "" }) }
-                "ai" -> AiProvider.entries.firstOrNull { it.name == parts.getOrNull(1) }?.let { Ai(it, "") }
                 else -> null
             }
         }
@@ -142,7 +137,8 @@ fun AppRoot(app: GuideApp) {
         val openPage = { id: Long -> routes.add(Route.Page(id)); Unit }
         val back = {
             // The closed screen's saved state goes with it; a page opened again later starts fresh.
-            screens.removeState(routes.removeAt(routes.lastIndex).key)
+            // Guarded: a screen can ask to close twice (a double tap on a button that finishes from a coroutine).
+            if (routes.isNotEmpty()) screens.removeState(routes.removeAt(routes.lastIndex).key)
         }
 
         CompositionLocalProvider(LocalNeedPlaythrough provides newPlaythrough) {
@@ -211,18 +207,17 @@ fun AppRoot(app: GuideApp) {
                         is Route.Setup -> SetupScreen(app, route.playthroughId, onDone = back)
                         Route.Journal -> JournalScreen(app, onBack = back, onOpenEntry = openPage)
                         Route.Chat -> AskScreen(app, Modifier.navigationBarsPadding(), onOpenSettings = openSettings, onOpenAi = { aiFor = 0L }, onBack = back)
-                        is Route.Ai -> AiPanel(route.provider, route.prompt, onBack = back)
                         is Route.RegionList -> EntryListScreen(app, listOf(route.kind), route.region, route.region, Modifier, openPage, openSettings, onBack = back)
                     } }
                     if (routes.isNotEmpty()) {
                         // The assistant panel handles Back itself: it steps through the site's history first.
-                        if (route !is Route.Ai && route !is Route.Play && route !is Route.Setup) BackHandler(onBack = back)
+                        if (route !is Route.Play && route !is Route.Setup) BackHandler(onBack = back)
                         SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter))
                     }
                 }
             }
 
-            aiFor?.let { entryId -> AiSheet(app, entryId.takeIf { it != 0L }, onDismiss = { aiFor = null }, onOpenPanel = { provider, prompt -> routes.add(Route.Ai(provider, prompt)) }, onOpenChat = { routes.add(Route.Chat) }) }
+            aiFor?.let { entryId -> AiSheet(app, entryId.takeIf { it != 0L }, onDismiss = { aiFor = null }, onOpenChat = { routes.add(Route.Chat) }, onOpenSettings = openSettings) }
             if (showPlaythroughs) PlaythroughSheet(
                 app,
                 onDismiss = { showPlaythroughs = false },

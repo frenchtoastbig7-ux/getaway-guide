@@ -124,7 +124,7 @@ data class JournalEntry(
 /** A row on its way into the guide: from the built-in pack, typed by the player, or returned by an AI. */
 data class Draft(val category: String, val title: String, val summary: String, val region: String = "", val body: String = "", val map: String = "", val build: String = "")
 
-private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", null, 7) {
+private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", null, 8) {
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL(
             """CREATE TABLE entries (
@@ -174,6 +174,12 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
             )""",
         )
         createJournal(db)
+        createDismissed(db)
+    }
+
+    /** Built-in pages the player deleted, so a later guide update does not bring them back. Titles are normalised. */
+    private fun createDismissed(db: SQLiteDatabase) {
+        db.execSQL("CREATE TABLE dismissed (kind TEXT NOT NULL, title TEXT NOT NULL, PRIMARY KEY (kind, title))")
     }
 
     private fun createJournal(db: SQLiteDatabase) {
@@ -203,6 +209,8 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
         if (oldVersion < 7) db.execSQL("ALTER TABLE entries ADD COLUMN build TEXT NOT NULL DEFAULT ''")
         // v6: playthroughs keep their guided-setup choices.
         if (oldVersion < 6) db.execSQL("ALTER TABLE playthroughs ADD COLUMN setup TEXT NOT NULL DEFAULT ''")
+        // v8: deleted built-in pages stay deleted.
+        if (oldVersion < 8) createDismissed(db)
         if (oldVersion < 5) Kind.LEGACY.forEach { (old, new) -> db.execSQL("UPDATE entries SET kind = ? WHERE kind = ?", arrayOf(new.name, old)) }
     }
 }
@@ -303,10 +311,16 @@ class Repo(context: Context) {
                         db.update("entries", ContentValues().apply { put("kind", now.name) }, "id = ?", arrayOf(row.id.toString()))
                 }
             }
+            // Anything not in the pack goes after it, in the order it was added. This runs before the loop below, which
+            // then gives rows the player edited their pack place again; run after it, it would push them to the end.
+            db.execSQL("UPDATE entries SET sort = sort + ? WHERE source != 'PACK' AND sort < ?", arrayOf(PACK_SPAN, PACK_SPAN))
+            val dismissed = db.rawQuery("SELECT kind, title FROM dismissed", null).use { c ->
+                buildSet { while (c.moveToNext()) add(c.getString(0) to c.getString(1)) }
+            }
             val existing = Kind.entries.associateWith { kind -> entriesNow(kind).associateBy { it.title.normalised() }.toMutableMap() }
             rows.forEachIndexed { index, (kind, draft) ->
                 val title = draft.title.trim()
-                if (title.isEmpty()) return@forEachIndexed
+                if (title.isEmpty() || (kind.name to title.normalised()) in dismissed) return@forEachIndexed
                 val known = existing.getValue(kind)[title.normalised()]
                 when {
                     known == null -> {
@@ -318,8 +332,6 @@ class Repo(context: Context) {
                     else -> db.update("entries", ContentValues().apply { put("sort", index) }, "id = ?", arrayOf(known.id.toString()))
                 }
             }
-            // Anything not in the pack goes after it, in the order it was added.
-            db.execSQL("UPDATE entries SET sort = sort + ? WHERE source != 'PACK' AND sort < ?", arrayOf(PACK_SPAN, PACK_SPAN))
             db.setTransactionSuccessful()
         } finally {
             db.endTransaction()
@@ -348,6 +360,10 @@ class Repo(context: Context) {
     }
 
     suspend fun deleteEntry(id: Long) = withContext(Dispatchers.IO) {
+        // A built-in page is remembered as deleted, or the next guide update would add it back.
+        entryNow(id)?.takeIf { it.source != Source.USER }?.let {
+            db.insertWithOnConflict("dismissed", null, ContentValues().apply { put("kind", it.kind.name); put("title", it.title.normalised()) }, SQLiteDatabase.CONFLICT_IGNORE)
+        }
         db.delete("entries", "id = ?", arrayOf(id.toString()))
         db.delete("progress", "type = 'e' AND item_id = ?", arrayOf(id.toString()))
         changed()
@@ -423,6 +439,7 @@ class Repo(context: Context) {
     // ---------- Playthroughs ----------
 
     fun playthroughs(): Flow<List<Playthrough>> = observe { queryPlaythroughs(null, emptyArray()) }
+    fun playthroughsNow(): List<Playthrough> = queryPlaythroughs(null, emptyArray())
     fun playthroughNow(id: Long): Playthrough? = queryPlaythroughs("id = ?", arrayOf(id.toString())).firstOrNull()
 
     private fun queryPlaythroughs(where: String?, args: Array<String>): List<Playthrough> =
@@ -523,7 +540,7 @@ class Repo(context: Context) {
     }
 
     suspend fun wipe() = withContext(Dispatchers.IO) {
-        listOf("entries", "markers", "playthroughs", "progress", "journal").forEach { db.delete(it, null, null) }
+        listOf("entries", "markers", "playthroughs", "progress", "journal", "dismissed").forEach { db.delete(it, null, null) }
         changed()
     }
 

@@ -22,6 +22,9 @@ class MainActivity : ComponentActivity() {
         if (BuildConfig.DEBUG && intent?.action == "com.sovereignedge.pocketguide.SEED_DEMO") {
             app.scope.launch { app.seedDemo() }
         }
+        if (BuildConfig.DEBUG && intent?.action == "com.sovereignedge.pocketguide.SEED_SHOWCASE") {
+            app.scope.launch { app.seedShowcase() }
+        }
         // Debug builds: `-a com.sovereignedge.pocketguide.XBOX_DEMO --es unlocked "Name one|Name two"` shows the sync review.
         if (BuildConfig.DEBUG && intent?.action == "com.sovereignedge.pocketguide.XBOX_DEMO") {
             app.xbox.demo(app.settings.current.activePlaythrough, intent.getStringExtra("unlocked").orEmpty().split('|').filter { it.isNotBlank() })

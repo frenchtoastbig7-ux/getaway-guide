@@ -1,0 +1,26 @@
+Getaway Guide is an unofficial, fan-made companion for Grand Theft Auto VI. It works on its own and offline: the whole guide is built in, and nothing needs an account.
+
+<b>A map you can play from</b>
+• The home screen is a hand-drawn map of Leonida. Tap a region to zoom in, pinch for detail, and see missions, robberies, activities and collectibles pinned where they happen.
+• Filter the pins by the game's own map groups.
+
+<b>Walkthroughs with real site maps</b>
+• Every story mission with a fixed site, and the Illegal Operations hideouts, come with a small map of the place drawn on the real building outlines, north up and to scale, with your route as numbered stops.
+• Play mode walks you through a mission one objective at a time, in large type, with the screen kept on.
+
+<b>Your playthrough, your way</b>
+• Set up a playthrough: how you want to play, which map groups you are going after, the Criminal Profile you are steering Jason and Lucia toward, and the stats you want to keep up.
+• The guide then gives advice for that build on the pages where it matters.
+• The Now tab follows your progress: what is next in the story, how far through the chapter you are, and things worth doing nearby.
+• A journal records what you finished and when, with room for your own notes.
+
+<b>Optional extras</b>
+• Ask your own AI: send a question about where you are to the Claude, ChatGPT or Gemini account you already have, with your playthrough filled in. The guide never sees your login or the chat.
+• Prefer it built in? Add your own Claude API key for a chat inside the guide and AI-written pages.
+
+<b>Honest about accuracy</b>
+The guide was written for this app from published guides. Pages that could not be checked against a second source say so, and every page lists its sources. If a step does not match your game, edit it and keep your own version: updates never overwrite your notes or ticks.
+
+Getaway Guide is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto is a trademark of Take-Two Interactive Software, Inc. The app contains no game artwork or files. Site maps are traced from the community map at gtadb.org (CC BY 4.0).
+
+Open source under the Apache License 2.0.

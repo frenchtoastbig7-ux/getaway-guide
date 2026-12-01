@@ -113,6 +113,11 @@ adb shell am start -a com.sovereignedge.pocketguide.SEED_DEMO -n com.sovereigned
 Release signing reads `pocketguide.storeFile`, `pocketguide.storePassword`, `pocketguide.keyAlias` and
 `pocketguide.keyPassword` from `~/.gradle/gradle.properties`.
 
+## Privacy
+
+The app collects nothing: everything stays on the phone, and the optional AI and Xbox features talk directly to those
+services only when the player uses them. See [PRIVACY.md](PRIVACY.md).
+
 ## Licence
 
 Apache License 2.0. Copyright 2026 Sovereign Edge Inc. See `LICENSE` and `NOTICE`.

@@ -52,6 +52,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
@@ -398,7 +399,7 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
                 detectTapGestures { tap ->
                     val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), zoom.value, focusX.value, focusY.value)
                     // A pin under the finger wins over the region beneath it.
-                    val pin = pinsNow.map { it to (camera.at(it.at) - tap).let { d -> hypot(d.x, d.y) } }
+                    val pin = pinsNow.zip(pinSpots(camera, pinsNow, PIN_GAP.toPx())).map { (pin, spot) -> pin to (spot - tap).let { d -> hypot(d.x, d.y) } }
                         .filter { it.second <= 30.dp.toPx() }.minByOrNull { it.second }?.first
                     if (pin != null) {
                         openPin(pin)
@@ -413,12 +414,23 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
         val camera = MapCamera(size, zoom.value, focusX.value, focusY.value)
         drawLeonida(camera, open?.name)
 
-        fun label(text: String, style: TextStyle, centre: Offset, below: Float = 0f) {
+        // Space already taken by a pin or a name, so later names can keep clear of it.
+        val taken = mutableListOf<Rect>()
+
+        /**
+         * Writes [text] centred on [centre], [below] it when given. With [above] as well, a name that would land on
+         * something already drawn tries that spot instead, and is left out if both are taken.
+         */
+        fun label(text: String, style: TextStyle, centre: Offset, below: Float = 0f, above: Float? = null) {
             val measured = measurer.measure(text, style)
             // Off-screen names are skipped rather than squeezed against the edge.
             if (centre.x < -40f || centre.x > size.width + 40f || centre.y < -40f || centre.y > size.height + 40f) return
             val left = (centre.x - measured.size.width / 2f).coerceIn(4.dp.toPx(), (size.width - measured.size.width - 4.dp.toPx()).coerceAtLeast(4.dp.toPx()))
-            drawText(measured, topLeft = Offset(left, centre.y + below - if (below == 0f) measured.size.height / 2f else 0f))
+            val tops = listOfNotNull(centre.y + below - if (below == 0f) measured.size.height / 2f else 0f, above?.let { centre.y - it - measured.size.height })
+            val box = { top: Float -> Rect(Offset(left, top), Size(measured.size.width.toFloat(), measured.size.height.toFloat())) }
+            val top = if (above == null) tops.first() else tops.firstOrNull { t -> taken.none { it.overlaps(box(t)) } } ?: return
+            taken += box(top)
+            drawText(measured, topLeft = Offset(left, top))
         }
 
         if (open == null) {
@@ -440,8 +452,9 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
             drawCircle(Color.White.copy(alpha = 0.85f), 3.dp.toPx(), spot)
             label(place.name, placeLabel.copy(color = Color.White.copy(alpha = 0.8f)), spot, below = 5.dp.toPx())
         }
-        shown.forEach { pin ->
-            val spot = camera.at(pin.at)
+        val spots = pinSpots(camera, shown, PIN_GAP.toPx())
+        shown.zip(spots).forEach { (pin, spot) -> taken += Rect(spot, 18.dp.toPx()) }
+        shown.zip(spots).forEach { (pin, spot) ->
             val allDone = pin.entries.all { it.done }
             // The pin takes the colour of whatever there is most of at that place.
             val colour = kindColor(pin.entries.groupingBy { it.kind }.eachCount().maxBy { it.value }.key)
@@ -453,7 +466,7 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
             if (pin.place == null) drawCircle(INK, radius - 3.dp.toPx(), spot, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))))
             val count = measurer.measure(pin.entries.size.toString(), pinCount)
             drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
-            label(pin.place?.name ?: "Around ${pin.region.name}", placeLabel, spot, below = radius + 3.dp.toPx())
+            label(pin.place?.name ?: "Around ${pin.region.name}", placeLabel, spot, below = radius + 3.dp.toPx(), above = radius + 3.dp.toPx())
         }
     }
 }
@@ -533,6 +546,28 @@ private fun PictureMap(
             drawRoundRect(outline, corner - Offset(2.dp.toPx(), 2.dp.toPx()), Size(box.width + 4.dp.toPx(), box.height + 4.dp.toPx()), CornerRadius(box.height))
             drawRoundRect(REGION_COLORS[index % REGION_COLORS.size].copy(alpha = if (dragging?.first == region) 0.7f else 1f), corner, box, CornerRadius(box.height))
             drawText(label, topLeft = corner + pad)
+        }
+    }
+}
+
+/** How far apart two pins must sit on screen to be told apart and tapped. */
+private val PIN_GAP = 40.dp
+
+/**
+ * Where each pin is drawn. Pins at named places sit on the place. A region's catch-all pin sits on the region's name,
+ * but steps aside when that would put it on top of another pin, so both can be read and tapped.
+ */
+private fun pinSpots(camera: MapCamera, pins: List<Pin>, gap: Float): List<Offset> {
+    val fixed = pins.map { if (it.place != null) camera.at(it.at) else null }
+    val placed = fixed.filterNotNull().toMutableList()
+    val steps = listOf(Offset(0f, 1f), Offset(1f, 0f), Offset(-1f, 0f), Offset(0f, -1f), Offset(1f, 1f), Offset(-1f, 1f))
+    return pins.mapIndexed { index, pin ->
+        fixed[index] ?: run {
+            val home = camera.at(pin.at)
+            val clear = { at: Offset -> placed.none { hypot(it.x - at.x, it.y - at.y) < gap } }
+            val spot = if (clear(home)) home else (1..3).asSequence().flatMap { ring -> steps.asSequence().map { home + it * (gap * ring) } }.firstOrNull(clear) ?: home
+            placed += spot
+            spot
         }
     }
 }

@@ -52,6 +52,8 @@ import com.sovereignedge.pocketguide.ui.common.MiniMapView
 import com.sovereignedge.pocketguide.ui.common.Tile
 import com.sovereignedge.pocketguide.ui.common.inline
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /** One screenful of play mode: a small label over one piece of the walkthrough in large type. */
 private data class Card(val label: String, val text: String)
@@ -188,8 +190,10 @@ fun PlayScreen(app: GuideApp, entryId: Long, startStep: Int, onBack: () -> Unit,
                                 app.repo.setEntryDone(playthrough, entryId, true)
                                 if (current.kind == Kind.MISSION) {
                                     // Say where the story goes from here.
-                                    val active = app.repo.playthroughNow(playthrough)
-                                    val next = Companion.standing(app.repo.entriesNow(Kind.MISSION, playthrough), active?.setup ?: Setup()).next
+                                    val next = withContext(Dispatchers.IO) {
+                                        val active = app.repo.playthroughNow(playthrough)
+                                        Companion.standing(app.repo.entriesNow(Kind.MISSION, playthrough), active?.setup ?: Setup()).next
+                                    }
                                     app.generator.message.value = if (next != null) "Done. Next up: ${next.title}" else "That was the last mission. Story complete."
                                 }
                                 onBack()
