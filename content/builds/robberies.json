@@ -1,0 +1,347 @@
+[
+ {
+  "kind": "ROBBERY",
+  "title": "Brooks Boatworks (Kolt & Associates)",
+  "build": {
+   "quiet": "Use the fence climb in step 1 instead of the guarded gate, and stay off the open yard between the first building and the grey office in step 3.",
+   "loud": "Going through the guarded gate means fighting the guards at the entrance. Pick up the Clunker 556 in step 3 before you cross to the warehouse in step 4."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Kingpin Bowling (Kolt & Associates)",
+  "build": {
+   "quiet": "Take the debris-pile gap and side door in step 2, then sneak through the main hall in step 3 rather than fighting; the job only closes once you lose the stars in step 7.",
+   "loud": "If you fight through the hall in step 3, expect to leave with a 2-star level to shake in step 7. Kill the room before lingering at the cases in steps 4 and 5.",
+   "strength": "Step 3 allows a fight through the main hall and lanes; keep health up before you start collecting from the cases."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "La Cascara Motel (Kolt & Associates)",
+  "build": {
+   "loud": "There is a lot of loot to carry; bring both characters and use the handoff prompt when your bag fills, then lose any police after leaving in step 6."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Stash House (Kolt & Associates)",
+  "build": {
+   "quiet": "No route or guard positions are known for this one, so scout before entering. If police are raiding the house when you arrive, only the cash can be taken."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Sunrise RV Park (Kingfishers)",
+  "build": {
+   "quiet": "Clear the guards in step 1 one at a time and avoid the roaming dog between the RVs; it alerts guards quickly.",
+   "loud": "Expect the dog to raise the guards fast if you shoot in the camp. Do the cabin before the dock to save a walk back, and shake any stars in step 5."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Manatee Motel (Kingfishers)",
+  "build": {
+   "strength": "Step 2 has a tiger mauling a gang member, then a loose dog, more Kingfishers in a truck and police. Keep health topped up and a long gun out while looting."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Nova Auto Junkyard (M7)",
+  "build": {
+   "quiet": "Throw a bottle in step 2 to pull guards off the garage, then take down the meth-table member in step 3 before touching anything. The yard is heavily defended; mark the guards first."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Watson Bay Safehouse (La Polilla Negra)",
+  "build": {
+   "quiet": "Use the shed as cover in step 2; guards stand under the stairs and at either side of the drive gate, so avoid the driveway.",
+   "loud": "If police arrive, grab the rifle and cash, climb out at the tarp and swim the North Heron River instead of fetching the truck.",
+   "cardio": "If police arrive, the way out is to climb back over at the tarp and swim the North Heron River, so keep stamina up."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Palmer Fishing Warehouse (La Polilla Negra)",
+  "build": {
+   "quiet": "No guide describes the way in or guard positions, so scout the approach first; read the ground-floor computer in step 2 for the code shown on your own screen."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Farm Fix Meth Lab (Final Chapter)",
+  "build": {
+   "quiet": "Stay low along the fence and kill the packaging-room guard in step 3 quietly; if left alive he can spot you through the floor grating. The main-gate guard sees a long way.",
+   "loud": "If the alarm goes up the main gate may be blocked, so leave on foot through the fence gap and come back for the bike."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Biker Hideout (Final Chapter)",
+  "build": {
+   "loud": "Step 2 has a biker with a shotgun behind the counter, and the side door can open behind you while you push into the bar. Don't run for the exit after the safe; the revolver and bike come first.",
+   "strength": "Clearing the courtyard and bar in step 2 is a sustained fight; keep health up while a shotgun biker waits behind the counter."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Irons Building Supply (Final Chapter)",
+  "build": {
+   "quiet": "Use the ladder route in step 1, deal with the guard by the dumpsters before you commit to leaving, and don't start the Nightblade until the search is done; its alarm gives you away."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Sound4Sound Studio (San4San)",
+  "build": {
+   "quiet": "Drop the two workers from behind in step 2 and use the parked cars as cover; the two garage guards face different directions.",
+   "loud": "Expect to fight for the entrance in step 4; the guards by the garage face different directions, and the published run was spotted trying to slip past."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "JanJak's Garage (San4San)",
+  "build": {
+   "quiet": "Shooting at the vehicle gates pulls in more guards, so open the east gate from its panel in step 6 rather than blasting it. A guard and his dog may be near.",
+   "loud": "Shooting at the vehicle gates pulls in more guards. The guard in step 2 sits to the right by the workshop door; deal with him first."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Illegal Sneaker Trade (San4San)",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Parlor Apartments (San4San)",
+  "build": {
+   "quiet": "Use the east entrance in step 1; coming in from the bus-stop side starts the fight early.",
+   "loud": "Guards loiter at the bus stop and two men sit beyond the open door in step 2. Coming in from the west starts the fight early."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Kamar Devon Community Center (PTT Youngin$)",
+  "build": {
+   "quiet": "Stay crouched on the paved path in step 3 and take out the seated guard at the counter before heading for the kitchen."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Saber Shipping Facility (Guardia Brothers)",
+  "build": {
+   "quiet": "Stay crouched at the rooftop door and on the stairs in step 2, and wait until the office guard looks away before entering."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Casa Guardia (Guardia Brothers)",
+  "build": {
+   "quiet": "A guard patrols the roof's right-hand side in step 2; get past him before taking the ladder down.",
+   "loud": "Open the front gate in step 5 before taking the Schafter in step 6, or you are boxed in at the exit with the house awake."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Saber Shipping Yard (Guardia Brothers)",
+  "build": {
+   "quiet": "Watch the guards near the boat and dock in step 1 and let workers pass before using the walkway in step 2; they will see you if you rush it."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Exotic Animals Front (Three Sheets Liquor)",
+  "build": {
+   "quiet": "Skip the shop door and avoid the clerk in step 2; walking in past him drags the shop into it.",
+   "loud": "Clear every armed thug in step 3 from behind the cages and crates, and only pry the vent panel in step 5 once they are dead or you get shot. Leave before police arrive in step 6.",
+   "focus": "In step 3 shoot the thugs from behind cover; aimed shots from the cages and crates keep you safe while you clear the back lot."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Chatfield Storage & Logistics",
+  "build": {
+   "quiet": "The container route in step 1 is not a quiet one: the published run was spotted and fought it out. The shotgun guard in step 2 is by the office; watch him.",
+   "loud": "The published run was spotted in the yard and fought it out. Open the gate on foot in step 5 before driving the supercar out in step 6."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Leonida Carrier Warehouse",
+  "build": {
+   "quiet": "In steps 2 and 3, wait for the two men to stop talking and take them one at a time, then the guard leaning on the table in the next office."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Ocean Beach Lab",
+  "build": {
+   "quiet": "In step 4 wait for the two workers to separate and take down the one at the lit bench quietly."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Vespucci Mansion",
+  "build": {
+   "quiet": "Step 1 says to leave the gate shut. Knock out the terrace and rooftop lookouts and use a suppressed pistol on the balcony one; guards move to investigate, so recheck the driveway.",
+   "loud": "Guards move to investigate, so the driveway may not be as you left it. Open the gate on foot in step 6; you can't open it from the car."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Walker Farm",
+  "build": {
+   "quiet": "Use the south-west gap in step 2, crouch in step 3 and watch the guards near the entrance; the front drive puts you in view of the whole property."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Carter Mining Boathouse",
+  "build": {
+   "quiet": "The site is rated high security and no guide gives a route past the guards, so scout it first; the packing-table note in step 3 gives the code."
+  }
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Free SM-69 sniper rifle, Key Lento radio tower",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Little Friend W-10 SMG, Sunlite Motel",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Chromium W-10 SMG, La Perle Trap House",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Marabunta Grande KZ-59, M7 Junkyard",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Brontasaurus Bat, Dino Golf",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Shark Knife and Explorer's Knife (underwater)",
+  "build": {
+   "cardio": "Both knives need scuba gear; the Explorer's Knife is a deep dive through the cave system, so plan your air and swimming."
+  }
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Assassin Nipper .38, derelict spy boat",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Kingfishers W-22, Wetman Bay compound",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Jack Sheepe H&L .38, Biff's Gun Supply",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Pete's KZ-59 and hangar safe, Sundown Private Airfield",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Unique weapon variants overview",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Kingpin Bowling safe",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Brooks Boatworks safe and code map",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Robbery tools: Slim Jim, Snap Gun, Key Cloner, Dye Pack Jammer",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Candy Cane Lure",
+  "build": {}
+ },
+ {
+  "kind": "WEAPON",
+  "title": "Parachutes, weapon pickups and outfit pickups",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Store stick-ups: 91 shops",
+  "build": {
+   "quiet": "With the Snap Gun you can enter through the back and disable the alarm for a silent job; masks slow identification.",
+   "loud": "Holding up the clerk until the till is emptied is the direct way; wreck the camera recorder on the way out. Takes are small, up to roughly $2,000."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Jewellery stores and Smash 'n' Grabs",
+  "build": {
+   "quiet": "Robbing a Smash 'n' Grab undetected earns Sneakthief; sell the take to Yasmani for the best jewellery rates."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Bank vaults: eight big banks",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Small banks and payday loans",
+  "build": {
+   "loud": "Hold a staff member at gunpoint to get the safe code, or find it written nearby."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Armoured security vans",
+  "build": {
+   "loud": "Stop the van, blow the rear doors with a sticky bomb and grab the cash; guards shoot back, so have cover before you blast.",
+   "strength": "Guards shoot back at the van, so go in with full health."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Towable ATMs",
+  "build": {
+   "loud": "Crack the ATM with a sticky bomb or by dragging it into things, then shoot the cassette; fit the Dye Pack Jammer to protect the cash."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Home burglaries",
+  "build": {
+   "quiet": "Forcing the door is loud; the Snap Gun (Chapter 3) is the quiet way in.",
+   "loud": "Forcing the door is loud and occupants may be armed; some homes have alarms."
+  }
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Illegal Operations: 39 hideouts, 9 gangs",
+  "build": {}
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Fences: who buys what",
+  "build": {}
+ }
+]

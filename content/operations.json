@@ -1,0 +1,596 @@
+[
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "Brooks Boatworks (Kolt & Associates)",
+  "summary": "Kolt & Associates' dockside yard on the north waterfront of Port Gellhorn, beside the bridge to Draper Island.",
+  "body": "**Objectives**\n1. Skip the guarded main gate: turn left, trace the fence beyond the shipping containers and climb the stretch that has no spikes.\n2. Search the first building, the one by the barrels, for the cash near its computer and force the small safe in the end room.\n3. Cross the yard to the grey office on the east side, go up the outside staircase, lift the Clunker 556 from the open case by the desk and inspect the wall map.\n4. Enter the big warehouse, take the stairs up and open the keypad safe in the pool-table room with 6823.\n5. Drive off in the orange Smuggler Caracara pickup parked next to the first building.\n\n**Where players get stuck**: people leave without reading the office wall map, which logs this safe code and puts Kingpin Bowling and La Cascara Motel on your map. Guides disagree on the quiet way in: one climbs the fence left of the gate, another uses a hole in the east fence by the overturned boats, a third comes from the water.\n\n**Missable**: four key valuables: the Clunker 556 rifle, the small office safe, the warehouse safe (6823) and the Vapid Smuggler Caracara. One guide also reports a free H-AT rocket launcher in a side room on the warehouse's upper floor.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-kolt-associates-illegal-businesses-guide-e882",
+   "https://gmtreks.com/gta6/page/01M864D02F78XREFWYXA45X3FR",
+   "https://lootmapped.com/gta-6/map/brooks-boatworks/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "Kingpin Bowling (Kolt & Associates)",
+  "summary": "A Kolt & Associates pill operation inside an abandoned bowling alley in southern Port Gellhorn, opened by the optional Chapter 2 job Hit Kingpin Bowling.",
+  "body": "**Objectives**\n1. Pick up Hit Kingpin Bowling from the map once Coffee Break is done and head to the alley.\n2. Ignore the front door: circle the fence to the gap beside the pile of debris and tyres, cross the yard and slip in by the side door in the white wall.\n3. Fight or sneak through the main hall and down the lanes.\n4. In the south-east room, lift the Crowex Octane watch out of its case on the little round table.\n5. Head for the north-east corner and pick the Gutterball Moreland 850 shotgun out of the case lying on the pool table.\n6. Open the tall safe in the small office beside it with 0300, or blow it with a sticky bomb, and pocket the cash.\n7. Leave by the side exit and shake the 2-star wanted level.\n\n**Where players get stuck**: the shotgun is not collected automatically, so it gets walked past, and the code fails if you drop the leading zero. The job only closes once the stars are gone.\n\n**Missable**: three key valuables: the Orca watch, the Gutterball shotgun and the safe cash; all three are needed for the Let's Go Bowling trophy. Nothing is lost for good, because the alley is reported to come back in Chapter 3.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-kolt-associates-illegal-businesses-guide-e882",
+   "https://lootmapped.com/gta-6/walkthrough/hit-kingpin-bowling/",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "La Cascara Motel (Kolt & Associates)",
+  "summary": "An abandoned waterfront motel on the western edge of Port Gellhorn, south of the railway bridge, that Kolt & Associates use for pill dealing and weed growing.",
+  "body": "**Objectives**\n1. Select the motel's marker on the Draper Bay shore and note the safe code on its card (6969 in published runs).\n2. Use the stairwell at the building's north end, beside a round opening facing the water; one floor up there is cash at a banknote counter and a table of pills.\n3. Carry on upward until purple grow lights show, and search the tables right across that floor.\n4. Go back to the open stairwell and up again until you stand on the uncovered roof level; beyond some blue barrels, a mesh door next to a yellow wall painted KEEP OUT hides the safe, under a white box.\n5. Through the neighbouring doorway, walk by a desk holding a cash-counting machine to the TV room, where the Scrapper VF5C lies in an open case on a crate.\n6. The red muscle car in the car park is your ride; lose any police after leaving.\n\n**Where players get stuck**: there is more loot here than one bag holds, so bring both characters and use the handoff prompt beside your partner when it fills.\n\n**Missable**: the top-floor safe (6969), the Scrapper VF5C SMG and the car outside, which one guide names as the Vapid Firebug Dominator.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-kolt-associates-illegal-businesses-guide-e882",
+   "https://lootmapped.com/gta-6/map/la-cascara-motel/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "June Warehouse (Kolt & Associates)",
+  "summary": "A Kolt & Associates van store in central Port Gellhorn, west of the Delights strip club.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC62S9VZ6Z8GCXNR86BEYM",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "Stash House (Kolt & Associates)",
+  "summary": "A Kolt & Associates house in the run-down streets of north Port Gellhorn, a few blocks east of Brooks Boatworks.",
+  "body": "**Objectives**\n1. Find the house in the shabby residential blocks north of town, a short way east of the boatyard.\n2. Go to the kitchen and pick the Kolt & Associates 556 rifle up off the counter.\n3. Open the safe, which needs no combination.\n4. Shoot the wall vent open and collect the cash hidden behind it.\n\n**Where players get stuck**: no guide gives a route in or guard positions for this one, so scout it yourself. The wall-vent cash is the part that gets left, because nothing marks it until you shoot the cover off.\n\n**Missable**: the Kolt & Associates 556 rifle, the no-code safe and the vent cash. A notebook indoors also shows the Brooks Boatworks safe code. One guide warns that if you arrive while police are raiding the house, only the cash can be taken.",
+  "confidence": "medium",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://gmtreks.com/gta6/page/01M8BC62S9VZ6Z8GCXNR86BEYM",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Grassrivers",
+  "category": "Illegal Operations",
+  "title": "Sunrise RV Park (Kingfishers)",
+  "summary": "The Kingfishers' lakeside camp north of Cottonmouth Lake, first visited in Gone Fishing, where they handle cocaine and breed exotic animals.",
+  "body": "**Objectives**\n1. Come back in Chapter 2 once the park is listed under Kingfishers; Bushwack Road ends at the camp, and the first job is clearing the guards around its middle trailer.\n2. Inside that trailer, take the Kingfishers Akulus revolver out of the case on the bed and force the little safe across from the washroom.\n3. Walk to the cabin that carries the large Sunrise RV Park sign, read the notepad on the table next to its small safe to log the dock code, and force that safe too.\n4. Head south to the big shack on the dock, sweep the tables for cocaine and cash, and open the keypad safe at the far end with 6769.\n5. Get out of the camp and shake off any stars.\n\n**Where players get stuck**: the camp has several safes and only the dock one takes the code; the small ones are forced. Doing the cabin before the dock saves a walk back. One guide also warns that a dog roams between the RVs and alerts guards quickly.\n\n**Missable**: the Akulus revolver, the cabin safe and the dock safe (6769) are the key valuables; the cocaine on the dock tables is extra stock for a fence.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-sunrise-rv-park-robbery-guide-dc70",
+   "https://gmtreks.com/gta6/page/01M864106HR0R7TB0NB7AGTS7A",
+   "https://lootmapped.com/gta-6/map/sunrise-rv-park/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Grassrivers",
+  "category": "Illegal Operations",
+  "title": "Manatee Motel (Kingfishers)",
+  "summary": "A run-down motel just south of Hamlet and north-east of Cottonmouth Lake that the Kingfishers use for their exotic animal trade.",
+  "body": "**Objectives**\n1. Any time after Gone Fishing, drive to the motel; nothing has to be started first.\n2. Expect a tiger in the rooms, usually busy mauling a gang member: shoot it through the doorway from outside, or hang back until both are down.\n3. In the first room, take the cash on the table to your left and open the black safe next to the first-aid supplies; it needs no code.\n4. Check the remaining rooms for more cash, cocaine bricks and Molotovs.\n5. Step back onto the walkway, enter the next doorway by the pale chair and blue graffiti and lift the Kingfishers Laird 350 from the case on the right.\n6. Drive off and sell the cocaine to a fence.\n\n**Where players get stuck**: the fight does not end with the tiger. A loose dog can knock you over, more Kingfishers pull up in a truck and police follow, so keep a long gun out while looting.\n\n**Missable**: the Laird 350 sniper rifle only unlocks for good once you physically pick it up. One guide says a room can end up boarded shut if you do not clear the police quickly.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/weapons/gold-weapons/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Grassrivers",
+  "category": "Illegal Operations",
+  "title": "Fishing Shacks (Kingfishers)",
+  "summary": "A remote Kingfishers cocaine outpost on the sand flats of Wetman Bay, at the western edge of Grassrivers.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC55ZQRZEAHY2T74QT3RZ4",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Nova Auto Junkyard (M7)",
+  "summary": "The M7 compound in central Hamlet, a junkyard behind Sara's Unisex Salon where the highway curves.",
+  "body": "**Objectives**\n1. Walk the perimeter until you find fence with no barbed wire and climb the dumpster beside it to drop into the yard.\n2. Throw one of the loose bottles to pull guards off the garage building, then use its side door.\n3. Take down the M7 member working at the meth table before touching anything.\n4. In the office joined to the white-shutter garage, in the south-east corner near the yellow school bus, open the safe with 7777 and pick up the Marabunta Grande KZ-59 in the same room.\n5. Drive the Albany Teniente Manana lowrider out of the connected garage.\n\n**Where players get stuck**: this yard is heavily defended and the fence makes it easy to get cornered once spotted, so mark the guards before going in. The code does not need hunting for: it is painted behind the safe itself.\n\n**Missable**: three key valuables, and the job only counts with all of them: the safe cash, the KZ-59 rifle and the Teniente Manana.",
+  "confidence": "high",
+  "sources": [
+   "https://gmtreks.com/gta6/page/01M863MVJYE7MQEJ8NBK7FHXKC",
+   "https://lootmapped.com/gta-6/map/nova-auto-junkyard/",
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Weed Grow (M7)",
+  "summary": "An M7 cannabis compound in Lummox County, on the shore of Lake Tallaloko far north of the gang's Hamlet turf.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8718ZKX52CCADS157GG6545",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Watson Bay Safehouse (La Polilla Negra)",
+  "summary": "La Polilla Negra's large house just outside the eastern edge of Watson Bay in Mariana County.",
+  "body": "**Objectives**\n1. Follow the spur off the coast road to the gold moth marker, then walk the waterside of the fence and climb where a blue tarp hangs over the bars.\n2. Use the white shed by the pool as cover, then climb the outside staircase on the house's right-hand side and enter by the white glass-paned door.\n3. A side room opens from the kitchen: the VF-G1 rifle, La Polilla Negra's suppressed variant, is in a black case under its window.\n4. The kitchen PC has an email whose final line is the safe code (1819 in the published run); the safe is under the microwave.\n5. Collect the cocaine on the counter and, from the desk by the monitors, the Ark Royal Quantum, a B&G watch.\n6. Go down to the garage beside the stacked crates for the modified pickup, open the gate on the drive and leave in it.\n\n**Where players get stuck**: guards stand under the stairs and at either side of the gate on the drive. If police arrive, take the rifle and cash, climb back out at the tarp and swim the North Heron River rather than fetching the truck.\n\n**Missable**: the VF-G1, the watch, the kitchen safe and the garage truck, which one guide names as the Black Moth Kamacho.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-watson-bay-safehouse-guide-b746",
+   "https://gmtreks.com/gta6/page/01M8BC4VNX306ZR6HQNRGME66C",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Palmer Fishing Warehouse (La Polilla Negra)",
+  "summary": "A La Polilla Negra cocaine warehouse on the southern tip of Bobcat Key, a small island west of Grassrivers and Watson Bay.",
+  "body": "**Objectives**\n1. Travel to the compound at the south end of Bobcat Key.\n2. On the ground floor, read the computer to get the safe code for your game.\n3. Go upstairs and take the gold La Polilla Negra KZ-59 from the case on the table.\n4. Open the safe in that same upstairs room with the code from the computer.\n\n**Where players get stuck**: published codes do not agree: one list gives 1886, another says to try 1886 and then 1887, so trust the number on your own screen. No guide describes the way in or where the guards stand, so treat the approach as unscouted.\n\n**Missable**: the gold KZ-59 rifle and the upstairs safe; another guide lists assorted drugs and cash as the rest of the take.",
+  "confidence": "medium",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://lootmapped.com/gta-6/weapons/gold-weapons/",
+   "https://gmtreks.com/gta6/page/01M8BC4VNX306ZR6HQNRGME66C",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Ambrosia",
+  "category": "Illegal Operations",
+  "title": "Farm Fix Meth Lab (Final Chapter)",
+  "summary": "The Final Chapter's meth lab on McKittrick Farm, directly north of Belville and south of Lake Leonida.",
+  "body": "**Objectives**\n1. Come up Chastity Avenue from the south and squeeze through the break in the fence at the farm's south-east corner.\n2. Stay low and follow the fence north, using the containers as cover, until you reach the main lab building.\n3. Take the first door on the right into the packaging room, deal with the guard and read the notepad on the workbench for the safe code (2121).\n4. Climb to the upper walkway and lift the Throttler Verro shotgun out of the open case near the fan.\n5. Follow the walkway to the office at its end and open the safe with 2121.\n6. Back on the ground floor, take the Western Searing Zombie Bobber chopper and leave by the fence gap.\n\n**Where players get stuck**: the main-gate guard sees a long way, and the packaging-room guard can spot you through the floor grating if left alive. Guides differ on the notepad: one puts it in the packaging room, another on a bench further inside the lab.\n\n**Missable**: three key valuables: the office safe, the Throttler Verro and the Zombie Bobber. If the alarm goes up, the main gate may be blocked, so go out on foot through the fence and return for the bike.",
+  "confidence": "high",
+  "sources": [
+   "https://gmtreks.com/gta6/page/01M864728FFTRTHCADF725MR1W",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Ambrosia",
+  "category": "Illegal Operations",
+  "title": "Biker Hideout (Final Chapter)",
+  "summary": "The Final Chapter's clubhouse behind The Thirsty Wolf bar, south of Lake Leonida on the road between Ambrosia and Belville.",
+  "body": "**Objectives**\n1. Once Afternoon Delight is finished, follow the Biker Hideout marker to The Thirsty Wolf and go in by the open gate on the right, not the bar's front.\n2. Clear the courtyard, enter by the green side door on the left and turn right into the main bar, where a biker with a shotgun waits behind the counter.\n3. In the room that has the courtyard door, find the Final Chapter wall hanging marked 1982 and take the Ride Free H&L .38 revolver from the case under it.\n4. Enter 1982 on the tall safe next to the couch and take the cash.\n5. Return to the courtyard and ride out on the purple motorcycle parked in the covered work bay by the red tool drawers.\n\n**Where players get stuck**: heading for the exit straight after the safe leaves the revolver and the bike behind. Watch the side door at your back while you push into the bar.\n\n**Missable**: the safe (1982), the revolver and the motorcycle, which one guide names as the LCC Monarch Avarus. The bar register and the crystal on the wooden table are extra. Guides place the bar differently, north-west of Belville or just outside Ambrosia.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-biker-hideout-safe-code-walkthrough-dab6",
+   "https://gmtreks.com/gta6/page/01M8BC6R2Z28Y6D3X8Y3M0AWXB",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Ambrosia",
+  "category": "Illegal Operations",
+  "title": "Hog Stars Garage (Final Chapter)",
+  "summary": "A Final Chapter motorcycle garage in central Ambrosia, behind a charity car wash and just east of Irons Building Supply.",
+  "body": "**Objectives**\n1. Find the garage behind the charity car wash near Ambrosia's Pay 'n' Spray.\n2. Get inside through the hatch on the roof.\n3. Pick up the Final Chapter Shortstraw shotgun, which lies on a table against the wall.\n4. Open the small safe; no code is needed.\n\n**Where players get stuck**: hunting for a combination wastes time here, because the safe simply opens. Only fragments are published for this garage: one guide gives the roof hatch, another the shotgun table, and neither describes the guards or a full route.\n\n**Missable**: the Shortstraw shotgun and the safe. One guide also lists loose cash, drug packages and a gang muscle car that can be driven away; that has not been confirmed elsewhere.",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC6R2Z28Y6D3X8Y3M0AWXB",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Ambrosia",
+  "category": "Illegal Operations",
+  "title": "Irons Building Supply (Final Chapter)",
+  "summary": "The Final Chapter's clubhouse warehouse by the railway in western Ambrosia, hub of their cocaine distribution.",
+  "body": "**Objectives**\n1. On the north side, climb the fixed ladder on the pale metal wall next to the blocked gate, cross the roof and come down the ladder at the south end.\n2. Take the stairs to the yard and move behind the parked vehicles to the open garage marked by a yellow post and a row of bikes.\n3. From the garage, go upstairs to the lounge whose windows overlook the shop and open the safe on the corner table; it has no code.\n4. Back downstairs, clear the north-side room and take the Final Chapter KVGA-12 shotgun off the pegboard.\n5. Sweep the worktables and the van in the yard for cocaine, then ride out on the Western Nightblade.\n\n**Where players get stuck**: the Nightblade's alarm gives you away, so starting it before the search is finished makes everything harder. Deal with the guard by the dumpsters before you commit to leaving.\n\n**Missable**: the upstairs safe and the KVGA-12, with body armour beside it. The Nightblade is the last pickup in Moses' vehicle jobs and is marked for delivery to him, not for your garage.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-irons-building-supply-robbery-guide-17d7",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC6R2Z28Y6D3X8Y3M0AWXB",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Sound4Sound Studio (San4San)",
+  "summary": "A San4San recording studio under the highway interchange where La Perle meets Stockyard, used to move cocaine on the side.",
+  "body": "**Objectives**\n1. At the back of the studio, get over the low wire fence where cars are parked, then hit the button on the left-hand post of the tall black sliding gate.\n2. Walk across to the shuttered doorway with white frames, pass into the workroom and drop the two workers quietly from the rear.\n3. The door on the left leads to the green-screen stage; leave the orange car there, slip out by the stage's side door and come round via the alley to the front.\n4. Go in just right of the open garage and take the first right-hand door: the San4San K17 lies in an open case in the corner of the equipment room.\n5. Next door is the recording room, where the safe has no keypad and is forced.\n6. Pick up cocaine from all three benches in the first workroom and the jewellery near the cameras, then leave in the Bourbon Windsor.\n\n**Where players get stuck**: the two guards by the garage face different directions, and the published run was spotted trying to slip past both. Use the parked cars as cover and expect to fight for the entrance.\n\n**Missable**: the K17 pistol, the studio safe and the Buckingham Bourbon Windsor; the cocaine and jewellery are extra stock for a fence.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-sound4sound-studio-robbery-guide-edef",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC3SX58P8GYZ18ZKDYX445",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "JanJak's Garage (San4San)",
+  "summary": "A San4San garage and weed front at the south-west edge of La Perle, where it meets Rockridge.",
+  "body": "**Objectives**\n1. On the south side a narrow alley leads to a small gate; go through it or over the fence into the yard.\n2. A guard sits to the right; the workshop door is on that side too, and the pink car is inside on the left.\n3. Beneath the flag is a blue door marked Cash Only; behind it, the San4San KZ-59 rests in an open case by the television.\n4. A green note stuck to the white fridge gives the safe code (4444 in published runs).\n5. The tall black safe stands left of the desk with the red car poster above it.\n6. Walk out via the roller door and open the east gate from its control panel; a guard and his dog may be near.\n7. Return for the pink Gin Tulip and drive it through the east gate.\n\n**Where players get stuck**: sitting in the car does not pick up the rifle or the cash, so people drive away one valuable short. Shooting at the vehicle gates pulls in more guards. Another guide's way in is up the tyre pile onto the roof.\n\n**Missable**: three key valuables: the KZ-59, the safe cash and the Declasse Gin Tulip in pink. Weed bags on the workshop tables do not count.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-janjaks-garage-robbery-guide-f2fb",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://gmtreks.com/gta6/page/01M8BC3SX58P8GYZ18ZKDYX445",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "La Perle Trap House (San4San)",
+  "summary": "A San4San house in La Perle used to move cocaine.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC3SX58P8GYZ18ZKDYX445",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Illegal Sneaker Trade (San4San)",
+  "summary": "A San4San stolen-goods operation run from the back of the Drip Drops store in La Perle.",
+  "body": "**Objectives**\n1. Go to Drip Drops in La Perle and get the clerk to open the staff door.\n2. In the back room, break open the small safe and read the note you find inside it.\n3. Cross the alley, go upstairs and open the third door on the right.\n4. Enter the code from the note (published as 4124) on the second safe in that room.\n\n**Where players get stuck**: there are two safes and the code belongs to the second one, across the alley, not the little one in the shop's back room. That first safe is forced, and it is the only place the note turns up.\n\n**Missable**: the second safe, plus the stolen goods and cash in the sneaker room. Guides do not list a unique weapon here, and none describes the guards, so go in expecting San4San to be armed.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M7WAWXAPKS6TG63KEV8A306B",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Parlor Apartments (San4San)",
+  "summary": "A San4San spot in a pair of V-shaped apartment blocks in Rockridge, opposite the Rockridge Blood Center and south of Salon Bell.",
+  "body": "**Objectives**\n1. Guards loiter at the bus stop on the west side, so walk round and use the entrance on the east.\n2. From the lobby go left, clear the hallway and look for a white door standing open on your right; two men sit on couches beyond it.\n3. The kitchen counter holds a gun case with the San4San Gorse 425 shotgun, and two purple bricks beside it.\n4. In the lounge, search the suitcase and tables for cocaine, then break open the safe next to the couch.\n5. Go back out by the east side.\n\n**Where players get stuck**: time gets wasted looking for a keypad clue: this safe has no code and is simply broken open. Coming in from the bus-stop side starts the fight early.\n\n**Missable**: the Gorse 425 shotgun and the lounge safe. Extra stock hides behind the sofa beside the computer desk, and loose cash is around the money counter and the coffee table.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-parlor-apartments-robbery-san4san-gorse-425-675c",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC3SX58P8GYZ18ZKDYX445",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Kamar Devon Community Center (PTT Youngin$)",
+  "summary": "A closed community centre at the northern tip of Southside, north of Ernesto's Pawn, where PTT Youngin$ keep stolen goods.",
+  "body": "**Objectives**\n1. Drive past the centre until gunshots sound and a yellow Robbery Opportunity marker appears, then approach on foot.\n2. Ignore the front entrance: just south of it, climb through the low wall where fence sections are missing.\n3. Stay crouched on the paved path, turn right through the side door and take out the guard seated by the counter.\n4. Turn right into the kitchen and take the PTT Youngin$ K17 pistol from the counter.\n5. Go back to the counter with the monitors and pick up the Novak Laurent Argonaut watch in front of them.\n6. Leave by the same door and wall gap, then check the map marker reads all key valuables found.\n\n**Where players get stuck**: the pistol is the one people miss, because the watch counter comes first and looks like the whole job. If the marker stops appearing, the robbery is not available yet; come back later.\n\n**Missable**: two key valuables, the K17 and the Argonaut watch. Jewellery on the table opposite the kitchen and cash with marked bills beside the broken ATMs are optional extras.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-kamar-devon-community-center-robbery-260f",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC2RBTH1F13XVFSB0JT7T8",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Southside Trap House (PTT Youngin$)",
+  "summary": "A small fenced PTT Youngin$ trap house in Southside, near Mami's Grocery Market.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC2RBTH1F13XVFSB0JT7T8",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Illegal Goods Store (PTT Youngin$)",
+  "summary": "The PTT Youngin$ compound in an abandoned warehouse at the northern tip of Southside; Ultimate Edition only and not needed for 100%.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://gmtreks.com/gta6/page/01M8BC2RBTH1F13XVFSB0JT7T8",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Saber Shipping Facility (Guardia Brothers)",
+  "summary": "A Guardia Brothers drug warehouse in south-east Balsero, by the river facing Rockridge and just north of VICE Auto Customs.",
+  "body": "**Objectives**\n1. Leave the main gate alone: south of it, containers are stacked so you can climb them, and a yellow lift at the rear carries you to the roof.\n2. Stay crouched going in at the rooftop door and down the staircase; the office is on the left, so wait until its guard looks away.\n3. The safe takes 1122; cash sits beside the computer and a B&G watch, the Ark Royal Ashore, on the table opposite.\n4. Inspect the wall map in that office before you go.\n5. Outside the office, turn left for the Guardia Brothers VF5, a suppressed SMG.\n6. Exit via the truck bay; it and the ground-floor room hold extra stock.\n\n**Where players get stuck**: the SMG sits outside the office and is easy to walk straight past. Leaving without studying the wall map is the other slip, since it puts Casa Guardia and the Saber yard on your map and holds the clues to their safes.\n\n**Missable**: the safe (1122), the Ark Royal Ashore and the VF5. Do this site first of the three Guardia jobs so the other two appear on your map.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-saber-shipping-robberies-safe-codes-casa-guardia-yard-22f4",
+   "https://gmtreks.com/gta6/page/01M8BFAHFHVFRD9VVSFG692YS2",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Casa Guardia (Guardia Brothers)",
+  "summary": "The Guardia Brothers' house in the north-east corner of Little Cuba, backing onto the water by a large highway junction.",
+  "body": "**Objectives**\n1. West of the front gate, close by, there is an opening beside a red dumpster; a ladder there leads to the roof.\n2. A guard patrols the roof's right-hand side; once past him, the ladder at the north end drops you beside the Crowex Ambassador watch.\n3. Take the stairs down and the right-hand doorway: behind the cash desk stands the safe, which opens with 1965.\n4. On the ground floor, sweep the central table and collect the Guardia Brothers FRA rifle from the fenced-off corner left of the main entrance.\n5. Walk to the front gate and open it.\n6. The Nightlight Schafter, an orange one, is in the yard at the rear; drive it out.\n\n**Where players get stuck**: taking the car before opening the gate leaves you boxed in at the exit with the house awake. The safe clue is written on the wall map at Saber Shipping Facility, but 1965 is accepted without it.\n\n**Missable**: the Ambassador watch, the safe, the FRA assault rifle and the Schafter. Marked bills lie at the ground-floor workstation, on the right.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-saber-shipping-robberies-safe-codes-casa-guardia-yard-22f4",
+   "https://lootmapped.com/gta-6/map/casa-guardia/",
+   "https://gmtreks.com/gta6/page/01M8BFAHFHVFRD9VVSFG692YS2",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Saber Shipping Yard (Guardia Brothers)",
+  "summary": "A heavily guarded Guardia Brothers dock yard on the river side of western Little Cuba.",
+  "body": "**Objectives**\n1. Beside the main gate there is a gap; once through, bear left for the blue building and keep an eye on guards near the boat and along the dock.\n2. A metal walkway runs along the dock to the warehouse; let any workers walk by before you use it.\n3. The warehouse's left-hand side has cash and stock; the Guardian ES18 pistol is further in, toward the rear.\n4. Take the right-hand door, then a left, and the office is on the right: collect its cash and open the safe with 8046.\n5. Open the yard gate, then drive off in the Cherry Bomb Chino, the red car parked by the main entrance.\n\n**Where players get stuck**: workers cross the walkway and will see you if you rush it. Wait for the notice that three key valuables were found before driving off, or the yard stays unfinished.\n\n**Missable**: the ES18 pistol, the office safe (8046) and the Cherry Bomb Chino. Extra stock is inside the boat's compartments and on a table close to where the first guards stand. The code clue comes from the Saber Shipping Facility note.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-saber-shipping-robberies-safe-codes-casa-guardia-yard-22f4",
+   "https://gmtreks.com/gta6/page/01M8BFAHFHVFRD9VVSFG692YS2",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Leonida Keys",
+  "category": "Illegal Operations",
+  "title": "Exotic Animals Front (Three Sheets Liquor)",
+  "summary": "An independent exotic-animal operation hidden in the lot behind Three Sheets Liquor in Key Lento.",
+  "body": "**Objectives**\n1. Three Sheets Liquor is a Key Lento shop you can visit in early Chapter 1 free roam, with or without Shirley's rum errand.\n2. Skip the shop door, walk down the alley on the store's right side and climb through the broken chain-link at the far end, on the left.\n3. Clear every armed thug in the back lot, shooting from behind the cages and crates.\n4. Interact with the red macaw perched at the rear; it points you at the generator.\n5. Beside the generator, a vent panel on the wall hides the biggest share of the cash.\n6. Indoors there is a small safe to crack and a machine with loose cash; then leave before police arrive.\n\n**Where players get stuck**: walking in past the clerk drags the shop into it, and prying the panel open while thugs are still alive gets you shot. The vent is unmarked until the parrot gives it away.\n\n**Missable**: the vent cash, the small safe and loose cash in the machine, a little over $2,000 in the published run. The stash stays available, but the errand Get Shirley's Rum is lost once Tourist Trap is started.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+   "https://bloxodes.com/wiki/gta-6/gang-operations"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Chatfield Storage & Logistics",
+  "summary": "A dock yard on Waxman Island, just north of the spray shop, where an independent crew moves stolen high-end cars.",
+  "body": "**Objectives**\n1. Come in from the compound next door: stacked containers there reach a stretch of wall with no fencing above it, so climb them and drop into the yard.\n2. The office beside the main gate has a shotgun guard; just left of its entrance is the suppressed Quarter Mile ES9.\n3. Go downstairs, walk beyond the purple supercar to the north wall and read the laptop in the open container left of the green canopy, marked by blue barrels.\n4. Return upstairs and open the safe at the back left of the office with the laptop's code (5800 in published runs).\n5. Use the control left of the tiny gate office's doorway to open the main gate.\n6. Drive the purple supercar out through it.\n\n**Where players get stuck**: the container route gets you in without the front gate, but it is not a quiet one: the published run was spotted and fought it out in the yard. Open the gate on foot first, or the car has nowhere to go.\n\n**Missable**: the Quarter Mile ES9 pistol, the office safe and the supercar, which one guide names as a purple Emerus with no tracker. Cash also lies on the office's centre table.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-chatfield-storage-logistics-robbery-guide-d532",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Leonida Carrier Warehouse",
+  "summary": "A fenced Leonida Carrier warehouse in Balsero, south of the bridge to Rockridge, used by an ex-military crew to export illegal firearms.",
+  "body": "**Objectives**\n1. Follow the rail tracks round the building to a metal ladder fixed on a white wall next to purple graffiti; at the top, an open door is on the right.\n2. Descend the inside ladder to the door marked Office, wait for the two men to stop talking and take them one at a time.\n3. In the adjoining office, deal with the guard leaning on the table, take the luxury watch and read the laptop for the safe code (9256 in published runs).\n4. Open the tall safe behind the cash-covered desk in the first office.\n5. On leaving the office, a button on the right raises a roller door, and a hard case lying open behind it holds the GRX-556 with its scope.\n6. Clear the garage, open its vehicle door with the button and drive the Gunrunner Camacho out.\n\n**Where players get stuck**: the safe is in the first office but its code is next door, so going for the safe first costs a trip. The scoped rifle is its own pickup, not one of the loose guns scattered about the warehouse.\n\n**Missable**: the watch, the safe cash, the scoped GRX-556 and the Gunrunner Camacho truck; check the marker for all key valuables found.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-leonida-carrier-warehouse-robbery-guide-f258",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Ocean Beach Lab",
+  "summary": "An independent drug lab above a darkened garage in Ocean Beach, east of the Wendy Hart Liberty City Club.",
+  "body": "**Objectives**\n1. Start from the Wendy Hart Liberty City Club and head east along the road until an alley opens on the right; the open garage, where a man stands by a car, is on its left.\n2. A narrow passage runs to the left of the garage's main entrance; a gate on its right side lets you onto the bottom floor.\n3. A workbench is immediately to your left inside: the Zodiac Nipper .38 lies on it.\n4. Climb the stairs on the right, look through the window in the upper door and wait for the two workers to separate, then take down the one at the lit bench.\n5. Enter the office on your left, force the safe straight ahead and take the cash by the computer.\n6. Collect the ecstasy from the lab worktables, go back down and leave through the open garage.\n\n**Where players get stuck**: running straight upstairs to the lab skips the pistol, which is on the ground floor. Do not look for a combination either: this safe is forced open.\n\n**Missable**: the Zodiac Nipper .38, a compact pistol, and the office safe. The ecstasy is stock for a fence, and an adrenaline pickup sits at the back of the lab.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-ocean-beach-lab-robbery-guide-ba6f",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Vespucci Mansion",
+  "summary": "A guarded white mansion on the west side of Vespucci Island in the Rialto Islands, just south of the Rialto Causeway bus stop.",
+  "body": "**Objectives**\n1. Vault the stone wall at the Private Property sign, leaving the driveway gate shut.\n2. Climb the outside stairs and knock out the terrace lookout, then the rooftop one, and shoot the balcony lookout with a suppressed pistol.\n3. Go down to the narrow black slatted gate, drop the two driveway guards from cover and enter through the open double doors.\n4. Upstairs, take the cash under the bedroom TV, then enter the room right of the stairs for the Kingpin Heathen rifle on the black wall panel and break open the safe on each side.\n5. Downstairs, collect cocaine from the dining table and from the patio table by the pool doors.\n6. Open the driveway gate on foot at the button on its left pillar.\n7. Take the red-and-black Royal Ruby Emerus from the open garage and drive out.\n\n**Where players get stuck**: guards move to investigate, so the driveway may not be as you left it; check it again before each crossing. Opening the gate from the car is not possible, so do it before you get in.\n\n**Missable**: the Kingpin Heathen assault rifle, both safes (no codes) and the Progen Royal Ruby Emerus, which scans as unlocked with no tracker.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-vespucci-beach-mansion-robbery-guide-e972",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Vice City",
+  "category": "Illegal Operations",
+  "title": "Cigar Import Front",
+  "summary": "A liquor store in La Perle, named in one guide as Palmis Liquor, that fronts an illegal cigar import business with a keypad-locked back room.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Slator Towing Inc",
+  "summary": "An illegal chop shop run by independent criminals out of the Slator Towing Inc lot; sources disagree on which district it is in.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://bloxodes.com/wiki/gta-6/gang-operations"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Walker Farm",
+  "summary": "An independent mushroom operation on a farm in Frogswater, east of Port Gellhorn.",
+  "body": "**Objectives**\n1. Drive east from Port Gellhorn into Frogswater and get close enough to the farm for it to appear on your map.\n2. Circle to the south-west corner, where a gap in the boundary lets you in.\n3. Crouch on the way to the building and watch for the guards near its entrance.\n4. In the main room, empty the safe on the table next to the computer screens and take the mushroom bags off the tables.\n5. Search both side rooms for more mushrooms.\n6. Leave by the south-west gap or the front drive, lose any wanted level and take the mushrooms to a fence.\n\n**Where players get stuck**: stopping at the main room leaves part of the haul behind, since more bags are in the two side rooms. Walking up the front drive puts you in full view of the whole property.\n\n**Missable**: the safe and the mushroom stock; there is no unique weapon or vehicle here. Map sites file this farm under different areas, so follow the in-game marker.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-walker-farm-robbery-safe-mushroom-stash-215b",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "Port Gellhorn",
+  "category": "Illegal Operations",
+  "title": "Backroom Weed Front (Pearl House Hair Salon)",
+  "summary": "A small independent weed business in the back room of Pearl House Hair Salon on the east side of Port Gellhorn, across the road from Kingpin Bowling.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://lootmapped.com/gta-6/safes/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Gas Station Meth Front",
+  "summary": "An independent crystal meth operation in the back room of a gas station convenience store, listed near Emerald Springs.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://bloxodes.com/wiki/gta-6/gang-operations"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Carter Mining Boathouse",
+  "summary": "An abandoned boathouse on the water at Bonanza in Lummox County, used by independent criminals as a drug-running dock.",
+  "body": "**Objectives**\n1. Travel to the boathouse on the shore at Bonanza; one guide puts it north of the town.\n2. Go in by the south-east entrance.\n3. Find the note on the packing table, beside the two metal bowls, and read it for the safe code.\n4. From that entrance, the tall safe is to the left, beyond a brick divider and beneath a metal frame; enter the code.\n\n**Where players get stuck**: no fixed code has been published for this safe, so the packing-table note is the only way to open it without explosives. Guides give no route past the guards, and the site is rated high security, so scout it first.\n\n**Missable**: the tall safe. One list puts the take value between $18,000 and $37,000, but no guide names the other key valuables, so check the map card before you leave.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+   "https://bloxodes.com/wiki/gta-6/gang-operations",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Industrial Weed Grow",
+  "summary": "An independent weed-growing operation listed in the Illegal Operations category; map sites place it north of Big Pine.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/",
+   "https://lootmapped.com/gta-6/safes/"
+  ]
+ },
+ {
+  "kind": "ROBBERY",
+  "region": "",
+  "category": "Illegal Operations",
+  "title": "Mill Station Radar Base",
+  "summary": "An independent criminal operation in Mariana County, listed near Watson Bay.",
+  "body": "",
+  "confidence": "low",
+  "sources": [
+   "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+   "https://lootmapped.com/gta-6/map/gang-hideouts/"
+  ]
+ }
+]

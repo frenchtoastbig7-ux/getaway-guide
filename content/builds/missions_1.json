@@ -1,0 +1,105 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Prologue",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Gone Fishing",
+  "build": {
+   "quiet": "In step 3, crouch and take the camp guards down from behind. Stealth is optional there, and staying unseen keeps the fist fight in step 4 the only real fight.",
+   "loud": "Going through the camp shooting in step 3 is allowed since stealth is optional, but you face every guard at once. Save health for the large enemy in step 4.",
+   "strength": "The fist fight against the large enemy in step 4 is the main test of your health, so enter the shack with your health topped up.",
+   "cardio": "Step 3 is a walk through the camp on foot, so stamina matters little. Save it for staying clear of guards if you are spotted."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Gear Up",
+  "build": {
+   "quiet": "In step 4, one guide suggests using fists and dodging rather than gunfire against the three Kingfishers to avoid police attention. Losing is not a fail.",
+   "loud": "Using your new longarm on the three ambushers in step 4 works, but one guide warns gunfire draws police attention. Losing the fight is not a fail."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Unwanted Attention",
+  "build": {
+   "quiet": "In step 2, the lot is guarded and knocking guards out brings police. Stay quiet and grab the Phoenix, but expect to be spotted at the gate anyway.",
+   "loud": "Fighting guards in step 2 brings police. Step 3 then means leaving the flashing search area without wrecking the car, and changing clothes and vehicle lowers heat.",
+   "cardio": "Step 3 is a drive, so stamina matters little here."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Lab Fees",
+  "build": {
+   "quiet": "In step 2, take the bat and menace the clerk instead of hurting him. If he is knocked out before giving the lab code, a notepad in that room has it too.",
+   "loud": "Knocking the clerk out is possible, but you then need the notepad in the lab room for the code in step 3."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Pipework",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Just a Scratch",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hey Arnold!",
+  "build": {
+   "focus": "In step 4, shooting back at Arnold's truck and its motorcycle escort from a moving car is a precise shot; use Focus to line up shots while you keep the chase going.",
+   "cardio": "The on-foot chase in step 6 through the backyards to the dock calls for stamina, so keep sprinting.",
+   "quiet": "At the choice in step 7, sparing Arnold completes the mission just as shooting him does, so you can keep your kill count down.",
+   "loud": "At the choice in step 7, shooting Arnold completes the mission just as sparing him does, per guides that tested both."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Island Dreams",
+  "build": {
+   "focus": "When the shark shows up, two harpoon hits drive it off, so line up your harpoon shots carefully. How you handle it only changes the closing scene."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Feng Shui",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Coming Home",
+  "build": {
+   "strength": "In the bar fight (step 5), hold block when an opponent's shoulders begin to turn, then counter. A longer fight drains health, so keep Strength up.",
+   "cardio": "Step 5 ends with getting away from the police, which is a run on foot, so stamina helps."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clean Up After Donnie",
+  "build": {
+   "quiet": "In step 4, talking never works at the shack. Take out the guards from behind while they are distracted, and stay in cover until the water is clear if airboat reinforcements come.",
+   "loud": "In step 4, open fire on the three guards from behind while they are distracted. One guide reports two more arrive by airboat, so hold cover until the water is clear.",
+   "focus": "Step 2 note: Focus (L3+R3) helps spot the package if you cannot find it."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Buck Me",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Down to Earth",
+  "build": {
+   "focus": "In step 5 you return fire at the smugglers with Focus (L3+R3) until Lucia has the plane back in the air; use it to aim precisely.",
+   "quiet": "In step 5, one guide says shooting the smugglers' limbs and leaving them alive counts as professional.",
+   "loud": "In step 5, one guide says kills on the smugglers count as violent for Jason's criminal profile."
+  }
+ }
+]

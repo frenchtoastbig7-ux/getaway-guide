@@ -1,0 +1,95 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Deposit Cash Into BuckMe",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Save for the Future",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Day Release",
+  "build": {
+   "focus": "In step 4, the champagne bottles fly up and you shoot them as Lucia; slow-motion aiming gives you more time to line up each bottle."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clear Skies",
+  "build": {
+   "strength": "Steps 4 and 5 are a sustained fight against the bikers while you free Donnie and hold them back; fight from behind cover and kill the enemies around Donnie first, since his death restarts you at a checkpoint."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Building a Life",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Swamped",
+  "build": {
+   "strength": "In step 4 you beat back the Kingfishers while staying close to Brian; use cover and keep your health up rather than pushing ahead of him.",
+   "focus": "In step 6 the mission fails if Lori is hit, so use slow-motion aim from the helicopter to pick off ground enemies carefully."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Don Gone",
+  "build": {
+   "quiet": "In step 3 you can skip the three Aviators and sprint straight to Donnie's car, which avoids the fight entirely.",
+   "loud": "In step 3 you may battle the three Aviators in front of the trailer; the mission lets you choose between that and sprinting to the car.",
+   "cardio": "If you take the sprint option in step 3, you run from the trailer to Donnie's car, so have stamina for the dash."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Recalibration",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tourist Trap",
+  "build": {
+   "strength": "Step 4 is a running fight to the docks while you help your partner; Lucia starts with base health, so use cover and keep your health up.",
+   "focus": "In step 4 you fire a pistol as you go, and Lucia starts with base Focus, so use slow-motion aiming sparingly."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Home Sweet Home",
+  "build": {
+   "strength": "Step 2 is a fight against the two intruders as Lucia; win it quickly, then leave, because lingering in the house is where players get stuck.",
+   "quiet": "In step 4, stay crouched and keep out of lit areas and police sightlines; in step 5 slip out of the search area without being spotted.",
+   "cardio": "If you leave the police search area on foot in step 5, you are running while staying hidden, so keep your stamina up."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Discharge Time",
+  "build": {
+   "strength": "Steps 3 and 4 are a wheelchair shootout where plenty of enemies swarm you and dying is easy; take the shotgun from the enemy in step 4 and keep your health up.",
+   "focus": "Use slow-motion focus aim to choose targets in steps 3 and 4, and again in step 6 when you shoot the chasing police cars from the ambulance."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "What's in the Bag?",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ambulance Chaser",
+  "build": {
+   "focus": "For a faster finish in step 4, back away and shoot the oxygen tank at the rear of the ambulance instead of pouring fuel; slow-motion aim helps with that shot."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Overnight Charges",
+  "build": {}
+ }
+]

@@ -30,6 +30,8 @@ object ContentPack {
                 summary = row.optString("summary"),
                 region = row.optString("region"),
                 body = row.optString("body"),
+                map = row.optJSONObject("map")?.toString().orEmpty(),
+                build = row.optJSONObject("build")?.toString().orEmpty(),
             )
         }
         return Pack(root.optInt("version", 0), rows)

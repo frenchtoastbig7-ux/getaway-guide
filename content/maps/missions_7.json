@@ -1,0 +1,1292 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Power Play",
+  "map": {
+   "areas": [
+    {
+     "label": "salton crew base",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 30,
+     "h": 20
+    },
+    {
+     "label": "police at intersection",
+     "kind": "hazard",
+     "x": 44,
+     "y": 8,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "construction site",
+     "kind": "zone",
+     "x": 42,
+     "y": 30,
+     "w": 30,
+     "h": 16
+    },
+    {
+     "label": "highway",
+     "kind": "road",
+     "x": 6,
+     "y": 52,
+     "w": 88,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 22
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 21,
+     "y": 22
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 30,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 50,
+     "y": 17
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 62,
+     "y": 17
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 56,
+     "y": 39
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 82,
+     "y": 58
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Police to hold back"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Child's Play",
+  "map": {
+   "areas": [
+    {
+     "label": "megamundo hq",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "vcia",
+     "kind": "building",
+     "x": 40,
+     "y": 6,
+     "w": 22,
+     "h": 10
+    },
+    {
+     "label": "quarry",
+     "kind": "zone",
+     "x": 34,
+     "y": 24,
+     "w": 60,
+     "h": 38
+    },
+    {
+     "label": "metal structures",
+     "kind": "building",
+     "x": 44,
+     "y": 34,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "train tracks",
+     "kind": "road",
+     "x": 38,
+     "y": 52,
+     "w": 52,
+     "h": 8
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 40,
+     "y": 36
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 50,
+     "y": 43
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 62,
+     "y": 43
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 82,
+     "y": 40
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 50,
+     "y": 56
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 80,
+     "y": 56
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions. Quarry is south of VCIA per the text."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Headliners",
+  "map": {
+   "areas": [
+    {
+     "label": "club vyb",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 88,
+     "h": 58
+    },
+    {
+     "label": "dj booth",
+     "kind": "building",
+     "x": 10,
+     "y": 12,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "vip area",
+     "kind": "building",
+     "x": 36,
+     "y": 12,
+     "w": 32,
+     "h": 20
+    },
+    {
+     "label": "stage",
+     "kind": "building",
+     "x": 72,
+     "y": 12,
+     "w": 18,
+     "h": 14
+    },
+    {
+     "label": "entrance",
+     "kind": "building",
+     "x": 10,
+     "y": 44,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "lobby",
+     "kind": "building",
+     "x": 38,
+     "y": 44,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "green room",
+     "kind": "building",
+     "x": 72,
+     "y": 44,
+     "w": 18,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 52
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 20,
+     "y": 22
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 42,
+     "y": 26
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 52,
+     "y": 26
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 48,
+     "y": 52
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 62,
+     "y": 26
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 80,
+     "y": 22
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 80,
+     "y": 52
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Close Surveillance",
+  "map": {
+   "areas": [
+    {
+     "label": "garage",
+     "kind": "building",
+     "x": 6,
+     "y": 42,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "the calique rooftop",
+     "kind": "building",
+     "x": 34,
+     "y": 8,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "apartment building",
+     "kind": "building",
+     "x": 66,
+     "y": 8,
+     "w": 28,
+     "h": 20
+    },
+    {
+     "label": "route to apartment",
+     "kind": "road",
+     "x": 34,
+     "y": 32,
+     "w": 56,
+     "h": 8
+    },
+    {
+     "label": "ajax gym alley",
+     "kind": "road",
+     "x": 70,
+     "y": 46,
+     "w": 24,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 52
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 40,
+     "y": 18
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 54,
+     "y": 18
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 50,
+     "y": 36
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 72,
+     "y": 20
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 20
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 24,
+     "y": 52
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 82,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Delivery Method",
+  "map": {
+   "areas": [
+    {
+     "label": "planning room",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "airport",
+     "kind": "zone",
+     "x": 34,
+     "y": 6,
+     "w": 60,
+     "h": 56
+    },
+    {
+     "label": "security gate",
+     "kind": "road",
+     "x": 38,
+     "y": 42,
+     "w": 22,
+     "h": 10
+    },
+    {
+     "label": "tss office",
+     "kind": "building",
+     "x": 56,
+     "y": 12,
+     "w": 34,
+     "h": 26
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 48,
+     "y": 48
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 64,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 78,
+     "y": 22
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 66,
+     "y": 32
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 76,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Team Building",
+  "map": {
+   "areas": [
+    {
+     "label": "ajax gym",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "warehouse",
+     "kind": "building",
+     "x": 38,
+     "y": 20,
+     "w": 28,
+     "h": 18
+    },
+    {
+     "label": "road to bar",
+     "kind": "road",
+     "x": 40,
+     "y": 46,
+     "w": 32,
+     "h": 8
+    },
+    {
+     "label": "riverbank bar",
+     "kind": "building",
+     "x": 74,
+     "y": 42,
+     "w": 20,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 44,
+     "y": 32
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 58,
+     "y": 32
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 56,
+     "y": 51
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 84,
+     "y": 50
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Fully Catered",
+  "map": {
+   "areas": [
+    {
+     "label": "airport",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 54,
+     "h": 56
+    },
+    {
+     "label": "parked trucks",
+     "kind": "building",
+     "x": 14,
+     "y": 22,
+     "w": 30,
+     "h": 14
+    },
+    {
+     "label": "restricted yard",
+     "kind": "hazard",
+     "x": 14,
+     "y": 40,
+     "w": 40,
+     "h": 16
+    },
+    {
+     "label": "rockridge drop-off",
+     "kind": "pickup",
+     "x": 70,
+     "y": 8,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "planning room",
+     "kind": "building",
+     "x": 70,
+     "y": 44,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 22,
+     "y": 30
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 34,
+     "y": 48
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 82,
+     "y": 18
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 82,
+     "y": 52
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Workers report trespassers"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tie Up Loose Ends",
+  "map": {
+   "areas": [
+    {
+     "label": "y hotel",
+     "kind": "zone",
+     "x": 40,
+     "y": 8,
+     "w": 54,
+     "h": 52
+    },
+    {
+     "label": "front desk",
+     "kind": "pickup",
+     "x": 60,
+     "y": 30,
+     "w": 24,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 20,
+     "label": "wait"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 12,
+     "y": 44,
+     "label": "call back"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 72,
+     "y": 38
+    }
+   ],
+   "legend": [
+    {
+     "kind": "pickup",
+     "label": "Note waiting at front desk"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions. Steps 1-2 happen anywhere."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Sunset",
+  "map": {
+   "areas": [
+    {
+     "label": "y hotel",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "ocean beach marina",
+     "kind": "zone",
+     "x": 34,
+     "y": 6,
+     "w": 60,
+     "h": 34
+    },
+    {
+     "label": "houseboat",
+     "kind": "building",
+     "x": 38,
+     "y": 16,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "docks",
+     "kind": "hazard",
+     "x": 64,
+     "y": 16,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "open water",
+     "kind": "water",
+     "x": 6,
+     "y": 46,
+     "w": 88,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 17
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 23,
+     "y": 17
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 46,
+     "y": 25
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 80,
+     "y": 26
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 30,
+     "y": 54
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 72,
+     "y": 56
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Dock fight"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Starting From Zero",
+  "map": {
+   "areas": [
+    {
+     "label": "junkyard",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "aqua stadium",
+     "kind": "building",
+     "x": 34,
+     "y": 8,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "boat storage",
+     "kind": "building",
+     "x": 34,
+     "y": 30,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "big house storage",
+     "kind": "building",
+     "x": 68,
+     "y": 28,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "hotel",
+     "kind": "building",
+     "x": 62,
+     "y": 46,
+     "w": 32,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 40,
+     "y": 18
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 44,
+     "y": 36
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 80,
+     "y": 34
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 70,
+     "y": 56
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 84,
+     "y": 56
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions. No source names the region; positions are guesses."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bird in the Hand",
+  "map": {
+   "areas": [
+    {
+     "label": "giorgio's penthouse",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "coast guard base",
+     "kind": "zone",
+     "x": 34,
+     "y": 6,
+     "w": 60,
+     "h": 40
+    },
+    {
+     "label": "hangar",
+     "kind": "building",
+     "x": 68,
+     "y": 14,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "key lento",
+     "kind": "green",
+     "x": 6,
+     "y": 46,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "sea",
+     "kind": "water",
+     "x": 34,
+     "y": 50,
+     "w": 60,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 17
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 42,
+     "y": 22
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 14,
+     "y": 54
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 50,
+     "y": 56
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 44,
+     "y": 38
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 58,
+     "y": 32
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 74,
+     "y": 22
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 86,
+     "y": 22
+    },
+    {
+     "steps": [
+      9
+     ],
+     "x": 80,
+     "y": 40
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Taking Liberties",
+  "map": {
+   "areas": [
+    {
+     "label": "giorgio's penthouse",
+     "kind": "zone",
+     "x": 6,
+     "y": 8,
+     "w": 88,
+     "h": 34
+    },
+    {
+     "label": "spa",
+     "kind": "building",
+     "x": 10,
+     "y": 18,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "office",
+     "kind": "building",
+     "x": 60,
+     "y": 18,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 22,
+     "y": 28
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 72,
+     "y": 28
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Doggie Bag",
+  "map": {
+   "areas": [
+    {
+     "label": "cruise ship",
+     "kind": "zone",
+     "x": 28,
+     "y": 4,
+     "w": 66,
+     "h": 60
+    },
+    {
+     "label": "open garage",
+     "kind": "building",
+     "x": 32,
+     "y": 44,
+     "w": 20,
+     "h": 12
+    },
+    {
+     "label": "storage room",
+     "kind": "building",
+     "x": 32,
+     "y": 28,
+     "w": 20,
+     "h": 10
+    },
+    {
+     "label": "top deck patrols",
+     "kind": "hazard",
+     "x": 54,
+     "y": 12,
+     "w": 36,
+     "h": 14
+    },
+    {
+     "label": "pool area",
+     "kind": "building",
+     "x": 62,
+     "y": 32,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "landing zone",
+     "kind": "pickup",
+     "x": 62,
+     "y": 48,
+     "w": 24,
+     "h": 10
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 42,
+     "y": 52
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 40,
+     "y": 34
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 60,
+     "y": 20
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 72,
+     "y": 40
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 74,
+     "y": 54
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Guard patrols"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "VC Baby",
+  "map": {
+   "areas": [
+    {
+     "label": "penthouse",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 52,
+     "h": 34
+    },
+    {
+     "label": "living room",
+     "kind": "building",
+     "x": 10,
+     "y": 14,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "elevator",
+     "kind": "building",
+     "x": 36,
+     "y": 14,
+     "w": 18,
+     "h": 12
+    },
+    {
+     "label": "garage",
+     "kind": "building",
+     "x": 10,
+     "y": 46,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "road to hospital",
+     "kind": "road",
+     "x": 40,
+     "y": 48,
+     "w": 34,
+     "h": 8
+    },
+    {
+     "label": "hospital",
+     "kind": "building",
+     "x": 72,
+     "y": 8,
+     "w": 22,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 44,
+     "y": 24
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 16,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 20,
+     "y": 54
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 60,
+     "y": 53
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 82,
+     "y": 18
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions. Hospital is northeast per the text."
+  }
+ }
+]

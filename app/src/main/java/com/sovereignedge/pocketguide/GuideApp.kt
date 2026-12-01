@@ -59,8 +59,8 @@ class GuideApp : Application() {
                 (4..5).map { Draft("Sample chapter 2", "Sample mission $it", note, "Grassrivers") },
         )
         repo.addDrafts(Kind.COLLECTIBLE, (1..6).map { Draft("Sample collectible type", "Sample collectible $it", "Placeholder location.", if (it < 4) "Vice City" else "Leonida Keys") })
-        repo.addDrafts(Kind.LOOT, (1..2).map { Draft("Sample stash", "Sample loot $it", "Placeholder location.", "Vice City") })
-        repo.addDrafts(Kind.EASTER_EGG, listOf(Draft("Sample secret", "Sample easter egg", "Placeholder location.", "Mount Kalaga")))
+        repo.addDrafts(Kind.ROBBERY, (1..2).map { Draft("Safes", "Sample loot $it", "Placeholder location.", "Vice City") })
+        repo.addDrafts(Kind.LOCAL, listOf(Draft("Easter Eggs", "Sample easter egg", "Placeholder location.", "Mount Kalaga")))
         repo.addDrafts(Kind.REFERENCE, listOf("Vehicles", "Weapons").flatMap { c -> (1..3).map { Draft(c, "Sample ${c.lowercase().dropLast(1)} $it", "Placeholder facts.") } })
         val playthrough = repo.savePlaythrough(Playthrough(0, "Sample run", "Story first", "Placeholder build: driving and stealth", "", 0))
         settings.setActivePlaythrough(playthrough)

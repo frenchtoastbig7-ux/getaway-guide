@@ -7,7 +7,16 @@ typealias Outline = List<Pair<Float, Float>>
  * [area] is the region's share of the main island: a rough polygon that overshoots into the sea and is clipped to
  * [Regions.coast] when drawn. [shapes] are separate pieces of land (islands) that belong to the region.
  */
-data class Region(val name: String, val tagline: String, val area: Outline, val shapes: List<Outline>, val label: Pair<Float, Float>)
+data class Region(
+    val name: String,
+    val tagline: String,
+    val area: Outline,
+    val shapes: List<Outline>,
+    val label: Pair<Float, Float>,
+    /** Where the map centres when this region is opened, and how far it zooms in. */
+    val focus: Pair<Float, Float> = label,
+    val zoom: Float = 2f,
+)
 
 /**
  * The six regions of Leonida as Rockstar has named them, laid out the way the game world is: one tall island with
@@ -26,23 +35,25 @@ object Regions {
     val coast: Outline = listOf(0.1887f to 0.1686f, 0.2264f to 0.1453f, 0.2830f to 0.1105f, 0.3491f to 0.0814f, 0.4057f to 0.0640f, 0.4717f to 0.0523f, 0.5377f to 0.0581f, 0.5660f to 0.0698f, 0.6226f to 0.0872f, 0.6698f to 0.0930f, 0.7075f to 0.1163f, 0.7264f to 0.1570f, 0.7453f to 0.1919f, 0.7642f to 0.2326f, 0.7736f to 0.2733f, 0.7925f to 0.3140f, 0.8208f to 0.3488f, 0.8585f to 0.3779f, 0.8396f to 0.4070f, 0.7925f to 0.4302f, 0.7547f to 0.4651f, 0.7453f to 0.5116f, 0.7396f to 0.5581f, 0.7453f to 0.6047f, 0.7264f to 0.6453f, 0.7547f to 0.6744f, 0.7358f to 0.7093f, 0.7264f to 0.7442f, 0.7075f to 0.7791f, 0.6604f to 0.8023f, 0.6226f to 0.8140f, 0.5755f to 0.8430f, 0.5283f to 0.8605f, 0.4528f to 0.8663f, 0.4057f to 0.8547f, 0.3868f to 0.8314f, 0.3396f to 0.8140f, 0.3019f to 0.7965f, 0.2642f to 0.7616f, 0.2736f to 0.7384f, 0.2264f to 0.7151f, 0.1792f to 0.6802f, 0.1509f to 0.6453f, 0.1321f to 0.6105f, 0.0943f to 0.5872f, 0.0755f to 0.5465f, 0.0660f to 0.5116f, 0.0566f to 0.4651f, 0.0660f to 0.4186f, 0.0415f to 0.3779f, 0.0472f to 0.3430f, 0.0151f to 0.3140f, 0.0094f to 0.2791f, 0.0283f to 0.2500f, 0.0849f to 0.2384f, 0.1415f to 0.2442f, 0.1792f to 0.2500f, 0.1887f to 0.2209f, 0.1849f to 0.1919f)
 
     val all = listOf(
-        Region("Mount Kalaga", "National park, forest and hills in the north", listOf(-0.1132f to -0.0698f, 1.1132f to -0.0698f, 1.1132f to 0.1744f, 0.7547f to 0.1744f, 0.6509f to 0.1977f, 0.5283f to 0.2384f, 0.4717f to 0.2733f, 0.4057f to 0.3140f, 0.2264f to 0.3140f, 0.2075f to 0.2302f, -0.1132f to 0.2302f), emptyList(), 0.3868f to 0.1860f),
-        Region("Port Gellhorn", "The worn-down west coast", listOf(-0.1132f to 0.2302f, 0.2075f to 0.2302f, 0.2264f to 0.3140f, 0.2358f to 0.3953f, 0.1887f to 0.4884f, -0.1132f to 0.4884f), emptyList(), 0.1358f to 0.3372f),
-        Region("Ambrosia", "Industry and sugar around the lake", listOf(0.4057f to 0.3140f, 0.4717f to 0.2733f, 0.5283f to 0.2384f, 0.6509f to 0.1977f, 0.7547f to 0.1744f, 1.1132f to 0.1744f, 1.1132f to 0.3837f, 0.8302f to 0.3895f, 0.7547f to 0.4477f, 0.6226f to 0.4477f, 0.4906f to 0.4012f, 0.3868f to 0.3953f), emptyList(), 0.4943f to 0.3698f),
-        Region("Grassrivers", "Swamp and wetland across the south", listOf(0.2264f to 0.3140f, 0.4057f to 0.3140f, 0.3868f to 0.3953f, 0.4906f to 0.4012f, 0.6226f to 0.4477f, 0.5660f to 0.5581f, 0.5472f to 0.6512f, 0.5660f to 0.7209f, 0.5755f to 0.8140f, 0.6226f to 0.8279f, 0.6226f to 1.0698f, -0.1132f to 1.0698f, -0.1132f to 0.4884f, 0.1887f to 0.4884f, 0.2358f to 0.3953f), emptyList(), 0.3623f to 0.6919f),
-        Region("Vice City", "The city, its bay and the beach", listOf(1.1132f to 0.3837f, 0.8302f to 0.3895f, 0.7547f to 0.4477f, 0.6226f to 0.4477f, 0.5660f to 0.5581f, 0.5472f to 0.6512f, 0.5660f to 0.7209f, 0.5755f to 0.8140f, 0.6226f to 0.8279f, 1.1132f to 0.8279f), listOf(
+        Region("Mount Kalaga", "National park, forest and hills in the north", listOf(-0.1132f to -0.0698f, 1.1132f to -0.0698f, 1.1132f to 0.1744f, 0.7547f to 0.1744f, 0.6509f to 0.1977f, 0.5283f to 0.2384f, 0.4717f to 0.2733f, 0.4057f to 0.3140f, 0.2264f to 0.3140f, 0.2075f to 0.2302f, -0.1132f to 0.2302f), emptyList(), 0.3868f to 0.1860f, focus = 0.4623f to 0.1919f, zoom = 2.0f),
+        Region("Port Gellhorn", "The worn-down west coast", listOf(-0.1132f to 0.2302f, 0.2075f to 0.2302f, 0.2264f to 0.3140f, 0.2358f to 0.3953f, 0.1887f to 0.4884f, -0.1132f to 0.4884f), emptyList(), 0.1358f to 0.3372f, focus = 0.1792f to 0.3837f, zoom = 2.3f),
+        Region("Ambrosia", "Industry and sugar around the lake", listOf(0.4057f to 0.3140f, 0.4717f to 0.2733f, 0.5283f to 0.2384f, 0.6509f to 0.1977f, 0.7547f to 0.1744f, 1.1132f to 0.1744f, 1.1132f to 0.3837f, 0.8302f to 0.3895f, 0.7547f to 0.4477f, 0.6226f to 0.4477f, 0.4906f to 0.4012f, 0.3868f to 0.3953f), emptyList(), 0.4943f to 0.3698f, focus = 0.5943f to 0.3488f, zoom = 2.2f),
+        Region("Grassrivers", "Swamp and wetland across the south", listOf(0.2264f to 0.3140f, 0.4057f to 0.3140f, 0.3868f to 0.3953f, 0.4906f to 0.4012f, 0.6226f to 0.4477f, 0.5660f to 0.5000f, 0.4189f to 0.5465f, 0.4189f to 0.6570f, 0.4811f to 0.6977f, 0.4943f to 0.7442f, 0.4943f to 0.8198f, 0.5660f to 0.8465f, 0.6226f to 0.8628f, 0.6226f to 1.0698f, -0.1132f to 1.0698f, -0.1132f to 0.4884f, 0.1887f to 0.4884f, 0.2358f to 0.3953f), emptyList(), 0.3623f to 0.6919f, focus = 0.3868f to 0.6512f, zoom = 1.7f),
+        Region("Vice City", "The city, its bay and the beach", listOf(1.1132f to 0.3837f, 0.8302f to 0.3895f, 0.7547f to 0.4477f, 0.6226f to 0.4477f, 0.5660f to 0.5000f, 0.4189f to 0.5465f, 0.4189f to 0.6570f, 0.4811f to 0.6977f, 0.4943f to 0.7442f, 0.4943f to 0.8198f, 0.5660f to 0.8465f, 0.6226f to 0.8628f, 1.1132f to 0.8628f), listOf(
             listOf(0.8679f to 0.3837f, 0.9151f to 0.3895f, 0.9528f to 0.4244f, 0.9717f to 0.4767f, 0.9811f to 0.5349f, 0.9717f to 0.5814f, 0.9340f to 0.5872f, 0.9245f to 0.5349f, 0.9057f to 0.4767f, 0.8774f to 0.4302f),
-            listOf(0.8547f to 0.5698f, 0.8482f to 0.5766f, 0.8312f to 0.5808f, 0.8103f to 0.5808f, 0.7933f to 0.5766f, 0.7868f to 0.5698f, 0.7933f to 0.5629f, 0.8103f to 0.5587f, 0.8312f to 0.5587f, 0.8482f to 0.5629f),
-            listOf(0.8906f to 0.6337f, 0.8826f to 0.6419f, 0.8619f to 0.6470f, 0.8362f to 0.6470f, 0.8155f to 0.6419f, 0.8075f to 0.6337f, 0.8155f to 0.6255f, 0.8362f to 0.6205f, 0.8619f to 0.6205f, 0.8826f to 0.6255f),
-            listOf(0.8491f to 0.6884f, 0.8418f to 0.6973f, 0.8230f to 0.7027f, 0.7997f to 0.7027f, 0.7808f to 0.6973f, 0.7736f to 0.6884f, 0.7808f to 0.6795f, 0.7997f to 0.6740f, 0.8230f to 0.6740f, 0.8418f to 0.6795f),
-            listOf(0.8226f to 0.4977f, 0.8176f to 0.5045f, 0.8044f to 0.5087f, 0.7881f to 0.5087f, 0.7749f to 0.5045f, 0.7698f to 0.4977f, 0.7749f to 0.4908f, 0.7881f to 0.4866f, 0.8044f to 0.4866f, 0.8176f to 0.4908f),
-        ), 0.6642f to 0.5116f),
+            // Bay islands: Port Vice City, Gloriana Key, Dalton Island, Catalan Key and a northern islet.
+            listOf(0.8849f to 0.6058f, 0.8748f to 0.6147f, 0.8484f to 0.6202f, 0.8158f to 0.6202f, 0.7893f to 0.6147f, 0.7792f to 0.6058f, 0.7893f to 0.5969f, 0.8158f to 0.5914f, 0.8484f to 0.5914f, 0.8748f to 0.5969f),
+            listOf(0.8547f to 0.6616f, 0.8471f to 0.6712f, 0.8273f to 0.6771f, 0.8029f to 0.6771f, 0.7830f to 0.6712f, 0.7755f to 0.6616f, 0.7830f to 0.6521f, 0.8029f to 0.6461f, 0.8273f to 0.6461f, 0.8471f to 0.6521f),
+            listOf(0.9660f to 0.6430f, 0.9599f to 0.6533f, 0.9439f to 0.6596f, 0.9241f to 0.6596f, 0.9080f to 0.6533f, 0.9019f to 0.6430f, 0.9080f to 0.6328f, 0.9241f to 0.6264f, 0.9439f to 0.6264f, 0.9599f to 0.6328f),
+            listOf(0.7811f to 0.6860f, 0.7754f to 0.6949f, 0.7603f to 0.7004f, 0.7416f to 0.7004f, 0.7265f to 0.6949f, 0.7208f to 0.6860f, 0.7265f to 0.6772f, 0.7416f to 0.6717f, 0.7603f to 0.6717f, 0.7754f to 0.6772f),
+            listOf(0.8340f to 0.5465f, 0.8289f to 0.5527f, 0.8157f to 0.5565f, 0.7994f to 0.5565f, 0.7862f to 0.5527f, 0.7811f to 0.5465f, 0.7862f to 0.5404f, 0.7994f to 0.5366f, 0.8157f to 0.5366f, 0.8289f to 0.5404f),
+        ), 0.6642f to 0.5116f, focus = 0.7453f to 0.6047f, zoom = 1.9f),
         Region("Leonida Keys", "The island chain off the southern tip", emptyList(), listOf(
             listOf(0.5943f to 0.8605f, 0.6075f to 0.8698f, 0.5472f to 0.9186f, 0.4943f to 0.9442f, 0.4623f to 0.9477f, 0.4717f to 0.9302f, 0.5377f to 0.8953f),
             listOf(0.2642f to 0.9744f, 0.3302f to 0.9628f, 0.4057f to 0.9674f, 0.4245f to 0.9791f, 0.3585f to 0.9884f, 0.2830f to 0.9884f),
             listOf(0.0377f to 0.9302f, 0.0755f to 0.9070f, 0.1321f to 0.8977f, 0.1792f to 0.9186f, 0.1849f to 0.9535f, 0.1415f to 0.9767f, 0.0755f to 0.9791f, 0.0415f to 0.9593f),
             listOf(0.0283f to 0.9302f, 0.0244f to 0.9442f, 0.0151f to 0.9500f, 0.0058f to 0.9442f, 0.0019f to 0.9302f, 0.0058f to 0.9163f, 0.0151f to 0.9105f, 0.0244f to 0.9163f),
-        ), 0.7547f to 0.9302f),
+        ), 0.7547f to 0.9302f, focus = 0.4245f to 0.9360f, zoom = 1.6f),
     )
 
     // ---------- Scenery: belongs to no region, drawn for recognisability ----------

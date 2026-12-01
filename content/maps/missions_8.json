@@ -1,0 +1,1140 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Operation Savage Glory",
+  "map": {
+   "areas": [
+    {
+     "label": "bridge pillar",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "cargo ship",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 30,
+     "h": 12
+    },
+    {
+     "label": "bridge control",
+     "kind": "building",
+     "x": 70,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "water",
+     "kind": "water",
+     "x": 4,
+     "y": 24,
+     "w": 92,
+     "h": 12
+    },
+    {
+     "label": "offices",
+     "kind": "building",
+     "x": 4,
+     "y": 40,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "large garage",
+     "kind": "building",
+     "x": 34,
+     "y": 40,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "penthouse",
+     "kind": "building",
+     "x": 70,
+     "y": 40,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2,
+      3,
+      4
+     ],
+     "x": 49,
+     "y": 15
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 83,
+     "y": 15
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 49,
+     "y": 31
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 16,
+     "y": 47
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 47,
+     "y": 47
+    },
+    {
+     "steps": [
+      9
+     ],
+     "x": 65,
+     "y": 47
+    },
+    {
+     "steps": [
+      10
+     ],
+     "x": 83,
+     "y": 47
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Unfinished Business",
+  "map": {
+   "areas": [
+    {
+     "label": "downtown vice city",
+     "kind": "zone",
+     "x": 4,
+     "y": 6,
+     "w": 46,
+     "h": 42
+    },
+    {
+     "label": "abe's office",
+     "kind": "building",
+     "x": 12,
+     "y": 14,
+     "w": 30,
+     "h": 14
+    },
+    {
+     "label": "giorgio's penthouse",
+     "kind": "building",
+     "x": 60,
+     "y": 14,
+     "w": 34,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 27,
+     "y": 40
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 27,
+     "y": 24
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 77,
+     "y": 23
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Protective Custody",
+  "map": {
+   "areas": [
+    {
+     "label": "penthouse",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "panos plaza",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "highway",
+     "kind": "road",
+     "x": 68,
+     "y": 6,
+     "w": 28,
+     "h": 22
+    },
+    {
+     "label": "precinct",
+     "kind": "building",
+     "x": 4,
+     "y": 38,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "alley",
+     "kind": "road",
+     "x": 36,
+     "y": 38,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "warehouse",
+     "kind": "building",
+     "x": 68,
+     "y": 38,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "hamlet yards",
+     "kind": "green",
+     "x": 36,
+     "y": 54,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 14
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 49,
+     "y": 14
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 74,
+     "y": 14
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 86,
+     "y": 23
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 17,
+     "y": 46
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 48,
+     "y": 46
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 49,
+     "y": 62
+    },
+    {
+     "steps": [
+      8,
+      9
+     ],
+     "x": 81,
+     "y": 47
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The End of the Road",
+  "map": {
+   "areas": [
+    {
+     "label": "brian's marina hangar",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "tower",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "label": "crane",
+     "kind": "building",
+     "x": 70,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "garage",
+     "kind": "building",
+     "x": 70,
+     "y": 24,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "cal's house",
+     "kind": "building",
+     "x": 36,
+     "y": 44,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "bridge roadblock",
+     "kind": "hazard",
+     "x": 4,
+     "y": 44,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 14
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 42,
+     "y": 16
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 58,
+     "y": 16
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 42,
+     "y": 27
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 58,
+     "y": 27
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 83,
+     "y": 14
+    },
+    {
+     "steps": [
+      7,
+      8
+     ],
+     "x": 83,
+     "y": 31
+    },
+    {
+     "steps": [
+      9
+     ],
+     "x": 49,
+     "y": 52
+    },
+    {
+     "steps": [
+      10
+     ],
+     "x": 17,
+     "y": 52
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Skunk Apeology 101",
+  "map": {
+   "areas": [
+    {
+     "label": "kirk's truck",
+     "kind": "pickup",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 22
+    },
+    {
+     "label": "nesting site",
+     "kind": "green",
+     "x": 36,
+     "y": 6,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "search zone",
+     "kind": "zone",
+     "x": 36,
+     "y": 24,
+     "w": 34,
+     "h": 24
+    },
+    {
+     "label": "tree line",
+     "kind": "green",
+     "x": 74,
+     "y": 24,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "pelican river",
+     "kind": "water",
+     "x": 4,
+     "y": 54,
+     "w": 92,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 10,
+     "y": 18
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 47,
+     "y": 14
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 41,
+     "y": 34
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 51,
+     "y": 42
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 63,
+     "y": 34
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 85,
+     "y": 32
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 22,
+     "y": 24
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Veteran Hunted",
+  "map": {
+   "areas": [
+    {
+     "label": "lummox county",
+     "kind": "zone",
+     "x": 4,
+     "y": 6,
+     "w": 28,
+     "h": 22
+    },
+    {
+     "label": "woods",
+     "kind": "green",
+     "x": 38,
+     "y": 6,
+     "w": 34,
+     "h": 34
+    },
+    {
+     "label": "cabin",
+     "kind": "building",
+     "x": 38,
+     "y": 48,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 18,
+     "y": 18
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 45,
+     "y": 18
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 63,
+     "y": 18
+    },
+    {
+     "steps": [
+      5,
+      6
+     ],
+     "x": 63,
+     "y": 32
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 46,
+     "y": 32
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 51,
+     "y": 56
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Join a Street Race",
+  "map": {
+   "areas": [
+    {
+     "label": "salton meet",
+     "kind": "zone",
+     "x": 4,
+     "y": 8,
+     "w": 30,
+     "h": 24
+    },
+    {
+     "label": "race route",
+     "kind": "road",
+     "x": 38,
+     "y": 8,
+     "w": 56,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 19,
+     "y": 22
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 45,
+     "y": 18
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 84,
+     "y": 18
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bumper to Bumper",
+  "map": {
+   "areas": [
+    {
+     "label": "mod shop",
+     "kind": "building",
+     "x": 4,
+     "y": 40,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "meeting spot",
+     "kind": "zone",
+     "x": 36,
+     "y": 40,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "race",
+     "kind": "road",
+     "x": 66,
+     "y": 40,
+     "w": 30,
+     "h": 12
+    },
+    {
+     "label": "police search area",
+     "kind": "hazard",
+     "x": 66,
+     "y": 22,
+     "w": 30,
+     "h": 12
+    },
+    {
+     "label": "meetup point",
+     "kind": "building",
+     "x": 66,
+     "y": 6,
+     "w": 30,
+     "h": 10
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 16,
+     "y": 48
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 49,
+     "y": 48
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 81,
+     "y": 48
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 81,
+     "y": 30
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 81,
+     "y": 13
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "police search area to escape"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Brother to Brother",
+  "map": {
+   "areas": [
+    {
+     "label": "deal spot",
+     "kind": "zone",
+     "x": 4,
+     "y": 6,
+     "w": 28,
+     "h": 28
+    },
+    {
+     "label": "gang gunfire",
+     "kind": "hazard",
+     "x": 38,
+     "y": 6,
+     "w": 26,
+     "h": 24
+    },
+    {
+     "label": "chase route",
+     "kind": "road",
+     "x": 32,
+     "y": 42,
+     "w": 40,
+     "h": 12
+    },
+    {
+     "label": "wreck",
+     "kind": "building",
+     "x": 76,
+     "y": 42,
+     "w": 20,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 18
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 26,
+     "y": 18
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 50,
+     "y": 20
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 19,
+     "y": 30
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 50,
+     "y": 50
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 50
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "the shootout"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Mall Rats",
+  "map": {
+   "areas": [
+    {
+     "label": "parking garage",
+     "kind": "building",
+     "x": 4,
+     "y": 8,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "shopping mall",
+     "kind": "zone",
+     "x": 36,
+     "y": 6,
+     "w": 34,
+     "h": 42
+    },
+    {
+     "label": "jewelry store",
+     "kind": "building",
+     "x": 42,
+     "y": 14,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "rear safe room",
+     "kind": "building",
+     "x": 42,
+     "y": 30,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "police response",
+     "kind": "hazard",
+     "x": 76,
+     "y": 8,
+     "w": 20,
+     "h": 14
+    },
+    {
+     "label": "crew van",
+     "kind": "pickup",
+     "x": 76,
+     "y": 34,
+     "w": 20,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 16
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 53,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 53,
+     "y": 38
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 86,
+     "y": 17
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 42
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "police outside the mall"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The Impaler",
+  "map": {
+   "areas": [
+    {
+     "label": "police impound",
+     "kind": "zone",
+     "x": 6,
+     "y": 8,
+     "w": 46,
+     "h": 40
+    },
+    {
+     "label": "police cruiser",
+     "kind": "pickup",
+     "x": 28,
+     "y": 14,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "main gate",
+     "kind": "building",
+     "x": 8,
+     "y": 32,
+     "w": 18,
+     "h": 12
+    },
+    {
+     "label": "railway",
+     "kind": "road",
+     "x": 56,
+     "y": 24,
+     "w": 40,
+     "h": 10
+    },
+    {
+     "label": "tunnel",
+     "kind": "building",
+     "x": 70,
+     "y": 44,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 42,
+     "y": 42
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 33,
+     "y": 22
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 45,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 17,
+     "y": 40
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 66,
+     "y": 30
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 83,
+     "y": 52
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions for the lot, gate or tunnel."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hometown Heroes",
+  "map": {
+   "areas": [
+    {
+     "label": "thrillbilly mud club",
+     "kind": "building",
+     "x": 4,
+     "y": 8,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "race track",
+     "kind": "zone",
+     "x": 38,
+     "y": 6,
+     "w": 28,
+     "h": 22
+    },
+    {
+     "label": "track office",
+     "kind": "building",
+     "x": 72,
+     "y": 8,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "ambush",
+     "kind": "hazard",
+     "x": 40,
+     "y": 36,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "sugar factory",
+     "kind": "building",
+     "x": 72,
+     "y": 38,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 18
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 58,
+     "y": 18
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 84,
+     "y": 16
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 53,
+     "y": 44
+    },
+    {
+     "steps": [
+      7,
+      8
+     ],
+     "x": 84,
+     "y": 47
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "ambush on the way back"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ }
+]

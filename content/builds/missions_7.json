@@ -1,0 +1,97 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Power Play",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Child's Play",
+  "build": {
+   "quiet": "In step 3, let the two guards heading downstairs pass, then use the silenced pistol on the two at the walkway's corner before moving on.",
+   "loud": "In step 4 you shoot the group ahead and then retreat to the cars, so take them on from cover and fall back in good time.",
+   "focus": "In step 6 Lucia does the shooting during the car and bike chase; a helicopter joins in, so aim at its pilot or gunmen."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Headliners",
+  "build": {
+   "strength": "The brawler in step 8 hits hard and takes a long time to drop. Dodge patiently and use the knife from the bar counter when it appears."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Close Surveillance",
+  "build": {
+   "quiet": "Keep the listening bar green without being seen (step 3), never drop to street level in step 4, and land at the van for a Professional bonus."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Delivery Method",
+  "build": {
+   "quiet": "Entering and leaving unseen earns a Professional bonus. In step 5 go straight to the rear office on the left and leave as soon as you pull the drive.",
+   "loud": "If you hang around upstairs in step 5, a worker returns and you are caught and reported for trespassing. Do not linger."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Team Building",
+  "build": {
+   "strength": "The cage fight in step 3 comes in one stretch without pause. Use the block and dodge prompts, and answer with melee strikes after a well-timed dodge."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Fully Catered",
+  "build": {
+   "quiet": "In step 2 cross the roof slowly: workers report trespassing if they spot you. The middle truck's left side tends to be free of staff, and the Slim Jim speeds the break-in."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tie Up Loose Ends",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Sunset",
+  "build": {
+   "loud": "The dock fight in step 4 starts with a high wanted level. Keep to cover and take out the police helicopter early.",
+   "focus": "On the boat in step 5 ammo is scarce, and the game switches characters when the assault rifle runs empty. Make each shot count."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Starting From Zero",
+  "build": {
+   "quiet": "In step 1 the police are combing the city; if they see you on the way to the stadium the meeting is skipped. Buying new outfits beforehand makes you harder to identify."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bird in the Hand",
+  "build": {
+   "quiet": "In steps 5 to 7 keep to the shadows, whistle so soldiers come one at a time, and wait for trucks to pass. Reaching the roof hatch unspotted earns the Professional bonus.",
+   "focus": "In step 9, keep the launcher aimed at each jet until the square goes red, then fire."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Taking Liberties",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Doggie Bag",
+  "build": {
+   "quiet": "In steps 1 and 2 avoid the worker's sight and put him to sleep. Lucia's silenced pistol uses non-lethal rounds here, so a headshot downs a guard quietly; stay on the lower walkways."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "VC Baby",
+  "build": {}
+ }
+]

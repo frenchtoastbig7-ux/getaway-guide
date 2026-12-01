@@ -1,0 +1,94 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Credit Check",
+  "build": {
+   "quiet": "Raul is judging how neatly you work: in steps 3 to 5 kill no civilians, and disarm or kneecap any guard who pulls a weapon instead of killing him.",
+   "loud": "Open fire in step 6 only after the drawers are clear. Heavy killing of civilians or a large police response can cancel the job, so shoot only armed guards."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clonin' Keys, Makin' Gs",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Sinfrontera National Bank",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Security Expert",
+  "build": {
+   "quiet": "Stay close behind Jason in steps 2 to 5 and wait for the guard to leave in step 3. Staying unseen while you carry her out keeps the guards unaware and avoids the police.",
+   "loud": "Going loud means two guards in front, one behind and at least one more arriving by car, and the shooting draws the police. Clear them before you carry her out in step 5."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Heist Planning",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ride or Die",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Company Property",
+  "build": {
+   "focus": "In step 6, fire at pursuing vehicles before they get close; each ram can knock cargo loose. Slow-motion aiming helps hit them early, and ammo never runs out.",
+   "strength": "In step 3 the hangar has an assault rifle and health items across from the garage door. Grab them before the raid gets heavy."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The Missing Link",
+  "build": {
+   "strength": "The brawl in step 4 is followed by more gunmen pouring in from the right-hand garage. Keep your health up and watch doorways and corners as you shoot your way out."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Safe Word",
+  "build": {
+   "quiet": "In step 6, steer clear of cyclists and the cemetery gravestones while towing the safe; hitting them earns a Psycho rating. Whip the safe only at pursuers."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Cooties",
+  "build": {
+   "strength": "You must beat the first man in step 3, then the second who comes for you. Fight both, then keep moving in step 5 instead of brawling, since escape needs every pursuer lost."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "South Leonida Real Estate",
+  "build": {
+   "strength": "In step 5 you start with only a pistol. Pick up guns dropped by downed enemies and use the trauma kit in the master bedroom to heal."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hidden Charges",
+  "build": {
+   "cardio": "Steps 3 to 5 mean climbs up ladders and rooftop walkways, so stamina helps. Splitting the towers between Jason and Lucia means fewer trips back to the van.",
+   "quiet": "In step 5, construction site workers report you right away, so move quickly there and leave the area fast after the jump."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bricked Up",
+  "build": {
+   "strength": "From step 4 you fight down a hallway and clear the third and second floors with only pistols at first. Take the police long guns; the flashlight one helps on the dark third floor."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ocean Beach",
+  "build": {}
+ }
+]

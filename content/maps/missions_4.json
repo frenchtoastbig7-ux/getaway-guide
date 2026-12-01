@@ -1,0 +1,1217 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Dealer's Choice",
+  "map": {
+   "areas": [
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 5,
+     "y": 8,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "pick-up apartment",
+     "kind": "building",
+     "x": 40,
+     "y": 8,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "ambush spot",
+     "kind": "hazard",
+     "x": 36,
+     "y": 32,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "shop, southside",
+     "kind": "building",
+     "x": 68,
+     "y": 46,
+     "w": 26,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 19
+    },
+    {
+     "steps": [
+      2,
+      3,
+      4
+     ],
+     "x": 53,
+     "y": 19
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 49,
+     "y": 40
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 81,
+     "y": 57
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Man who stops you"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Meet the Heders",
+  "map": {
+   "areas": [
+    {
+     "label": "lockup",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "rooftop bar",
+     "kind": "building",
+     "x": 72,
+     "y": 6,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "parking lot, van",
+     "kind": "building",
+     "x": 62,
+     "y": 26,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "dockyard",
+     "kind": "zone",
+     "x": 30,
+     "y": 44,
+     "w": 34,
+     "h": 20
+    },
+    {
+     "label": "highway",
+     "kind": "road",
+     "x": 68,
+     "y": 44,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 48,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 83,
+     "y": 15
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 75,
+     "y": 35
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 38,
+     "y": 57
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 56,
+     "y": 57
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 55
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 16,
+     "y": 15
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Dubious Provenance",
+  "map": {
+   "areas": [
+    {
+     "label": "evelyn's house",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "antique store",
+     "kind": "building",
+     "x": 34,
+     "y": 28,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "sweet bay inn",
+     "kind": "building",
+     "x": 66,
+     "y": 28,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 5,
+     "y": 48,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "seashark chase",
+     "kind": "water",
+     "x": 34,
+     "y": 50,
+     "w": 58,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 57
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 41,
+     "y": 38
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 54,
+     "y": 38
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 78,
+     "y": 38
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 17,
+     "y": 15
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 46,
+     "y": 59
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 72,
+     "y": 59
+    }
+   ],
+   "note": "Layout is schematic; guides give only 'next door' and 'northwest'."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Mami Knows Best",
+  "map": {
+   "areas": [
+    {
+     "label": "peacock bay",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "hamlet house",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "front lawn",
+     "kind": "green",
+     "x": 34,
+     "y": 24,
+     "w": 20,
+     "h": 12
+    },
+    {
+     "label": "pool",
+     "kind": "water",
+     "x": 58,
+     "y": 24,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 5,
+     "y": 40,
+     "w": 90,
+     "h": 8
+    },
+    {
+     "label": "excavator",
+     "kind": "pickup",
+     "x": 34,
+     "y": 50,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "mia's office",
+     "kind": "building",
+     "x": 68,
+     "y": 50,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 47,
+     "y": 16
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 44,
+     "y": 33
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 64,
+     "y": 33
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 76,
+     "y": 33
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 46,
+     "y": 60
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 80,
+     "y": 60
+    }
+   ],
+   "note": "Layout is schematic; the excavator is said to be across the road from the house.",
+   "legend": [
+    {
+     "kind": "pickup",
+     "label": "Excavator"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tyrone",
+  "map": {
+   "areas": [
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 5,
+     "y": 22,
+     "w": 46,
+     "h": 12
+    },
+    {
+     "label": "tyrone's apartment",
+     "kind": "building",
+     "x": 58,
+     "y": 22,
+     "w": 30,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 29
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 66,
+     "y": 33
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 80,
+     "y": 33
+    }
+   ],
+   "note": "Layout is schematic; where Jason starts is not given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Here, Kitty Kitty",
+  "map": {
+   "areas": [
+    {
+     "label": "tyrone's apartment",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "charles's home",
+     "kind": "building",
+     "x": 38,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "camp building",
+     "kind": "building",
+     "x": 40,
+     "y": 30,
+     "w": 28,
+     "h": 22
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 15
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 46,
+     "y": 40,
+     "label": "ground floor"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 60,
+     "y": 40,
+     "label": "top floor"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 52,
+     "y": 49
+    }
+   ],
+   "note": "Layout is schematic; the camp is said to be at La Perle's northwest edge but positions aren't given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Send Money to Lorena",
+  "map": {
+   "areas": [
+    {
+     "label": "phone: BuckMe app",
+     "kind": "building",
+     "x": 30,
+     "y": 20,
+     "w": 40,
+     "h": 20
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 42,
+     "y": 34
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 58,
+     "y": 34
+    }
+   ],
+   "note": "No location; the whole job happens on the phone."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Car Service",
+  "map": {
+   "areas": [
+    {
+     "label": "leonida auto world",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "getaway road",
+     "kind": "road",
+     "x": 8,
+     "y": 30,
+     "w": 38,
+     "h": 12
+    },
+    {
+     "label": "chop shop yard",
+     "kind": "zone",
+     "x": 50,
+     "y": 28,
+     "w": 44,
+     "h": 38
+    },
+    {
+     "label": "covered section",
+     "kind": "building",
+     "x": 56,
+     "y": 46,
+     "w": 34,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 58,
+     "y": 38
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 72,
+     "y": 38
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 86,
+     "y": 38
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 72,
+     "y": 56
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 28,
+     "y": 38
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 18,
+     "y": 16
+    }
+   ],
+   "note": "Layout is schematic; Salton is south and Auto World far northwest, yard interior positions are not given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Send More Money to Lorena",
+  "map": {
+   "areas": [
+    {
+     "label": "phone: BuckMe app",
+     "kind": "building",
+     "x": 30,
+     "y": 20,
+     "w": 40,
+     "h": 20
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 42,
+     "y": 34
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 58,
+     "y": 34
+    }
+   ],
+   "note": "No location; the whole job happens on the phone."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Top Billing",
+  "map": {
+   "areas": [
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 36,
+     "y": 6,
+     "w": 28,
+     "h": 12
+    },
+    {
+     "label": "peewees",
+     "kind": "building",
+     "x": 68,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "vcia",
+     "kind": "building",
+     "x": 5,
+     "y": 30,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "house party",
+     "kind": "building",
+     "x": 36,
+     "y": 30,
+     "w": 38,
+     "h": 18
+    },
+    {
+     "label": "street, green box",
+     "kind": "road",
+     "x": 60,
+     "y": 52,
+     "w": 34,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 17
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 26,
+     "y": 17
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 50,
+     "y": 15
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 80,
+     "y": 16
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 44,
+     "y": 43
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 56,
+     "y": 43
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 68,
+     "y": 43
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 76,
+     "y": 60
+    }
+   ],
+   "note": "Layout is schematic; only 'south, close to the VCIA' is given for the house party."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Boobie Time",
+  "map": {
+   "areas": [
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "first pickup lot",
+     "kind": "building",
+     "x": 36,
+     "y": 22,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "next stop",
+     "kind": "building",
+     "x": 8,
+     "y": 34,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "club by river",
+     "kind": "building",
+     "x": 8,
+     "y": 50,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "river",
+     "kind": "water",
+     "x": 40,
+     "y": 48,
+     "w": 54,
+     "h": 12
+    },
+    {
+     "label": "smoke shop",
+     "kind": "building",
+     "x": 70,
+     "y": 22,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 48,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 48,
+     "y": 31
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 20,
+     "y": 43
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 20,
+     "y": 59
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 56,
+     "y": 57
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 57
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 82,
+     "y": 32
+    }
+   ],
+   "note": "Layout is schematic apart from the stated south and southwest moves."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "First Impressions",
+  "map": {
+   "areas": [
+    {
+     "label": "garage, waxman island",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "ocean beach (south)",
+     "kind": "green",
+     "x": 34,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "police pursuit",
+     "kind": "hazard",
+     "x": 34,
+     "y": 22,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "half-raised bridge",
+     "kind": "road",
+     "x": 64,
+     "y": 22,
+     "w": 28,
+     "h": 12
+    },
+    {
+     "label": "marked lot",
+     "kind": "building",
+     "x": 64,
+     "y": 40,
+     "w": 28,
+     "h": 12
+    },
+    {
+     "label": "bayside",
+     "kind": "building",
+     "x": 34,
+     "y": 50,
+     "w": 28,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 15
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 42,
+     "y": 33
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 54,
+     "y": 33
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 78,
+     "y": 31
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 78,
+     "y": 49
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 48,
+     "y": 59
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Police chase"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Caught Slipping",
+  "map": {
+   "areas": [
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "construction site",
+     "kind": "zone",
+     "x": 34,
+     "y": 6,
+     "w": 36,
+     "h": 18
+    },
+    {
+     "label": "drive south",
+     "kind": "road",
+     "x": 5,
+     "y": 26,
+     "w": 26,
+     "h": 10
+    },
+    {
+     "label": "big house storage",
+     "kind": "building",
+     "x": 40,
+     "y": 44,
+     "w": 28,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 46,
+     "y": 18
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 60,
+     "y": 18
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 16,
+     "y": 34
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 54,
+     "y": 53
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Crosstown Traffic",
+  "map": {
+   "areas": [
+    {
+     "label": "courtyard bar",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "metro station",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "train",
+     "kind": "road",
+     "x": 60,
+     "y": 6,
+     "w": 34,
+     "h": 14
+    },
+    {
+     "label": "river",
+     "kind": "water",
+     "x": 5,
+     "y": 30,
+     "w": 90,
+     "h": 10
+    },
+    {
+     "label": "dock gunmen",
+     "kind": "hazard",
+     "x": 30,
+     "y": 44,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "target boat",
+     "kind": "pickup",
+     "x": 62,
+     "y": 44,
+     "w": 30,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 14,
+     "y": 37
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 45,
+     "y": 16
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 68,
+     "y": 16
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 43,
+     "y": 57
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 84,
+     "y": 16
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 77,
+     "y": 57
+    }
+   ],
+   "note": "Layout is schematic; the route alternates between Lucia's train and Jason's river.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Gunmen on the dock"
+    },
+    {
+     "kind": "pickup",
+     "label": "Target boat"
+    }
+   ]
+  }
+ }
+]

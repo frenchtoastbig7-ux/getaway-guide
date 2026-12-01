@@ -75,26 +75,14 @@ object Prompts {
                     "Use the chapter, act or mission strand as the category, the in-game mission name as the title, and one sentence on what the mission asks of the player as the summary. " +
                     "Give the whole story, not one region: the app uses the order to track how far the player is.",
             )
-            Kind.LOOT -> append(
-                "List the loot worth going out of the way for $where: weapon and armour pickups, cash and valuables stashes, rare vehicles and gear. " +
-                    "Use the kind of loot as the category, a name that identifies the pickup as the title, and where it is as the summary.",
-            )
-            Kind.EASTER_EGG -> append(
-                "List the easter eggs and secrets $where: hidden references, strange encounters, mysteries and jokes players have found. " +
-                    "Use the kind of secret as the category, a short name for it as the title, and where it is as the summary, without giving the surprise away.",
-            )
-            Kind.COLLECTIBLE -> append(
-                "List what a player has to find for full completion $where: every collectible and completion-checklist item you can confirm. " +
-                    "Use the collectible type as the category. Give one row per individual item where its location is known, with a title that tells items of the same type apart " +
-                    "(a number or the area) and a summary that says where it is. Where only the type and total are known, give one row for the type and say so in the summary.",
-            )
-            Kind.ACTIVITY -> append(
-                "List the side activities $where: jobs, races, sports, hobbies, businesses and random events a player can take part in. " +
-                    "Use the kind of activity as the category, its in-game name as the title, and where it starts and what it involves as the summary.",
-            )
             Kind.REFERENCE -> append(
                 "List the ${category ?: "notable things"} of $GAME that a player would look up. Use \"${category ?: "General"}\" as the category for every row, " +
                     "the in-game name as the title, and one line of the facts that matter most as the summary.",
+            )
+            else -> append(
+                "List the ${kind.label} locations $where: the entries of the game's \"${kind.label}\" map group (${kind.blurb.lowercase()}) that a player would go looking for. " +
+                    "Use the game's own map sub-category as the category, a name that tells the entry apart from others of its type as the title, and where it is as the summary. " +
+                    "For a sub-category with dozens of entries, give one row for the type with its total, plus individual rows only where a location is confirmed.",
             )
         }
         if (kind != Kind.REFERENCE) {
@@ -119,18 +107,12 @@ object Prompts {
             Kind.MISSION ->
                 "Write the walkthrough for the mission $what in $GAME. Cover how to start it, the objectives in order as numbered steps, " +
                     "the parts players get stuck on, any optional goals or medal requirements, what it unlocks, and anything that can be missed for good."
-            Kind.LOOT ->
-                "Explain how to get the loot $what in $GAME: exactly where it is with nearby landmarks, how to reach it, anything guarding or locking it, and whether it respawns."
-            Kind.EASTER_EGG ->
-                "Explain the easter egg $what in $GAME: exactly where it is, what has to be done or when to be there to see it, and what it refers to."
-            Kind.COLLECTIBLE ->
-                "Explain how to get $what in $GAME: exactly where it is with nearby landmarks, how to reach it, " +
-                    "anything that has to be unlocked first, and what collecting it counts toward."
-            Kind.ACTIVITY ->
-                "Write the guide for the activity $what in $GAME: where and when it is available, how it works, how to do well at it, and what it pays or unlocks."
             Kind.REFERENCE ->
                 "Write the reference page for $what in $GAME: what it is, the facts and numbers a player needs, " +
                     "how to get or reach it, and how it is best used."
+            else ->
+                "Write the guide page for $what, one of the ${entry.kind.label} on the map of $GAME: exactly where it is with nearby landmarks, how to reach it, " +
+                    "anything that has to be unlocked or dealt with first, how to do it step by step if there are steps, and what it gives."
         }
     } + (if (entry.summary.isNotBlank()) "\n\nThe app's one-line note for it reads: ${entry.summary}" else "") +
         "\n\nUse Markdown. If you searched, finish with a \"Sources\" heading listing the pages you relied on as links."

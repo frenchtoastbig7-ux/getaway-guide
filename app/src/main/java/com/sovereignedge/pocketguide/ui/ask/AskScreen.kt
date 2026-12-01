@@ -56,7 +56,7 @@ private val STARTERS = listOf("What should I do first?", "Good ways to earn mone
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AskScreen(app: GuideApp, modifier: Modifier, onOpenSettings: () -> Unit, onOpenAi: () -> Unit) {
+fun AskScreen(app: GuideApp, modifier: Modifier, onOpenSettings: () -> Unit, onOpenAi: () -> Unit, onBack: (() -> Unit)? = null) {
     val chat by app.generator.chat.collectAsStateWithLifecycle()
     val running by app.generator.running.collectAsStateWithLifecycle()
     val settings by app.settings.state.collectAsStateWithLifecycle()
@@ -77,7 +77,8 @@ fun AskScreen(app: GuideApp, modifier: Modifier, onOpenSettings: () -> Unit, onO
         modifier = modifier,
         topBar = {
             TopAppBar(
-                title = { Text("AI") },
+                title = { Text("AI CHAT") },
+                navigationIcon = { if (onBack != null) AppIconButton(R.drawable.ic_arrow_back, "Back", onClick = onBack) },
                 actions = {
                     if (settings.hasApiKey) AppIconButton(R.drawable.ic_sparkle, "Ask your own AI", onClick = onOpenAi)
                     if (chat.isNotEmpty()) AppIconButton(R.drawable.ic_delete, "Clear conversation") { app.generator.clearChat() }

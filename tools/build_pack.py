@@ -5,7 +5,10 @@ Input: one or more JSON files, each an array of rows with the keys
   kind, region, category, title, summary, body, confidence, sources
 (the research format). Rows are kept in file order, which for missions is the story order.
 
-  tools/build_pack.py VERSION research_missions.json research_explore.json research_reference.json
+  tools/build_pack.py VERSION content/missions.json content/explore.json content/reference.json
+
+Build advice in content/builds/*.json ({"kind", "title", "build"}) is attached the same way.
+Mini-maps in content/maps/*.json ({"kind", "title", "map"}) are attached to the row with the same kind and title.
 
 Rules applied here so they are applied the same way every time:
   - rows marked low confidence are left out;
@@ -17,7 +20,7 @@ The script prints what it kept and dropped; it never invents or rewrites content
 import json, re, sys
 from pathlib import Path
 
-KINDS = {"MISSION", "LOOT", "EASTER_EGG", "COLLECTIBLE", "ACTIVITY", "REFERENCE"}
+KINDS = {"MISSION", "PERSONAL", "ROBBERY", "ACTIVITY", "COLLECTIBLE", "CARDS", "VEHICLE", "WEAPON", "STYLE", "FOOD", "LOCAL", "REFERENCE"}
 REGIONS = {"", "Vice City", "Leonida Keys", "Grassrivers", "Port Gellhorn", "Ambrosia", "Mount Kalaga"}
 OUT = Path(__file__).resolve().parent.parent / "app/src/main/assets/content/pack.json"
 
@@ -28,6 +31,19 @@ def host(url: str) -> str:
 
 def main() -> None:
     version = int(sys.argv[1])
+    maps = {}
+    for path in sorted((Path(__file__).resolve().parent.parent / "content/maps").glob("*.json")):
+        for item in json.loads(path.read_text()):
+            # A sketch with fewer than two places says nothing a sentence does not (phone errands, for one).
+            if item.get("map") and len(item["map"].get("areas", [])) >= 2:
+                maps[(item.get("kind"), item.get("title"))] = item["map"]
+    mapped = 0
+    builds = {}
+    for path in sorted((Path(__file__).resolve().parent.parent / "content/builds").glob("*.json")):
+        for item in json.loads(path.read_text()):
+            if item.get("build"):
+                builds[(item.get("kind"), item.get("title"))] = item["build"]
+    advised = 0
     entries, seen, dropped = [], set(), {"low": 0, "bad": 0, "duplicate": 0}
     for path in sys.argv[2:]:
         for row in json.loads(Path(path).read_text()):
@@ -51,15 +67,22 @@ def main() -> None:
             sources = [s for s in row.get("sources", []) if isinstance(s, str) and s.startswith("http")][:3]
             if body and sources:
                 body += "\n\n### Sources\n" + "\n".join(f"- [{host(s)}]({s})" for s in sources)
-            entries.append({
+            entry = {
                 "kind": kind, "region": region, "category": str(row.get("category", "")).strip() or "General",
                 "title": title, "summary": str(row.get("summary", "")).strip(), "body": body,
-            })
+            }
+            if (kind, title) in maps and body:
+                entry["map"] = maps[(kind, title)]
+                mapped += 1
+            if (kind, title) in builds and body:
+                entry["build"] = builds[(kind, title)]
+                advised += 1
+            entries.append(entry)
     OUT.write_text(json.dumps({"version": version, "entries": entries}, ensure_ascii=False, indent=1) + "\n")
     by_kind = {}
     for e in entries:
         by_kind[e["kind"]] = by_kind.get(e["kind"], 0) + 1
-    print(f"pack v{version}: {len(entries)} entries {by_kind}; with a write-up: {sum(1 for e in entries if e['body'])}; dropped {dropped}")
+    print(f"pack v{version}: {len(entries)} entries {by_kind}; with a write-up: {sum(1 for e in entries if e['body'])}; with a map: {mapped}; with build advice: {advised}; dropped {dropped}")
 
 
 if __name__ == "__main__":

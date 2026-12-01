@@ -15,7 +15,7 @@ class ContentPackTest {
             """{"version": 3, "entries": [
                 {"kind":"MISSION","region":"Vice City","category":"Chapter 1","title":"First","summary":"s","body":"b"},
                 {"kind":"NOPE","title":"Unknown kind"},
-                {"kind":"LOOT","title":"  "},
+                {"kind":"ROBBERY","title":"  "},
                 {"kind":"REFERENCE","category":"Weapons","title":"Pistol"}
             ]}""",
         )

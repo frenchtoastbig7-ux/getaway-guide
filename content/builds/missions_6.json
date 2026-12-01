@@ -1,0 +1,96 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Another Life",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Company Cars",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Lawyer Up",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Party Hard",
+  "build": {
+   "quiet": "In step 7 the silenced pistol has no spare ammo and being noticed alerts everyone. Stay in cover, drop gunmen one at a time and keep clear of the hostages.",
+   "loud": "If you get noticed on the party floor in step 7, everyone is alerted and you have no spare silenced-pistol ammo. Fight from cover and avoid the hostages.",
+   "strength": "The stairwell fight in step 5 and the office fight in step 6 are sustained, so extra maximum health helps you survive them."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Heavy Lifting",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Photo/Shoot",
+  "build": {
+   "focus": "In step 4 more cars join after the second jump and can be shot. Use slow-motion aim to take them out before they ram you; shooting the car you are chasing does nothing.",
+   "strength": "The on-foot gang fight in step 5 and the alley fight in step 6 bring reinforcements from the right and the garage doors on the left. More maximum health helps."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Making Gainz",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Too Much Baggage",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Watch It",
+  "build": {
+   "strength": "The brawl in step 3 and the gunmen in step 4 come quickly on the rooftop. Take cover as soon as the brawl ends; more maximum health helps you survive the stairwell group.",
+   "loud": "The gunmen's car opens fire as soon as it pulls in (step 4). Once the shooting is done, leave promptly in step 5 or a wanted level will follow."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Cash Injections",
+  "build": {
+   "strength": "The gunfight around Nate in step 3 and the motel clear-out in step 5 are heavy exchanges, so extra maximum health helps. At the motel, enemies shoot from the top floor and side doors.",
+   "loud": "After clearing the motel in step 5 you have to leave immediately and shake the police in step 6 if they notice you. Fight quickly and get to Nate's car."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Amateur Hour",
+  "build": {
+   "focus": "In step 4 you can shoot at the camper from the car. Aim at its tyres rather than the bodywork; once they burst it stops almost immediately."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Dirty Work",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Adventures in Babysitting",
+  "build": {
+   "quiet": "Hitting civilians in the club shootout in step 6 hurts your Criminal Profile rating. Pick your targets carefully and avoid bystanders.",
+   "loud": "Hitting civilians in the club shootout in step 6 hurts your Criminal Profile rating, so shoot only at enemies. Pick up weapons that enemies drop as you fight out of the club.",
+   "strength": "Jason takes heavy damage on the rooftop LMG in step 7, so watch his health. More maximum health helps during the club shootout in step 6 too.",
+   "focus": "In step 8, aim for the helicopters' tail rotors. With the rocket launcher, hold fire until the lock square goes red."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Fresh Evidence",
+  "build": {
+   "quiet": "Stay unseen: stash the knocked-out guard in the closet (step 2), throw a bottle in step 4 to draw the two guards away, and use the meat in step 5 to clear the room rather than fight.",
+   "loud": "Rushing the guards in steps 2 and 4 skips the quiet tools the mission offers. Expect the fight back up and out in step 7, then the police on the speedboat escape.",
+   "strength": "The fight back up and out in step 7 is the main firefight, so more maximum health helps you survive it."
+  }
+ }
+]

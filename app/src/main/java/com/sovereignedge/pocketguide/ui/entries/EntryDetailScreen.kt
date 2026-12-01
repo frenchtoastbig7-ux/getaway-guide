@@ -39,11 +39,16 @@ import com.sovereignedge.pocketguide.GuideApp
 import com.sovereignedge.pocketguide.R
 import com.sovereignedge.pocketguide.ai.Generator
 import com.sovereignedge.pocketguide.data.Kind
+import com.sovereignedge.pocketguide.data.BuildAdvice
+import com.sovereignedge.pocketguide.data.MiniMap
 import com.sovereignedge.pocketguide.data.Source
+import com.sovereignedge.pocketguide.data.Walkthrough
 import com.sovereignedge.pocketguide.ui.LocalNeedPlaythrough
 import com.sovereignedge.pocketguide.ui.common.AppIconButton
 import com.sovereignedge.pocketguide.ui.common.ConfirmDialog
+import com.sovereignedge.pocketguide.ui.common.BuildCard
 import com.sovereignedge.pocketguide.ui.common.Markdown
+import com.sovereignedge.pocketguide.ui.common.MiniMapView
 import com.sovereignedge.pocketguide.ui.common.Pill
 import com.sovereignedge.pocketguide.ui.common.Tile
 import kotlinx.coroutines.launch
@@ -51,11 +56,12 @@ import kotlinx.coroutines.launch
 /** One guide page. The text comes from the built-in guide or the player's own notes; an AI draft is an optional extra. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSettings: () -> Unit, onOpenAi: () -> Unit) {
+fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSettings: () -> Unit, onOpenAi: () -> Unit, onPlay: (step: Int) -> Unit) {
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val playthrough = settings.activePlaythrough
     val needPlaythrough = LocalNeedPlaythrough.current
     val entry by remember(entryId, playthrough) { app.repo.entry(entryId, playthrough) }.collectAsStateWithLifecycle(null)
+    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
     val running by app.generator.running.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     val jobKey = Generator.bodyKey(entryId)
@@ -126,6 +132,25 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
                     }
                 }
                 else -> {
+                    // Walkthroughs with numbered objectives can be followed one step at a time.
+                    if (remember(current.body) { Walkthrough.parse(current.body).steps.size >= 2 }) {
+                        Button(onClick = { onPlay(0) }) { Text("Play step by step") }
+                        Spacer(Modifier.height(16.dp))
+                    }
+                    // What this page says to the build chosen for the active playthrough.
+                    val setup = playthroughs.firstOrNull { it.id == playthrough }?.setup
+                    if (setup != null) {
+                        val tips = remember(current.build, setup) { BuildAdvice.forSetup(current.build, setup) }
+                        if (tips.isNotEmpty()) {
+                            BuildCard(tips)
+                            Spacer(Modifier.height(16.dp))
+                        }
+                    }
+                    // The sketch map: tap a number to open play mode at that step.
+                    remember(current.map) { MiniMap.parse(current.map) }?.let { map ->
+                        MiniMapView(map, Modifier.fillMaxWidth(), onStep = onPlay)
+                        Spacer(Modifier.height(16.dp))
+                    }
                     Markdown(current.body)
                     Spacer(Modifier.height(20.dp))
                     Text(

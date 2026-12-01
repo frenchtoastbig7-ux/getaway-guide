@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Operation Savage Glory",
+  "build": {
+   "quiet": "In step 5, knock out the operator rather than killing him, then raise the bridge and blow the controls. In step 2, clearing the deck from the helicopter is sniping, so stay at range and keep your shots deliberate.",
+   "focus": "In steps 2 and 8, Jason snipes from the helicopter and overhead, so use Focus slow-motion for the shots. In step 9, Focus helps with the grenade launcher on pursuers, and the rooftop RPG soldier needs a switch to Jason."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Unfinished Business",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Protective Custody",
+  "build": {
+   "loud": "In step 8, shoot the mounted gunner in the head between his bursts; headshots earn Focus, which helps in the long fights of steps 5 and 6. Jason starts with one magazine, so loot fallen enemies.",
+   "strength": "Steps 5 and 6 are a long fight upstairs, through the armory and down the alley, and step 8 is another. Search vehicle trunks in the last fight for armor and healing items.",
+   "cardio": "In step 3, Lucia has to run until she loses the attackers, then in step 7 cross the yards on foot. Higher Cardio keeps you sprinting for longer."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The End of the Road",
+  "build": {
+   "strength": "Expect about 25 minutes of fighting before the choice at step 10. Bring armor and grenades, and use the extra body armor on the far side of the garage in step 8.",
+   "focus": "In step 8, you shoot the helicopter's two gunmen from a moving vehicle as you make the jump, and in step 2 Lucia fires the mounted gun. Use Focus to line up those shots.",
+   "cardio": "In step 6, Lucia must run to the far end of the crane and jump when it begins to fall, and step 5 includes a climb. A higher Cardio keeps you from running out of stamina."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Skunk Apeology 101",
+  "build": {
+   "cardio": "In step 5, you chase the creature when it bolts, and in step 7 you sprint back to the truck from the boar. The boar sequence is scripted and ends the same way however fast you run."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Veteran Hunted",
+  "build": {
+   "quiet": "This is a one-animal hunt, so take your time. Study the deer in step 5 before firing, since studied animals count toward the 100-animal goal, then take a single clean shot.",
+   "focus": "In step 6, one shot to the head or heart keeps the carcass pristine, and extra shots lower its quality. Use Focus slow-motion to line up that single shot after studying the deer in step 5."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Join a Street Race",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bumper to Bumper",
+  "build": {
+   "cardio": "In step 4, you trail Yago on foot while he talks to the other drivers, so keep up with him without being seen hanging around."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Brother to Brother",
+  "build": {
+   "loud": "In step 4, the whole gang fires at once as you fight back to the car. Stay close to Yago so he remains covered, and pick up the gang weapons, which count for the Weapons progress list.",
+   "strength": "The fight back to your car in step 4 is a running battle against the whole gang firing at once. Staying close to Yago keeps him covered while you absorb the fire."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Mall Rats",
+  "build": {
+   "loud": "Police respond outside while you ride out in step 5. Crashing is the main danger, so stay close behind Billy, follow his line, and bring good weapons.",
+   "cardio": "Step 2 has you run into the jewelry store. After the heist, step 5 is a bike escape from police, so keep tight behind Billy."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The Impaler",
+  "build": {
+   "quiet": "In step 3, deal with the two officers quietly, then press the button on the main gate's left side in step 4. Hand the car over undamaged.",
+   "loud": "In step 3, taking out the two officers with weapons is allowed. Expect three wanted stars as you leave, so use the railway tunnel north of Ambrosia, which the police will not follow you along."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hometown Heroes",
+  "build": {
+   "loud": "Step 6 is an ambush on the way back to the bikes, and step 8 means shooting a path out of the factory. Keep Billy and your partner alive rather than rushing ahead.",
+   "strength": "In step 7, Jason battles up to the upper floors of the sugar factory to find Lucia, then shoots his way out in step 8. Keep your health topped up through both fights."
+  }
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Dealer's Choice",
+  "build": {
+   "quiet": "In step 3, sell it pure to avoid any shooting. If you cut it, offer half price when the buyer notices; that settles it calmly.",
+   "loud": "Holding firm on cut product, or letting the timer run out, starts a shootout. Grab the money bag from the trunk and leave before the two-star wanted level arrives."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Meet the Heders",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Dubious Provenance",
+  "build": {
+   "focus": "In step 7, use Focus as Lucia and aim for Halifax's leg during the chase.",
+   "cardio": "Step 7 chases Halifax on a Seashark, then on foot and by bike. Keep your stamina up for the foot and bike parts so you stay close."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Mami Knows Best",
+  "build": {
+   "focus": "In step 5, aim and shoot the alligator the moment it grabs Mia; a slow reaction ends the mission."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tyrone",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Here, Kitty Kitty",
+  "build": {
+   "quiet": "In step 2, pay the man $20 to get in rather than forcing the door. During the chase, knock out camp residents with melee instead of firing.",
+   "cardio": "In step 4 you chase Charles up the stairs to the top floor, so keep your stamina up and do not stop to fight."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Send Money to Lorena",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Car Service",
+  "build": {
+   "quiet": "Use the silenced K17 from the trunk (step 2) and move along the metal roof (step 3). Once a fight starts, extra gang members arrive by car.",
+   "loud": "Two men load a van and two guards cover the gates. Starting a fight brings extra gang members by car, so expect to be outnumbered and to need to lose police in step 5."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Send More Money to Lorena",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Top Billing",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Boobie Time",
+  "build": {
+   "quiet": "After the bag is snatched in step 5, recovering the cash matters more than killing the thieves, if you want a Professional profile. Stay on their tail so the bag does not fall in the water.",
+   "focus": "If you lose the thieves and the bag falls into the water, Focus helps you find it."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "First Impressions",
+  "build": {
+   "quiet": "In step 3, shoot the tires and engines of police cars and aim at officers' legs. Shooting the drivers works but moves your rating toward Violent.",
+   "strength": "The standoff in steps 3 and 4 is a long firefight. If Jason's health drops, heal him from the inventory."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Caught Slipping",
+  "build": {
+   "focus": "In steps 3 and 4, pull your gun, use Focus and hit the thief's legs to bring them down.",
+   "cardio": "Steps 2 to 4 are foot chases across the construction site and beyond. Sprint to keep the thief in view and stay stamina-ready."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Crosstown Traffic",
+  "build": {
+   "cardio": "In step 3, Lucia gets to the metro station by scooter, bike or a run under the elevated tracks. Step 2's bike chase also rewards stamina.",
+   "strength": "In the step 5 boat fight, deal with the nearest boat's crew before the gunner on the target. Grab the body armor from the back seats in step 7.",
+   "focus": "In step 7, fire at the helicopter pilot through the windshield; that brings it straight down."
+  }
+ }
+]

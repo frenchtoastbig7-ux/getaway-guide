@@ -15,22 +15,38 @@ import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.withContext
 
 /**
- * What a guide page is about. Everything except [REFERENCE] happens somewhere, so it carries a region and can be
- * ticked off; [MISSION] rows are also kept in story order, which is how the app knows where the player is.
+ * What a guide page is about. [MISSION] rows are kept in story order, which is how the app knows where the player
+ * is. The groups from [PERSONAL] to [LOCAL] are the game's own map categories, in the order its map lists them; a
+ * page's category is then the sub-category within the group ("Safes", "Unique Weapons", "Easter Eggs").
+ * Everything except [REFERENCE] happens somewhere, so it carries a region and can be ticked off.
  */
 enum class Kind(val label: String, val blurb: String) {
     MISSION("Story", "Missions in play order"),
-    LOOT("Loot", "Weapons, cash stashes and gear to pick up"),
-    EASTER_EGG("Easter eggs", "Secrets, references and oddities"),
-    COLLECTIBLE("Collectibles", "Everything that counts toward completion"),
-    ACTIVITY("Activities", "Side jobs, races, hobbies and things to do"),
+    PERSONAL("Personal", "Safehouses and garages"),
+    ROBBERY("Robberies", "Banks, safes, illegal operations and fences"),
+    ACTIVITY("Activities", "Sports, races, hunting, fishing and random events"),
+    COLLECTIBLE("Collectibles", "Everything to find across Leonida"),
+    CARDS("Collectible Cards", "The trading card sets"),
+    VEHICLE("Vehicles", "Standout vehicles, shops and transport"),
+    WEAPON("Weapons & Items", "Ammu-Nations, pickups and unique weapons"),
+    STYLE("Style", "Clothes, hair, tattoos and electronics"),
+    FOOD("Food & Drink", "Bars, cafes and stores"),
+    LOCAL("Local Places", "Easter eggs, towns and landmarks"),
     REFERENCE("Reference", "Characters, vehicles, weapons and more");
 
     val checkable: Boolean get() = this != REFERENCE
 
     companion object {
-        /** The topics offered when a region is tapped on the map. */
-        val REGIONAL = listOf(MISSION, LOOT, EASTER_EGG, COLLECTIBLE, ACTIVITY)
+        /** The game's map groups. */
+        val MAP_GROUPS = listOf(PERSONAL, ROBBERY, ACTIVITY, COLLECTIBLE, CARDS, VEHICLE, WEAPON, STYLE, FOOD, LOCAL)
+
+        /** Everything that has a place on the map: the story, then the map groups. */
+        val REGIONAL = listOf(MISSION) + MAP_GROUPS
+
+        /** Kind names from before the groups followed the game's map, and what each became. */
+        val LEGACY = mapOf("LOOT" to WEAPON, "EASTER_EGG" to LOCAL)
+
+        fun of(name: String): Kind = entries.firstOrNull { it.name == name } ?: LEGACY[name] ?: LOCAL
     }
 }
 
@@ -52,6 +68,10 @@ data class Entry(
     val doneAt: Long = 0,
     /** Where the text came from: the built-in guide, the player, or an AI draft. */
     val source: Source = Source.PACK,
+    /** The walkthrough's sketch map as JSON (see [MiniMap]), or empty. Only built-in pages have one. */
+    val map: String = "",
+    /** Advice that depends on the player's build, as JSON (see [BuildAdvice]), or empty. */
+    val build: String = "",
 ) {
     val done: Boolean get() = doneAt != 0L
 }
@@ -86,12 +106,25 @@ data class Playthrough(
     /** Free-form "where I am right now" note. */
     val notes: String,
     val created: Long,
+    /** The guided-setup choices. [style] and [build] are kept as one-line summaries of it. */
+    val setup: Setup = Setup(),
+)
+
+/** One line of a playthrough's history: something ticked off (written by the app) or a note typed by the player. */
+data class JournalEntry(
+    val id: Long,
+    val at: Long,
+    /** "done" for a ticked entry, "start" for the playthrough beginning, "note" for the player's own words. */
+    val type: String,
+    val text: String,
+    /** The guide page it is about, or 0. */
+    val entryId: Long,
 )
 
 /** A row on its way into the guide: from the built-in pack, typed by the player, or returned by an AI. */
-data class Draft(val category: String, val title: String, val summary: String, val region: String = "", val body: String = "")
+data class Draft(val category: String, val title: String, val summary: String, val region: String = "", val body: String = "", val map: String = "", val build: String = "")
 
-private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", null, 2) {
+private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", null, 7) {
     override fun onCreate(db: SQLiteDatabase) {
         db.execSQL(
             """CREATE TABLE entries (
@@ -103,7 +136,9 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
                 summary TEXT NOT NULL DEFAULT '',
                 body TEXT NOT NULL DEFAULT '',
                 sort INTEGER NOT NULL DEFAULT 0,
-                source TEXT NOT NULL DEFAULT 'PACK'
+                source TEXT NOT NULL DEFAULT 'PACK',
+                map TEXT NOT NULL DEFAULT '',
+                build TEXT NOT NULL DEFAULT ''
             )""",
         )
         db.execSQL("CREATE INDEX entries_kind ON entries(kind, sort)")
@@ -124,7 +159,8 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
                 style TEXT NOT NULL DEFAULT '',
                 build TEXT NOT NULL DEFAULT '',
                 notes TEXT NOT NULL DEFAULT '',
-                created INTEGER NOT NULL
+                created INTEGER NOT NULL,
+                setup TEXT NOT NULL DEFAULT ''
             )""",
         )
         // What has been ticked off, per playthrough. type is 'e' for an entry and 'm' for a map pin.
@@ -137,11 +173,37 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
                 PRIMARY KEY (playthrough_id, type, item_id)
             )""",
         )
+        createJournal(db)
+    }
+
+    private fun createJournal(db: SQLiteDatabase) {
+        db.execSQL(
+            """CREATE TABLE journal (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                playthrough_id INTEGER NOT NULL,
+                at INTEGER NOT NULL,
+                type TEXT NOT NULL,
+                text TEXT NOT NULL,
+                entry_id INTEGER NOT NULL DEFAULT 0
+            )""",
+        )
+        db.execSQL("CREATE INDEX journal_playthrough ON journal(playthrough_id, at)")
     }
 
     override fun onUpgrade(db: SQLiteDatabase, oldVersion: Int, newVersion: Int) {
         // v2: entries remember who wrote them. Everything in a v1 database was an AI draft.
         if (oldVersion < 2) db.execSQL("ALTER TABLE entries ADD COLUMN source TEXT NOT NULL DEFAULT 'AI'")
+        // v3: each playthrough keeps a journal.
+        if (oldVersion < 3) createJournal(db)
+        // v4: built-in walkthroughs can carry a sketch map.
+        if (oldVersion < 4) db.execSQL("ALTER TABLE entries ADD COLUMN map TEXT NOT NULL DEFAULT ''")
+        // v5: the groups follow the game's map. Rows the player added keep their place under the nearest new group;
+        // built-in rows are re-filed by the next pack import.
+        // v7: built-in pages can carry advice that depends on the player's build.
+        if (oldVersion < 7) db.execSQL("ALTER TABLE entries ADD COLUMN build TEXT NOT NULL DEFAULT ''")
+        // v6: playthroughs keep their guided-setup choices.
+        if (oldVersion < 6) db.execSQL("ALTER TABLE playthroughs ADD COLUMN setup TEXT NOT NULL DEFAULT ''")
+        if (oldVersion < 5) Kind.LEGACY.forEach { (old, new) -> db.execSQL("UPDATE entries SET kind = ? WHERE kind = ?", arrayOf(new.name, old)) }
     }
 }
 
@@ -181,7 +243,7 @@ class Repo(context: Context) {
 
     private fun Cursor.toEntry() = Entry(
         id = getLong(getColumnIndexOrThrow("id")),
-        kind = Kind.valueOf(getString(getColumnIndexOrThrow("kind"))),
+        kind = Kind.of(getString(getColumnIndexOrThrow("kind"))),
         region = getString(getColumnIndexOrThrow("region")),
         category = getString(getColumnIndexOrThrow("category")),
         title = getString(getColumnIndexOrThrow("title")),
@@ -190,6 +252,8 @@ class Repo(context: Context) {
         sort = getInt(getColumnIndexOrThrow("sort")),
         doneAt = getLong(getColumnIndexOrThrow("done_at")),
         source = runCatching { Source.valueOf(getString(getColumnIndexOrThrow("source"))) }.getOrDefault(Source.PACK),
+        map = getString(getColumnIndexOrThrow("map")),
+        build = getString(getColumnIndexOrThrow("build")),
     )
 
     /**
@@ -225,6 +289,20 @@ class Repo(context: Context) {
     suspend fun importPack(rows: List<Pair<Kind, Draft>>) = withContext(Dispatchers.IO) {
         db.beginTransaction()
         try {
+            // A built-in row that the pack now files under another group moves there, keeping its id and so its ticks.
+            val filedAs = rows.associate { (kind, draft) -> draft.title.trim().normalised() to kind }
+            Kind.entries.flatMap { entriesNow(it) }.filter { it.source == Source.PACK }.forEach { row ->
+                val now = filedAs[row.title.normalised()]
+                when {
+                    now == null -> {
+                        // No longer in the guide: remove it and whatever was ticked on it.
+                        db.delete("entries", "id = ?", arrayOf(row.id.toString()))
+                        db.delete("progress", "type = 'e' AND item_id = ?", arrayOf(row.id.toString()))
+                    }
+                    now != row.kind && rows.none { (kind, draft) -> kind == row.kind && draft.title.trim().normalised() == row.title.normalised() } ->
+                        db.update("entries", ContentValues().apply { put("kind", now.name) }, "id = ?", arrayOf(row.id.toString()))
+                }
+            }
             val existing = Kind.entries.associateWith { kind -> entriesNow(kind).associateBy { it.title.normalised() }.toMutableMap() }
             rows.forEachIndexed { index, (kind, draft) ->
                 val title = draft.title.trim()
@@ -256,13 +334,16 @@ class Repo(context: Context) {
         put("title", title.trim())
         put("summary", summary.trim())
         put("body", body.trim())
+        put("map", map)
+        put("build", build)
         put("sort", sort)
         put("source", source.name)
     }
 
     /** Saves the page text and records who wrote it. */
     suspend fun setBody(id: Long, body: String, source: Source) = withContext(Dispatchers.IO) {
-        db.update("entries", ContentValues().apply { put("body", body); put("source", source.name) }, "id = ?", arrayOf(id.toString()))
+        // A sketch map belongs to the built-in text: once the text is replaced, its step numbers no longer match.
+        db.update("entries", ContentValues().apply { put("body", body); put("source", source.name); if (source != Source.PACK) { put("map", ""); put("build", "") } }, "id = ?", arrayOf(id.toString()))
         changed()
     }
 
@@ -274,7 +355,54 @@ class Repo(context: Context) {
 
     // ---------- Progress ----------
 
-    suspend fun setEntryDone(playthrough: Long, entryId: Long, done: Boolean) = setDone(playthrough, "e", entryId, done)
+    /** Ticks or unticks a page for a playthrough, and keeps the journal in step: a tick is logged, an untick removes that line. */
+    suspend fun setEntryDone(playthrough: Long, entryId: Long, done: Boolean) = withContext(Dispatchers.IO) {
+        if (playthrough == 0L) return@withContext
+        db.delete("journal", "playthrough_id = ? AND type = 'done' AND entry_id = ?", arrayOf(playthrough.toString(), entryId.toString()))
+        if (done) entryNow(entryId)?.let { entry ->
+            val text = if (entry.kind == Kind.MISSION) "Completed ${entry.title}" else "${entry.kind.label}: ${entry.title}"
+            log(playthrough, "done", text, entryId)
+        }
+        setDone(playthrough, "e", entryId, done)
+    }
+
+    private fun log(playthrough: Long, type: String, text: String, entryId: Long = 0) {
+        db.insert("journal", null, ContentValues().apply {
+            put("playthrough_id", playthrough)
+            put("at", System.currentTimeMillis())
+            put("type", type)
+            put("text", text)
+            put("entry_id", entryId)
+        })
+    }
+
+    /** Newest first. */
+    fun journal(playthrough: Long): Flow<List<JournalEntry>> = observe {
+        db.query("journal", null, "playthrough_id = ?", arrayOf(playthrough.toString()), null, null, "at DESC, id DESC").use { c ->
+            buildList {
+                while (c.moveToNext()) add(
+                    JournalEntry(
+                        id = c.getLong(c.getColumnIndexOrThrow("id")),
+                        at = c.getLong(c.getColumnIndexOrThrow("at")),
+                        type = c.getString(c.getColumnIndexOrThrow("type")),
+                        text = c.getString(c.getColumnIndexOrThrow("text")),
+                        entryId = c.getLong(c.getColumnIndexOrThrow("entry_id")),
+                    ),
+                )
+            }
+        }
+    }
+
+    suspend fun addJournalNote(playthrough: Long, text: String) = withContext(Dispatchers.IO) {
+        if (playthrough == 0L || text.isBlank()) return@withContext
+        log(playthrough, "note", text.trim())
+        changed()
+    }
+
+    suspend fun deleteJournalEntry(id: Long) = withContext(Dispatchers.IO) {
+        db.delete("journal", "id = ?", arrayOf(id.toString()))
+        changed()
+    }
     suspend fun setMarkerDone(playthrough: Long, markerId: Long, done: Boolean) = setDone(playthrough, "m", markerId, done)
 
     private suspend fun setDone(playthrough: Long, type: String, itemId: Long, done: Boolean) = withContext(Dispatchers.IO) {
@@ -308,6 +436,11 @@ class Repo(context: Context) {
                         build = c.getString(c.getColumnIndexOrThrow("build")),
                         notes = c.getString(c.getColumnIndexOrThrow("notes")),
                         created = c.getLong(c.getColumnIndexOrThrow("created")),
+                        setup = Setup.parse(
+                            c.getString(c.getColumnIndexOrThrow("setup")),
+                            legacyStyle = c.getString(c.getColumnIndexOrThrow("style")),
+                            legacyBuild = c.getString(c.getColumnIndexOrThrow("build")),
+                        ),
                     ),
                 )
             }
@@ -320,9 +453,12 @@ class Repo(context: Context) {
             put("style", playthrough.style.trim())
             put("build", playthrough.build.trim())
             put("notes", playthrough.notes.trim())
+            put("setup", playthrough.setup.toJson())
         }
         val id = if (playthrough.id == 0L) {
-            db.insert("playthroughs", null, values.apply { put("created", System.currentTimeMillis()) })
+            db.insert("playthroughs", null, values.apply { put("created", System.currentTimeMillis()) }).also { created ->
+                log(created, "start", "Started this playthrough" + playthrough.style.trim().takeIf { it.isNotEmpty() }?.let { ": $it" }.orEmpty())
+            }
         } else {
             db.update("playthroughs", values, "id = ?", arrayOf(playthrough.id.toString()))
             playthrough.id
@@ -335,6 +471,7 @@ class Repo(context: Context) {
     suspend fun deletePlaythrough(id: Long) = withContext(Dispatchers.IO) {
         db.delete("playthroughs", "id = ?", arrayOf(id.toString()))
         db.delete("progress", "playthrough_id = ?", arrayOf(id.toString()))
+        db.delete("journal", "playthrough_id = ?", arrayOf(id.toString()))
         changed()
     }
 
@@ -386,7 +523,7 @@ class Repo(context: Context) {
     }
 
     suspend fun wipe() = withContext(Dispatchers.IO) {
-        listOf("entries", "markers", "playthroughs", "progress").forEach { db.delete(it, null, null) }
+        listOf("entries", "markers", "playthroughs", "progress", "journal").forEach { db.delete(it, null, null) }
         changed()
     }
 

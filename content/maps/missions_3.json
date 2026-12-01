@@ -1,0 +1,1011 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Just Moved In",
+  "map": {
+   "areas": [
+    {
+     "label": "motel",
+     "kind": "building",
+     "x": 8,
+     "y": 10,
+     "w": 26,
+     "h": 24
+    },
+    {
+     "label": "main road",
+     "kind": "road",
+     "x": 6,
+     "y": 38,
+     "w": 88,
+     "h": 9
+    },
+    {
+     "label": "gas station",
+     "kind": "building",
+     "x": 56,
+     "y": 48,
+     "w": 34,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 45,
+     "y": 42,
+     "label": "cross road"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 72,
+     "y": 58,
+     "label": "Alpha store"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 20,
+     "y": 26,
+     "label": "room"
+    }
+   ],
+   "note": "Store is opposite the motel across the road; exact positions are schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Girls' Trip",
+  "map": {
+   "areas": [
+    {
+     "label": "delights",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "motel",
+     "kind": "building",
+     "x": 40,
+     "y": 8,
+     "w": 30,
+     "h": 22
+    },
+    {
+     "label": "dunk's trailer",
+     "kind": "building",
+     "x": 6,
+     "y": 42,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "boatyard",
+     "kind": "building",
+     "x": 38,
+     "y": 42,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "car wash",
+     "kind": "building",
+     "x": 70,
+     "y": 42,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "farm",
+     "kind": "green",
+     "x": 72,
+     "y": 8,
+     "w": 22,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2,
+      3
+     ],
+     "x": 55,
+     "y": 22,
+     "label": "Room 10"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 19,
+     "y": 17,
+     "label": "Delights"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 34,
+     "y": 36,
+     "label": "trailer, yard"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 82,
+     "y": 50,
+     "label": "car wash"
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 18,
+     "y": 58
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions. Delights is west of the motel; the farm and the order of stops beyond that are schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Moses",
+  "map": {
+   "areas": [
+    {
+     "label": "main road",
+     "kind": "road",
+     "x": 6,
+     "y": 50,
+     "w": 88,
+     "h": 9
+    },
+    {
+     "label": "moses's garage",
+     "kind": "building",
+     "x": 8,
+     "y": 8,
+     "w": 34,
+     "h": 30
+    },
+    {
+     "label": "yard behind garage",
+     "kind": "zone",
+     "x": 52,
+     "y": 8,
+     "w": 40,
+     "h": 30
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 25,
+     "y": 28,
+     "label": "garage in"
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 72,
+     "y": 28,
+     "label": "yard"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 25,
+     "y": 44,
+     "label": "inside"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "New Look",
+  "map": {
+   "areas": [
+    {
+     "label": "main road",
+     "kind": "road",
+     "x": 6,
+     "y": 44,
+     "w": 88,
+     "h": 10
+    },
+    {
+     "label": "pearl house salon",
+     "kind": "building",
+     "x": 50,
+     "y": 10,
+     "w": 38,
+     "h": 24
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 49,
+     "label": "start"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 69,
+     "y": 26,
+     "label": "stylist"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "How Do I Look?",
+  "map": {
+   "areas": [
+    {
+     "label": "port gellhorn",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 88,
+     "h": 34
+    },
+    {
+     "label": "bargain world",
+     "kind": "building",
+     "x": 30,
+     "y": 44,
+     "w": 40,
+     "h": 20
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 22,
+     "label": "travel"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 56,
+     "label": "shop"
+    }
+   ],
+   "note": "Bargain World is in the south of town; the rest is schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Daily Driver",
+  "map": {
+   "areas": [
+    {
+     "label": "traders' union bldg",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 30,
+     "h": 22
+    },
+    {
+     "label": "search area",
+     "kind": "hazard",
+     "x": 44,
+     "y": 8,
+     "w": 34,
+     "h": 24
+    },
+    {
+     "label": "main road",
+     "kind": "road",
+     "x": 6,
+     "y": 40,
+     "w": 88,
+     "h": 8
+    },
+    {
+     "label": "moses's garage",
+     "kind": "building",
+     "x": 60,
+     "y": 52,
+     "w": 32,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 10,
+     "y": 56,
+     "label": "photo"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 56,
+     "y": 24,
+     "label": "white Crawler"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 56,
+     "y": 44,
+     "label": "drive off"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 76,
+     "y": 59,
+     "label": "garage"
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Guarded search area"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Behind on Payments",
+  "map": {
+   "areas": [
+    {
+     "label": "moses's garage",
+     "kind": "building",
+     "x": 6,
+     "y": 16,
+     "w": 30,
+     "h": 22
+    },
+    {
+     "label": "motel reception",
+     "kind": "building",
+     "x": 58,
+     "y": 16,
+     "w": 32,
+     "h": 22
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 6,
+     "y": 48,
+     "w": 88,
+     "h": 9
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 21,
+     "y": 31,
+     "label": "raise $900"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 74,
+     "y": 31,
+     "label": "pay Linda"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Slam Dunk",
+  "map": {
+   "areas": [
+    {
+     "label": "dunk's trailer",
+     "kind": "building",
+     "x": 6,
+     "y": 6,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "convenience store",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "docks",
+     "kind": "building",
+     "x": 64,
+     "y": 6,
+     "w": 30,
+     "h": 14
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 6,
+     "y": 28,
+     "w": 88,
+     "h": 8
+    },
+    {
+     "label": "airstrip",
+     "kind": "hazard",
+     "x": 6,
+     "y": 46,
+     "w": 40,
+     "h": 18
+    },
+    {
+     "label": "main building",
+     "kind": "building",
+     "x": 54,
+     "y": 46,
+     "w": 28,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 15,
+     "label": "trailer"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 15,
+     "label": "Bill's car"
+    },
+    {
+     "steps": [
+      3,
+      4,
+      5
+     ],
+     "x": 79,
+     "y": 15,
+     "label": "docks gate"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 26,
+     "y": 57,
+     "label": "airstrip"
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 68,
+     "y": 57,
+     "label": "to trailer"
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Enemies to clear"
+    }
+   ],
+   "note": "Airstrip is southwest of town; other positions are schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Breakfast Run",
+  "map": {
+   "areas": [
+    {
+     "label": "motel",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "hank's waffles",
+     "kind": "building",
+     "x": 38,
+     "y": 8,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "liquor store",
+     "kind": "building",
+     "x": 70,
+     "y": 8,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "thrift store",
+     "kind": "building",
+     "x": 38,
+     "y": 38,
+     "w": 28,
+     "h": 14
+    },
+    {
+     "label": "off-road trails",
+     "kind": "green",
+     "x": 70,
+     "y": 38,
+     "w": 24,
+     "h": 22
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 17,
+     "y": 18,
+     "label": "room"
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 51,
+     "y": 18,
+     "label": "Hank's"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 82,
+     "y": 18,
+     "label": "liquor, thrift"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 82,
+     "y": 54,
+     "label": "lose police"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Coffee Break",
+  "map": {
+   "areas": [
+    {
+     "label": "motel",
+     "kind": "zone",
+     "x": 4,
+     "y": 6,
+     "w": 46,
+     "h": 38
+    },
+    {
+     "label": "motel kitchen",
+     "kind": "building",
+     "x": 10,
+     "y": 26,
+     "w": 30,
+     "h": 14
+    },
+    {
+     "label": "parking",
+     "kind": "road",
+     "x": 58,
+     "y": 10,
+     "w": 34,
+     "h": 22
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 25,
+     "y": 36,
+     "label": "coffee"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 75,
+     "y": 28,
+     "label": "car"
+    }
+   ],
+   "note": "Kitchen is at the motel building's southern corner; the car position is schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Prepare for Vice City",
+  "map": {
+   "areas": [
+    {
+     "label": "map jobs",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 50,
+     "h": 34
+    },
+    {
+     "label": "moses's garage",
+     "kind": "building",
+     "x": 64,
+     "y": 8,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "motel",
+     "kind": "building",
+     "x": 64,
+     "y": 44,
+     "w": 28,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 26,
+     "label": "earn $15,000"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 44,
+     "y": 26,
+     "label": "jobs, sales"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 78,
+     "y": 54,
+     "label": "motel room"
+    }
+   ],
+   "note": "Layout is schematic; the jobs are marked across the map and no positions are given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Afternoon Delight",
+  "map": {
+   "areas": [
+    {
+     "label": "delights club",
+     "kind": "zone",
+     "x": 6,
+     "y": 6,
+     "w": 56,
+     "h": 34
+    },
+    {
+     "label": "dressing room",
+     "kind": "building",
+     "x": 10,
+     "y": 16,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "back office",
+     "kind": "building",
+     "x": 38,
+     "y": 16,
+     "w": 20,
+     "h": 12
+    },
+    {
+     "label": "bikers",
+     "kind": "hazard",
+     "x": 70,
+     "y": 8,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 6,
+     "y": 50,
+     "w": 88,
+     "h": 9
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 10,
+     "y": 34,
+     "label": "front door"
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 21,
+     "y": 26,
+     "label": "back entry"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 48,
+     "y": 26,
+     "label": "safe"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 34,
+     "label": "flee"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 50,
+     "y": 56,
+     "label": "hand over bag"
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Bikers chase you out"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Checking Out",
+  "map": {
+   "areas": [
+    {
+     "label": "motel room",
+     "kind": "building",
+     "x": 6,
+     "y": 8,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "motel cafeteria",
+     "kind": "building",
+     "x": 40,
+     "y": 8,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "police cars",
+     "kind": "hazard",
+     "x": 70,
+     "y": 44,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 6,
+     "y": 34,
+     "w": 88,
+     "h": 8
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 18,
+     "y": 18,
+     "label": "room"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 54,
+     "y": 18,
+     "label": "cafeteria"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 26,
+     "y": 38,
+     "label": "chase"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 54,
+     "y": 38,
+     "label": "leap"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 38,
+     "label": "fire at tires"
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Police cars behind you"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Welcome to Vice City",
+  "map": {
+   "areas": [
+    {
+     "label": "crosstown",
+     "kind": "zone",
+     "x": 4,
+     "y": 6,
+     "w": 56,
+     "h": 36
+    },
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 10,
+     "y": 16,
+     "w": 28,
+     "h": 20
+    },
+    {
+     "label": "apartment",
+     "kind": "building",
+     "x": 68,
+     "y": 8,
+     "w": 26,
+     "h": 22
+    },
+    {
+     "label": "covered parking",
+     "kind": "pickup",
+     "x": 68,
+     "y": 40,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 38,
+     "label": "arrive"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 22,
+     "y": 28,
+     "label": "bouncer"
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 46,
+     "y": 28,
+     "label": "dancers, up"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 26,
+     "label": "front door"
+    }
+   ],
+   "legend": [
+    {
+     "kind": "pickup",
+     "label": "Covered parking space"
+    }
+   ],
+   "note": "Jack of Hearts is in Crosstown; the apartment's location is not given, so it is shown apart."
+  }
+ }
+]

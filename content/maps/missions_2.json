@@ -1,0 +1,1007 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Deposit Cash Into BuckMe",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 8,
+     "y": 10,
+     "w": 34,
+     "h": 18
+    },
+    {
+     "label": "atm",
+     "kind": "pickup",
+     "x": 58,
+     "y": 10,
+     "w": 28,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 20,
+     "y": 22,
+     "label": "phone"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 72,
+     "y": 22
+    }
+   ],
+   "legend": [
+    {
+     "kind": "pickup",
+     "label": "ATM beside Jason's house"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions. Any ATM works."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Save for the Future",
+  "map": {
+   "areas": [
+    {
+     "label": "buckme app (phone)",
+     "kind": "zone",
+     "x": 20,
+     "y": 14,
+     "w": 60,
+     "h": 34
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 50,
+     "y": 36
+    }
+   ],
+   "note": "Done from the phone menu anywhere; there is no place on the map, so this is only a placeholder."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Day Release",
+  "map": {
+   "areas": [
+    {
+     "label": "rusty anchor",
+     "kind": "building",
+     "x": 5,
+     "y": 5,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "sea near vice city",
+     "kind": "water",
+     "x": 5,
+     "y": 24,
+     "w": 58,
+     "h": 12
+    },
+    {
+     "label": "yacht",
+     "kind": "building",
+     "x": 66,
+     "y": 24,
+     "w": 28,
+     "h": 14
+    },
+    {
+     "label": "race to huxley motel",
+     "kind": "road",
+     "x": 5,
+     "y": 46,
+     "w": 30,
+     "h": 12
+    },
+    {
+     "label": "nine1nine club",
+     "kind": "building",
+     "x": 38,
+     "y": 46,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "hotel apartment",
+     "kind": "building",
+     "x": 70,
+     "y": 46,
+     "w": 25,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 14,
+     "y": 32
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 46,
+     "y": 32
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 74,
+     "y": 33
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 88,
+     "y": 33,
+     "label": "lowest deck"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 20,
+     "y": 54
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 50,
+     "y": 54
+    },
+    {
+     "steps": [
+      8
+     ],
+     "x": 83,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clear Skies",
+  "map": {
+   "areas": [
+    {
+     "label": "sherwin boatworks",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "swamps",
+     "kind": "green",
+     "x": 5,
+     "y": 36,
+     "w": 52,
+     "h": 28
+    },
+    {
+     "label": "building on strip",
+     "kind": "building",
+     "x": 30,
+     "y": 44,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "watson bay",
+     "kind": "water",
+     "x": 58,
+     "y": 22,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "rendezvous",
+     "kind": "pickup",
+     "x": 76,
+     "y": 42,
+     "w": 20,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 18,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 42,
+     "y": 27,
+     "label": "intercept"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 14,
+     "y": 48
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 36,
+     "y": 54
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 48,
+     "y": 54
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 52
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions. The first swamp airstrip and exact intercept point are not drawn."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Building a Life",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "zone",
+     "x": 8,
+     "y": 6,
+     "w": 84,
+     "h": 36
+    },
+    {
+     "label": "coffee table",
+     "kind": "building",
+     "x": 16,
+     "y": 18,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "cardboard box",
+     "kind": "pickup",
+     "x": 58,
+     "y": 18,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 28,
+     "y": 27
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 70,
+     "y": 27
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Swamped",
+  "map": {
+   "areas": [
+    {
+     "label": "kingfishers camp",
+     "kind": "zone",
+     "x": 4,
+     "y": 5,
+     "w": 50,
+     "h": 31
+    },
+    {
+     "label": "pig pen",
+     "kind": "building",
+     "x": 30,
+     "y": 14,
+     "w": 20,
+     "h": 10
+    },
+    {
+     "label": "water chase",
+     "kind": "water",
+     "x": 58,
+     "y": 5,
+     "w": 38,
+     "h": 29
+    },
+    {
+     "label": "drive to camp",
+     "kind": "road",
+     "x": 6,
+     "y": 44,
+     "w": 46,
+     "h": 10
+    },
+    {
+     "label": "brian's marina",
+     "kind": "building",
+     "x": 60,
+     "y": 46,
+     "w": 32,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 76,
+     "y": 54
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 10,
+     "y": 32,
+     "label": "gate"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 40,
+     "y": 26
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 22,
+     "y": 26
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 10,
+     "y": 17,
+     "label": "helicopter"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 66,
+     "y": 16
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 86,
+     "y": 27
+    }
+   ],
+   "note": "Layout is schematic; camp is north-west of the marina and the boat route is a guess."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Don Gone",
+  "map": {
+   "areas": [
+    {
+     "label": "donnie's trailer",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 32,
+     "h": 22
+    },
+    {
+     "label": "three aviators",
+     "kind": "hazard",
+     "x": 42,
+     "y": 6,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "donnie's car",
+     "kind": "pickup",
+     "x": 42,
+     "y": 26,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "north out of key lento",
+     "kind": "road",
+     "x": 68,
+     "y": 6,
+     "w": 26,
+     "h": 38
+    },
+    {
+     "label": "sea",
+     "kind": "water",
+     "x": 40,
+     "y": 50,
+     "w": 54,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 22
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 28,
+     "y": 22
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 53,
+     "y": 16
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 81,
+     "y": 26
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 66,
+     "y": 58
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Recalibration",
+  "map": {
+   "areas": [
+    {
+     "label": "liquor store",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "cal's house",
+     "kind": "building",
+     "x": 40,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "waterside",
+     "kind": "water",
+     "x": 30,
+     "y": 22,
+     "w": 66,
+     "h": 14
+    },
+    {
+     "label": "drive lucia home",
+     "kind": "road",
+     "x": 10,
+     "y": 46,
+     "w": 76,
+     "h": 10
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 52,
+     "y": 15
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 84,
+     "y": 30,
+     "label": "fishing spot"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 50,
+     "y": 31,
+     "label": "cal's dock"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 30,
+     "y": 53
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Tourist Trap",
+  "map": {
+   "areas": [
+    {
+     "label": "visitor center",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 28,
+     "h": 14
+    },
+    {
+     "label": "beach clean-up",
+     "kind": "green",
+     "x": 5,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "fight to docks",
+     "kind": "hazard",
+     "x": 44,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "docks",
+     "kind": "building",
+     "x": 44,
+     "y": 34,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "open water",
+     "kind": "water",
+     "x": 72,
+     "y": 34,
+     "w": 24,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 48
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 18,
+     "y": 15
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 36,
+     "y": 28
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 56,
+     "y": 16
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 86,
+     "y": 44
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Home Sweet Home",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 5,
+     "y": 5,
+     "w": 36,
+     "h": 16
+    },
+    {
+     "label": "main road, key lento",
+     "kind": "road",
+     "x": 5,
+     "y": 36,
+     "w": 58,
+     "h": 10
+    },
+    {
+     "label": "police search area",
+     "kind": "hazard",
+     "x": 68,
+     "y": 22,
+     "w": 26,
+     "h": 36
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 34,
+     "y": 16
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 22,
+     "y": 29
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 40,
+     "y": 42
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 82,
+     "y": 44
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Discharge Time",
+  "map": {
+   "areas": [
+    {
+     "label": "vice city hospital",
+     "kind": "zone",
+     "x": 4,
+     "y": 5,
+     "w": 62,
+     "h": 34
+    },
+    {
+     "label": "room 203",
+     "kind": "building",
+     "x": 38,
+     "y": 14,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "wheelchair shootout",
+     "kind": "hazard",
+     "x": 5,
+     "y": 44,
+     "w": 46,
+     "h": 14
+    },
+    {
+     "label": "ambulance",
+     "kind": "pickup",
+     "x": 58,
+     "y": 44,
+     "w": 36,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 28
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 24
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 14,
+     "y": 53
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 28,
+     "y": 53
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 42,
+     "y": 53
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 76,
+     "y": 53
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "What's in the Bag?",
+  "map": {
+   "areas": [
+    {
+     "label": "motel room",
+     "kind": "building",
+     "x": 6,
+     "y": 10,
+     "w": 88,
+     "h": 30
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 20,
+     "y": 30
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 30
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 80,
+     "y": 30
+    }
+   ],
+   "note": "Layout is schematic; the three steps all happen in the motel room."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ambulance Chaser",
+  "map": {
+   "areas": [
+    {
+     "label": "motel",
+     "kind": "building",
+     "x": 5,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "barn",
+     "kind": "building",
+     "x": 38,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "ambulance route south",
+     "kind": "road",
+     "x": 38,
+     "y": 24,
+     "w": 24,
+     "h": 26
+    },
+    {
+     "label": "police on the way",
+     "kind": "hazard",
+     "x": 68,
+     "y": 44,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 16
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 50,
+     "y": 32
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 50,
+     "y": 44
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 53
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions. Barn is directly east of the motel."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Overnight Charges",
+  "map": {
+   "areas": [
+    {
+     "label": "reception office",
+     "kind": "building",
+     "x": 5,
+     "y": 10,
+     "w": 42,
+     "h": 18
+    },
+    {
+     "label": "motel room",
+     "kind": "building",
+     "x": 62,
+     "y": 10,
+     "w": 32,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 78,
+     "y": 22
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 24,
+     "y": 22
+    }
+   ],
+   "note": "Reception is to the left of the room's door; positions are schematic."
+  }
+ }
+]

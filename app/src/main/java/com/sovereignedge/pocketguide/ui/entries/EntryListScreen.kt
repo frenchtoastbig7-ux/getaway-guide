@@ -64,10 +64,16 @@ import kotlinx.coroutines.launch
 
 fun kindIcon(kind: Kind): Int = when (kind) {
     Kind.MISSION -> R.drawable.ic_flag
-    Kind.LOOT -> R.drawable.ic_loot
-    Kind.EASTER_EGG -> R.drawable.ic_egg
-    Kind.COLLECTIBLE -> R.drawable.ic_star
+    Kind.PERSONAL -> R.drawable.ic_home
+    Kind.ROBBERY -> R.drawable.ic_loot
     Kind.ACTIVITY -> R.drawable.ic_activity
+    Kind.COLLECTIBLE -> R.drawable.ic_star
+    Kind.CARDS -> R.drawable.ic_copy
+    Kind.VEHICLE -> R.drawable.ic_car
+    Kind.WEAPON -> R.drawable.ic_center
+    Kind.STYLE -> R.drawable.ic_style
+    Kind.FOOD -> R.drawable.ic_food
+    Kind.LOCAL -> R.drawable.ic_egg
     Kind.REFERENCE -> R.drawable.ic_book
 }
 
@@ -93,6 +99,9 @@ fun EntryListScreen(
     val playthrough = settings.activePlaythrough
     val needPlaythrough = LocalNeedPlaythrough.current
     val all by remember(kind, playthrough) { app.repo.entries(kind, playthrough) }.collectAsStateWithLifecycle(emptyList())
+    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
+    // With "hide the story ahead" on, missions past the next one keep their names to themselves.
+    val hideAfter = if (kind == Kind.MISSION && playthroughs.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true) all.firstOrNull { !it.done }?.sort else null
     val running by app.generator.running.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
 
@@ -107,9 +116,8 @@ fun EntryListScreen(
     val shown = if (query.isBlank()) scoped else scoped.filter {
         it.title.contains(query, ignoreCase = true) || it.summary.contains(query, ignoreCase = true) || it.category.contains(query, ignoreCase = true)
     }
-    // Inside a region, and for the story, rows are grouped by chapter or type; across the whole map, by region.
-    val byRegion = region == null && kind != Kind.MISSION && kind != Kind.REFERENCE
-    val groups = shown.groupBy { if (byRegion) it.region.ifBlank { "Anywhere" } else it.category }
+    // Rows are grouped the way the game's map groups them: by chapter for the story, by sub-category otherwise.
+    val groups = shown.groupBy { it.category }
     var adding by rememberSaveable { mutableStateOf(false) }
     val generate = { app.generator.generateList(kind, region, category) }
     val done = scoped.count { it.done }
@@ -177,7 +185,8 @@ fun EntryListScreen(
                             GroupLabel(if (kind.checkable) "$name  ·  ${rows.count { it.done }}/${rows.size}" else name)
                         }
                         items(rows, key = { "e:${it.id}" }) { entry ->
-                            EntryRow(entry, kind.checkable, showRegion = kind == Kind.MISSION && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
+                            val hidden = hideAfter != null && entry.sort > hideAfter && !entry.done
+                            if (hidden) HiddenRow() else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
                                 // Ticks belong to a playthrough, so the first tick asks for one to be set up.
                                 if (playthrough == 0L) needPlaythrough() else scope.launch { app.repo.setEntryDone(playthrough, entry.id, ticked) }
                             })
@@ -273,6 +282,17 @@ private fun AddEntryDialog(kind: Kind, region: String?, fixedCategory: String?, 
             TextButton(enabled = title.isNotBlank(), onClick = { onAdd(Draft(category.ifBlank { "My notes" }, title, summary, region ?: "")) }) { Text("Add") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
+    )
+}
+
+/** A mission the player has asked not to see yet. */
+@Composable
+private fun HiddenRow() {
+    Text(
+        "Hidden until you get there",
+        style = MaterialTheme.typography.bodyMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(start = 56.dp, end = 20.dp, top = 12.dp, bottom = 12.dp),
     )
 }
 

@@ -1,0 +1,1269 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Credit Check",
+  "map": {
+   "areas": [
+    {
+     "label": "vice vinyl mod shop",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "first fleeca",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "second fleeca",
+     "kind": "building",
+     "x": 68,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "final fleeca (south)",
+     "kind": "building",
+     "x": 68,
+     "y": 40,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 4,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1,
+      2
+     ],
+     "x": 16,
+     "y": 15,
+     "label": "base"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 48,
+     "y": 15
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 80,
+     "y": 15
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 48
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 16,
+     "y": 48
+    }
+   ],
+   "note": "Layout is schematic; only 'further south' for the last branch is given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clonin' Keys, Makin' Gs",
+  "map": {
+   "areas": [
+    {
+     "label": "hathaway apartments",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "drive to showroom",
+     "kind": "road",
+     "x": 10,
+     "y": 28,
+     "w": 70,
+     "h": 10
+    },
+    {
+     "label": "randy's showroom",
+     "kind": "building",
+     "x": 60,
+     "y": 44,
+     "w": 34,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 16
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 26,
+     "y": 16,
+     "label": "zorrusso"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 70,
+     "y": 54
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 86,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; the guide gives no positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Sinfrontera National Bank",
+  "map": {
+   "areas": [
+    {
+     "label": "bank lobby",
+     "kind": "building",
+     "x": 4,
+     "y": 12,
+     "w": 56,
+     "h": 24
+    },
+    {
+     "label": "elevators",
+     "kind": "hazard",
+     "x": 64,
+     "y": 12,
+     "w": 30,
+     "h": 20
+    },
+    {
+     "label": "upstairs office",
+     "kind": "building",
+     "x": 64,
+     "y": 42,
+     "w": 30,
+     "h": 20
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 28
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 30,
+     "y": 28
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 78,
+     "y": 26
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 78,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; the guide gives no positions.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "guards: stay clear (scouting)"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Security Expert",
+  "map": {
+   "areas": [
+    {
+     "label": "sinfrontera bank",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "drive south",
+     "kind": "road",
+     "x": 4,
+     "y": 28,
+     "w": 32,
+     "h": 14
+    },
+    {
+     "label": "marked house",
+     "kind": "building",
+     "x": 40,
+     "y": 26,
+     "w": 30,
+     "h": 26
+    },
+    {
+     "label": "stockyard planning",
+     "kind": "building",
+     "x": 76,
+     "y": 50,
+     "w": 20,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 28,
+     "y": 38
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 46
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 58,
+     "y": 46
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 64,
+     "y": 34,
+     "label": "NE door"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 54,
+     "y": 60,
+     "label": "car trunk"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 58
+    }
+   ],
+   "note": "Layout is schematic; only 'south' for Waning Sands and the house's rear/northeast corner are given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Heist Planning",
+  "map": {
+   "areas": [
+    {
+     "label": "heist entry",
+     "kind": "zone",
+     "x": 4,
+     "y": 26,
+     "w": 20,
+     "h": 16
+    },
+    {
+     "label": "raul's call",
+     "kind": "building",
+     "x": 4,
+     "y": 46,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "prep missions",
+     "kind": "zone",
+     "x": 30,
+     "y": 6,
+     "w": 64,
+     "h": 56
+    },
+    {
+     "label": "company property",
+     "kind": "building",
+     "x": 36,
+     "y": 16,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "safe word",
+     "kind": "building",
+     "x": 66,
+     "y": 16,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "the missing link",
+     "kind": "building",
+     "x": 36,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "hidden charges",
+     "kind": "building",
+     "x": 66,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 36
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 62,
+     "y": 35
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 15,
+     "y": 55
+    }
+   ],
+   "note": "Layout is schematic; this entry has no real places, only the prep order."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ride or Die",
+  "map": {
+   "areas": [
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 28,
+     "h": 30
+    },
+    {
+     "label": "eris store",
+     "kind": "building",
+     "x": 42,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "downtown waterfront",
+     "kind": "water",
+     "x": 42,
+     "y": 22,
+     "w": 26,
+     "h": 10
+    },
+    {
+     "label": "vip parking",
+     "kind": "pickup",
+     "x": 40,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "stockyard speedshop",
+     "kind": "building",
+     "x": 70,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 10,
+     "y": 44,
+     "label": "ledge"
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 55,
+     "y": 15
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 18,
+     "y": 24,
+     "label": "club"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 54,
+     "y": 48
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 84,
+     "y": 50
+    }
+   ],
+   "note": "Layout is schematic; the east side of the lot is the only given direction."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Company Property",
+  "map": {
+   "areas": [
+    {
+     "label": "skeeter's bar",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "airfield",
+     "kind": "zone",
+     "x": 4,
+     "y": 26,
+     "w": 56,
+     "h": 38
+    },
+    {
+     "label": "first hangar",
+     "kind": "building",
+     "x": 8,
+     "y": 34,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "second hangar",
+     "kind": "building",
+     "x": 8,
+     "y": 50,
+     "w": 22,
+     "h": 12
+    },
+    {
+     "label": "runway",
+     "kind": "road",
+     "x": 34,
+     "y": 40,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "river",
+     "kind": "water",
+     "x": 60,
+     "y": 6,
+     "w": 18,
+     "h": 50
+    },
+    {
+     "label": "landing field",
+     "kind": "green",
+     "x": 80,
+     "y": 24,
+     "w": 18,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 33,
+     "label": "crates"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 19,
+     "y": 41
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 19,
+     "y": 57
+    },
+    {
+     "steps": [
+      5,
+      6
+     ],
+     "x": 46,
+     "y": 48
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 88,
+     "y": 32
+    }
+   ],
+   "note": "Layout is schematic; airfield is south of Hamlet, field is on the river's right bank."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "The Missing Link",
+  "map": {
+   "areas": [
+    {
+     "label": "sloppy molly's",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 4,
+     "y": 22,
+     "w": 40,
+     "h": 10
+    },
+    {
+     "label": "warehouse",
+     "kind": "zone",
+     "x": 4,
+     "y": 36,
+     "w": 54,
+     "h": 28
+    },
+    {
+     "label": "to vice city",
+     "kind": "road",
+     "x": 62,
+     "y": 10,
+     "w": 34,
+     "h": 12
+    },
+    {
+     "label": "backyard",
+     "kind": "building",
+     "x": 66,
+     "y": 40,
+     "w": 28,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 14,
+     "y": 46,
+     "label": "north door"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 34,
+     "y": 56,
+     "label": "back room"
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 50,
+     "y": 46
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 16
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 50
+    }
+   ],
+   "note": "Layout is schematic; only the warehouse across the road from the bar is given."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Safe Word",
+  "map": {
+   "areas": [
+    {
+     "label": "stockyard compound",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "cemetery",
+     "kind": "hazard",
+     "x": 4,
+     "y": 26,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "felipe's garage",
+     "kind": "building",
+     "x": 4,
+     "y": 44,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "peacock estates",
+     "kind": "zone",
+     "x": 36,
+     "y": 26,
+     "w": 60,
+     "h": 38
+    },
+    {
+     "label": "house",
+     "kind": "building",
+     "x": 42,
+     "y": 40,
+     "w": 24,
+     "h": 18
+    },
+    {
+     "label": "backyard",
+     "kind": "building",
+     "x": 70,
+     "y": 40,
+     "w": 22,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 16,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 46,
+     "y": 34,
+     "label": "gate"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 82,
+     "y": 52
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 54,
+     "y": 50,
+     "label": "office"
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 16,
+     "y": 52
+    }
+   ],
+   "note": "Layout is schematic; Peacock Estates is far south, the garage west. Cemetery position is a guess; step 6 also ends at the compound.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "avoid gravestones while towing"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Cooties",
+  "map": {
+   "areas": [
+    {
+     "label": "crosstown shoot",
+     "kind": "zone",
+     "x": 4,
+     "y": 10,
+     "w": 36,
+     "h": 30
+    },
+    {
+     "label": "red area",
+     "kind": "hazard",
+     "x": 50,
+     "y": 10,
+     "w": 26,
+     "h": 20
+    },
+    {
+     "label": "studio",
+     "kind": "building",
+     "x": 70,
+     "y": 44,
+     "w": 24,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 34
+    },
+    {
+     "steps": [
+      2,
+      3,
+      4
+     ],
+     "x": 26,
+     "y": 24,
+     "label": "shoot"
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 62,
+     "y": 22
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 82,
+     "y": 54
+    }
+   ],
+   "note": "Layout is schematic; the guide gives no positions.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "leave the red area to escape"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "South Leonida Real Estate",
+  "map": {
+   "areas": [
+    {
+     "label": "mia's hamlet office",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "follow route",
+     "kind": "road",
+     "x": 4,
+     "y": 24,
+     "w": 56,
+     "h": 10
+    },
+    {
+     "label": "alley",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "properties",
+     "kind": "building",
+     "x": 34,
+     "y": 40,
+     "w": 26,
+     "h": 18
+    },
+    {
+     "label": "final house",
+     "kind": "building",
+     "x": 68,
+     "y": 34,
+     "w": 26,
+     "h": 16
+    },
+    {
+     "label": "backyard",
+     "kind": "hazard",
+     "x": 68,
+     "y": 52,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 20,
+     "y": 30
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 47,
+     "y": 15
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 47,
+     "y": 50
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 58
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 44
+    }
+   ],
+   "note": "Layout is schematic; the alley, tour and final house positions are not given.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "shootout"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hidden Charges",
+  "map": {
+   "areas": [
+    {
+     "label": "stockyard planning",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "alley garage",
+     "kind": "building",
+     "x": 38,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "east tower",
+     "kind": "building",
+     "x": 72,
+     "y": 22,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "south tower",
+     "kind": "building",
+     "x": 40,
+     "y": 48,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "construction site",
+     "kind": "hazard",
+     "x": 4,
+     "y": 22,
+     "w": 26,
+     "h": 10
+    },
+    {
+     "label": "west tower",
+     "kind": "building",
+     "x": 4,
+     "y": 36,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 15
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 83,
+     "y": 30
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 52,
+     "y": 56
+    },
+    {
+     "steps": [
+      5,
+      6
+     ],
+     "x": 17,
+     "y": 44,
+     "label": "roof box"
+    }
+   ],
+   "note": "Layout is schematic; tower positions follow only their names (east, south, west).",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "workers report you quickly"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Bricked Up",
+  "map": {
+   "areas": [
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "red area",
+     "kind": "hazard",
+     "x": 34,
+     "y": 8,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "venture apartments",
+     "kind": "building",
+     "x": 62,
+     "y": 6,
+     "w": 32,
+     "h": 40
+    },
+    {
+     "label": "car lot",
+     "kind": "pickup",
+     "x": 60,
+     "y": 52,
+     "w": 34,
+     "h": 12
+    },
+    {
+     "label": "jack of hearts",
+     "kind": "building",
+     "x": 4,
+     "y": 50,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 16
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 72,
+     "y": 16,
+     "label": "lobby"
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 84,
+     "y": 24
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 72,
+     "y": 32
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 84,
+     "y": 40
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 17,
+     "y": 58
+    }
+   ],
+   "note": "Layout is schematic; the car lot is south of the building.",
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "cars left here get impounded"
+    },
+    {
+     "kind": "pickup",
+     "label": "car lot, take a car here"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Ocean Beach",
+  "map": {
+   "areas": [
+    {
+     "label": "bayside apartment",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "y hotel lobby",
+     "kind": "building",
+     "x": 34,
+     "y": 6,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "floor 7 corridor",
+     "kind": "building",
+     "x": 34,
+     "y": 28,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "room 701 suite",
+     "kind": "building",
+     "x": 64,
+     "y": 26,
+     "w": 30,
+     "h": 18
+    },
+    {
+     "label": "balcony",
+     "kind": "building",
+     "x": 66,
+     "y": 50,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 48,
+     "y": 15
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 46,
+     "y": 36
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 78,
+     "y": 36
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 57
+    }
+   ],
+   "note": "Layout is schematic; the guide gives no positions."
+  }
+ }
+]

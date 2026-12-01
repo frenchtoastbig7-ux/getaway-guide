@@ -1,0 +1,1160 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Prologue",
+  "map": {
+   "areas": [
+    {
+     "label": "cell",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 22
+    },
+    {
+     "label": "counselor's office",
+     "kind": "building",
+     "x": 36,
+     "y": 6,
+     "w": 26,
+     "h": 22
+    },
+    {
+     "label": "payday loan store",
+     "kind": "building",
+     "x": 4,
+     "y": 40,
+     "w": 24,
+     "h": 22
+    },
+    {
+     "label": "police chase",
+     "kind": "hazard",
+     "x": 36,
+     "y": 40,
+     "w": 26,
+     "h": 22
+    },
+    {
+     "label": "coffee shop",
+     "kind": "building",
+     "x": 70,
+     "y": 40,
+     "w": 26,
+     "h": 22
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 20
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 49,
+     "y": 20
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 16,
+     "y": 54
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 83,
+     "y": 54
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Police chase, scripted arrest"
+    }
+   ],
+   "note": "Top row is the present day; bottom row is the flashback. Layout is schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Gone Fishing",
+  "map": {
+   "areas": [
+    {
+     "label": "swamp",
+     "kind": "water",
+     "x": 4,
+     "y": 6,
+     "w": 50,
+     "h": 22
+    },
+    {
+     "label": "side dock",
+     "kind": "building",
+     "x": 60,
+     "y": 6,
+     "w": 34,
+     "h": 12
+    },
+    {
+     "label": "kingfishers camp",
+     "kind": "hazard",
+     "x": 40,
+     "y": 34,
+     "w": 56,
+     "h": 30
+    },
+    {
+     "label": "shack",
+     "kind": "building",
+     "x": 70,
+     "y": 46,
+     "w": 22,
+     "h": 14
+    },
+    {
+     "label": "seaplane",
+     "kind": "pickup",
+     "x": 6,
+     "y": 38,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "brian's marina",
+     "kind": "building",
+     "x": 6,
+     "y": 54,
+     "w": 26,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 20
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 42,
+     "y": 20
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 76,
+     "y": 14
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 81,
+     "y": 56
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 19,
+     "y": 46
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 19,
+     "y": 62
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Camp with Kingfishers guards"
+    },
+    {
+     "kind": "pickup",
+     "label": "Seaplane"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Gear Up",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 4,
+     "y": 24,
+     "w": 20,
+     "h": 16
+    },
+    {
+     "label": "drive",
+     "kind": "road",
+     "x": 24,
+     "y": 27,
+     "w": 18,
+     "h": 10
+    },
+    {
+     "label": "ammu-nation",
+     "kind": "building",
+     "x": 42,
+     "y": 22,
+     "w": 30,
+     "h": 20
+    },
+    {
+     "label": "ambush",
+     "kind": "hazard",
+     "x": 76,
+     "y": 24,
+     "w": 20,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 34
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 36
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 64,
+     "y": 36
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 86,
+     "y": 34
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Kingfishers ambush"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Unwanted Attention",
+  "map": {
+   "areas": [
+    {
+     "label": "key lento beach",
+     "kind": "green",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "police impound",
+     "kind": "zone",
+     "x": 36,
+     "y": 6,
+     "w": 28,
+     "h": 22
+    },
+    {
+     "label": "police search area",
+     "kind": "hazard",
+     "x": 68,
+     "y": 6,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "pay 'n' spray",
+     "kind": "building",
+     "x": 36,
+     "y": 40,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "brian's garage",
+     "kind": "building",
+     "x": 66,
+     "y": 40,
+     "w": 28,
+     "h": 14
+    },
+    {
+     "label": "gun store",
+     "kind": "building",
+     "x": 66,
+     "y": 56,
+     "w": 28,
+     "h": 10
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 15
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 20
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 82,
+     "y": 15
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 48,
+     "y": 48
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 80,
+     "y": 50
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Police search area"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Lab Fees",
+  "map": {
+   "areas": [
+    {
+     "label": "gift shop",
+     "kind": "building",
+     "x": 6,
+     "y": 6,
+     "w": 30,
+     "h": 16
+    },
+    {
+     "label": "back lab",
+     "kind": "building",
+     "x": 46,
+     "y": 6,
+     "w": 24,
+     "h": 16
+    },
+    {
+     "label": "brian's lockup",
+     "kind": "building",
+     "x": 60,
+     "y": 46,
+     "w": 30,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 28
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 20,
+     "y": 16
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 58,
+     "y": 16
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 36,
+     "y": 32
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 75,
+     "y": 56
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Pipework",
+  "map": {
+   "areas": [
+    {
+     "label": "mandy's house",
+     "kind": "zone",
+     "x": 4,
+     "y": 4,
+     "w": 92,
+     "h": 44
+    },
+    {
+     "label": "bedroom",
+     "kind": "building",
+     "x": 8,
+     "y": 12,
+     "w": 24,
+     "h": 30
+    },
+    {
+     "label": "bathroom",
+     "kind": "building",
+     "x": 42,
+     "y": 12,
+     "w": 22,
+     "h": 30
+    },
+    {
+     "label": "kitchen",
+     "kind": "building",
+     "x": 68,
+     "y": 12,
+     "w": 24,
+     "h": 30
+    },
+    {
+     "label": "street",
+     "kind": "road",
+     "x": 4,
+     "y": 52,
+     "w": 92,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 59
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 20,
+     "y": 34
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 53,
+     "y": 34
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 80,
+     "y": 34
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 80,
+     "y": 59
+    }
+   ],
+   "note": "Room positions are schematic; the text only says the bathroom is across the hall from the bedroom."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Just a Scratch",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 4,
+     "y": 34,
+     "w": 22,
+     "h": 16
+    },
+    {
+     "label": "road",
+     "kind": "road",
+     "x": 26,
+     "y": 38,
+     "w": 28,
+     "h": 10
+    },
+    {
+     "label": "coastal auto care",
+     "kind": "building",
+     "x": 54,
+     "y": 18,
+     "w": 40,
+     "h": 34
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 44
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 64,
+     "y": 58
+    },
+    {
+     "steps": [
+      3,
+      4,
+      5
+     ],
+     "x": 78,
+     "y": 38
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Hey Arnold!",
+  "map": {
+   "areas": [
+    {
+     "label": "poolside bar",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "one stop liquor",
+     "kind": "building",
+     "x": 38,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "radar station",
+     "kind": "building",
+     "x": 72,
+     "y": 6,
+     "w": 24,
+     "h": 12
+    },
+    {
+     "label": "damaged causeway",
+     "kind": "road",
+     "x": 46,
+     "y": 24,
+     "w": 48,
+     "h": 12
+    },
+    {
+     "label": "residential streets",
+     "kind": "road",
+     "x": 4,
+     "y": 42,
+     "w": 40,
+     "h": 12
+    },
+    {
+     "label": "boat dock",
+     "kind": "water",
+     "x": 60,
+     "y": 46,
+     "w": 34,
+     "h": 14
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 14
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 14
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 84,
+     "y": 14
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 86,
+     "y": 32
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 20,
+     "y": 50
+    },
+    {
+     "steps": [
+      6,
+      7
+     ],
+     "x": 76,
+     "y": 56
+    }
+   ],
+   "note": "Layout is schematic; guides give only the order of places, not exact positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Island Dreams",
+  "map": {
+   "areas": [
+    {
+     "label": "island dreams shop",
+     "kind": "building",
+     "x": 4,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "open sea",
+     "kind": "water",
+     "x": 34,
+     "y": 6,
+     "w": 60,
+     "h": 22
+    },
+    {
+     "label": "trench",
+     "kind": "water",
+     "x": 4,
+     "y": 38,
+     "w": 34,
+     "h": 20
+    },
+    {
+     "label": "shipwreck",
+     "kind": "building",
+     "x": 60,
+     "y": 40,
+     "w": 34,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 14
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 20
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 18,
+     "y": 50
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 68,
+     "y": 52
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 84,
+     "y": 52
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 84,
+     "y": 20
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Feng Shui",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "zone",
+     "x": 4,
+     "y": 4,
+     "w": 92,
+     "h": 40
+    },
+    {
+     "label": "kitchen",
+     "kind": "building",
+     "x": 8,
+     "y": 12,
+     "w": 26,
+     "h": 24
+    },
+    {
+     "label": "living room",
+     "kind": "building",
+     "x": 40,
+     "y": 12,
+     "w": 52,
+     "h": 24
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 20,
+     "y": 28
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 50,
+     "y": 28
+    },
+    {
+     "steps": [
+      3,
+      4
+     ],
+     "x": 80,
+     "y": 28
+    }
+   ],
+   "note": "Room layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Coming Home",
+  "map": {
+   "areas": [
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 4,
+     "y": 8,
+     "w": 24,
+     "h": 14
+    },
+    {
+     "label": "hamlet correctional",
+     "kind": "building",
+     "x": 38,
+     "y": 8,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "rusty anchor",
+     "kind": "building",
+     "x": 68,
+     "y": 8,
+     "w": 28,
+     "h": 26
+    },
+    {
+     "label": "police chase",
+     "kind": "hazard",
+     "x": 60,
+     "y": 44,
+     "w": 36,
+     "h": 16
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 17
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 51,
+     "y": 17
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 76,
+     "y": 22
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 88,
+     "y": 28
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 78,
+     "y": 54
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Trouble and police"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Clean Up After Donnie",
+  "map": {
+   "areas": [
+    {
+     "label": "boone speedway",
+     "kind": "building",
+     "x": 6,
+     "y": 6,
+     "w": 26,
+     "h": 12
+    },
+    {
+     "label": "swamp",
+     "kind": "water",
+     "x": 4,
+     "y": 20,
+     "w": 44,
+     "h": 20
+    },
+    {
+     "label": "river",
+     "kind": "water",
+     "x": 52,
+     "y": 20,
+     "w": 44,
+     "h": 12
+    },
+    {
+     "label": "kingfishers shack",
+     "kind": "hazard",
+     "x": 70,
+     "y": 40,
+     "w": 26,
+     "h": 14
+    },
+    {
+     "label": "donnie's trailer",
+     "kind": "building",
+     "x": 30,
+     "y": 52,
+     "w": 26,
+     "h": 12
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 14,
+     "y": 32
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 34,
+     "y": 32
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 62,
+     "y": 28
+    },
+    {
+     "steps": [
+      4
+     ],
+     "x": 83,
+     "y": 50
+    },
+    {
+     "steps": [
+      5
+     ],
+     "x": 43,
+     "y": 60
+    }
+   ],
+   "legend": [
+    {
+     "kind": "hazard",
+     "label": "Shack guarded by Kingfishers"
+    }
+   ],
+   "note": "Layout is schematic; guides don't give positions."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Buck Me",
+  "map": {
+   "areas": [
+    {
+     "label": "fleeca bank",
+     "kind": "building",
+     "x": 6,
+     "y": 40,
+     "w": 28,
+     "h": 16
+    },
+    {
+     "label": "jason's house",
+     "kind": "building",
+     "x": 62,
+     "y": 8,
+     "w": 32,
+     "h": 24
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 52
+    },
+    {
+     "steps": [
+      2,
+      3
+     ],
+     "x": 28,
+     "y": 52
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 70,
+     "y": 24
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 86,
+     "y": 24
+    }
+   ],
+   "note": "Bank lies southwest of the house, as the text says; distance is schematic."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Down to Earth",
+  "map": {
+   "areas": [
+    {
+     "label": "bobcat bay",
+     "kind": "water",
+     "x": 4,
+     "y": 4,
+     "w": 40,
+     "h": 22
+    },
+    {
+     "label": "drop markers",
+     "kind": "pickup",
+     "x": 52,
+     "y": 6,
+     "w": 44,
+     "h": 16
+    },
+    {
+     "label": "brian's marina",
+     "kind": "building",
+     "x": 4,
+     "y": 40,
+     "w": 30,
+     "h": 16
+    },
+    {
+     "label": "jason's house dock",
+     "kind": "building",
+     "x": 60,
+     "y": 44,
+     "w": 34,
+     "h": 18
+    }
+   ],
+   "points": [
+    {
+     "steps": [
+      1
+     ],
+     "x": 12,
+     "y": 50
+    },
+    {
+     "steps": [
+      2
+     ],
+     "x": 26,
+     "y": 50
+    },
+    {
+     "steps": [
+      3
+     ],
+     "x": 12,
+     "y": 18
+    },
+    {
+     "steps": [
+      4,
+      5
+     ],
+     "x": 34,
+     "y": 18
+    },
+    {
+     "steps": [
+      6
+     ],
+     "x": 74,
+     "y": 16
+    },
+    {
+     "steps": [
+      7
+     ],
+     "x": 78,
+     "y": 56
+    }
+   ],
+   "legend": [
+    {
+     "kind": "pickup",
+     "label": "Three drop markers"
+    }
+   ],
+   "note": "Bobcat Bay is in north-west Mariana County per the text; other positions are schematic."
+  }
+ }
+]

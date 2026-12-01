@@ -99,7 +99,7 @@ fun handOff(context: Context, provider: AiProvider, prompt: String) {
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (AiProvider, String) -> Unit) {
+fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (AiProvider, String) -> Unit, onOpenChat: () -> Unit) {
     val context = LocalContext.current
     val entry by produceState<Entry?>(null, entryId) {
         value = entryId?.let { withContext(Dispatchers.IO) { app.repo.entryNow(it) } }
@@ -153,6 +153,21 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
+                    }
+                    AppIcon(R.drawable.ic_chevron, null, Modifier.size(20.dp))
+                }
+            }
+            // Only for players who chose to add an API key: the chat built into the app.
+            if (app.settings.current.hasApiKey) {
+                Row(
+                    Modifier.fillMaxWidth().clickable { onDismiss(); onOpenChat() }.padding(horizontal = 24.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Monogram("K")
+                    Spacer(Modifier.width(16.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text("Built-in chat", style = MaterialTheme.typography.titleMedium)
+                        Text("Uses your Claude API key", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     AppIcon(R.drawable.ic_chevron, null, Modifier.size(20.dp))
                 }

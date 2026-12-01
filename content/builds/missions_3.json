@@ -1,0 +1,89 @@
+[
+ {
+  "kind": "MISSION",
+  "title": "Just Moved In",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Girls' Trip",
+  "build": {
+   "quiet": "In step 6, pick \"Defuse\" both times at the car wash stand-off to skip the fight entirely.",
+   "loud": "Provoking the Kolts in step 6 leads to a brawl instead of the Defuse route, so expect to fight it out and lose the peaceful option.",
+   "strength": "If you provoke the Kolts in step 6 it becomes a fist brawl, so arrive with your health topped up."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Moses",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "New Look",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "How Do I Look?",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Daily Driver",
+  "build": {
+   "quiet": "In step 3 skip the guards: run straight to the Crawler and drive off, since fighting them is optional.",
+   "loud": "Fighting the guards in step 3 risks wrecking the Crawler, and the payout shrinks if it arrives damaged. Clear them before you get in, not from the car."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Behind on Payments",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Slam Dunk",
+  "build": {
+   "strength": "In step 6 you must clear every enemy, buildings included. Fight from behind cover and heal with Zombix between rushes.",
+   "loud": "Police arrive soon after the step 6 airstrip fight, so grab the loot and leave rather than lingering."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Breakfast Run",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Coffee Break",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Prepare for Vice City",
+  "build": {}
+ },
+ {
+  "kind": "MISSION",
+  "title": "Afternoon Delight",
+  "build": {
+   "quiet": "In step 2 wait until the two bouncers wander off before climbing the fence. In step 3 declining the show is faster, though the bikers chase harder afterwards.",
+   "loud": "Cracking the safe in step 4 sets off all the security, so be ready to fight at once; in step 5 shoot your way out before fleeing the bikers by car.",
+   "strength": "The safe in step 4 triggers all the security at once, then step 5 is a fight out of the club, so keep your health up."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Checking Out",
+  "build": {
+   "strength": "Steps 2 and 3 are continuous fighting with the shotgun and then the biker. Jason may lack healing items, so keep your health high.",
+   "focus": "In step 6 use slow-motion aiming to hit the police cars' tires while Jason drives."
+  }
+ },
+ {
+  "kind": "MISSION",
+  "title": "Welcome to Vice City",
+  "build": {}
+ }
+]

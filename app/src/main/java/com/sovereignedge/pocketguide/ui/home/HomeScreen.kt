@@ -1,27 +1,18 @@
 package com.sovereignedge.pocketguide.ui.home
 
 import android.graphics.BitmapFactory
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
-import androidx.compose.runtime.produceState
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.ui.geometry.CornerRadius
-import androidx.compose.ui.graphics.ImageBitmap
-import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.IntSize
-import com.sovereignedge.pocketguide.ui.map.importMap
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import kotlin.math.hypot
-import kotlin.math.roundToInt
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -36,82 +27,82 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExtendedFloatingActionButton
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.geometry.RoundRect
-import androidx.compose.ui.graphics.Path
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.clipPath
-import androidx.compose.ui.unit.sp
-import com.sovereignedge.pocketguide.data.Outline
+import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sovereignedge.pocketguide.GuideApp
 import com.sovereignedge.pocketguide.R
+import com.sovereignedge.pocketguide.data.Companion
 import com.sovereignedge.pocketguide.data.Entry
 import com.sovereignedge.pocketguide.data.Kind
-import com.sovereignedge.pocketguide.data.Playthrough
+import com.sovereignedge.pocketguide.data.Place
+import com.sovereignedge.pocketguide.data.Places
 import com.sovereignedge.pocketguide.data.Region
 import com.sovereignedge.pocketguide.data.Regions
-import com.sovereignedge.pocketguide.ui.SunsetBar
+import com.sovereignedge.pocketguide.data.Setup
+import com.sovereignedge.pocketguide.ui.LocalNeedPlaythrough
 import com.sovereignedge.pocketguide.ui.common.AppIcon
 import com.sovereignedge.pocketguide.ui.common.AppIconButton
-import com.sovereignedge.pocketguide.ui.common.Tile
-import com.sovereignedge.pocketguide.ui.drawSunsetScene
 import com.sovereignedge.pocketguide.ui.entries.kindIcon
+import com.sovereignedge.pocketguide.ui.map.importMap
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlin.math.hypot
+import kotlin.math.roundToInt
 
 private val REGION_COLORS = listOf(
     Color(0xFF8E6BFF), Color(0xFF4FB8E3), Color(0xFFFFA63D), Color(0xFF3FCF9A), Color(0xFFFF4F9A), Color(0xFFFFD166),
 )
 private val INK = Color(0xFF1A0B2E)
 
-// Map colours: sea and shallows, then one land tint per region in the order of [Regions.all]
-// (mountain forest, weathered coast, farmland, swamp, city, sand).
-private val SEA = Color(0xFF2E7F9E)
-private val SEA_DEEP = Color(0xFF225F7C)
-private val SHALLOWS = Color(0x5562B4C6)
-private val SHALLOWS_NEAR = Color(0x9989CFD6)
-private val SAND = Color(0xFFE9DCAE)
-private val LAND_COLORS = listOf(
-    Color(0xFF5C8C60), Color(0xFF8FA07E), Color(0xFF8DB276), Color(0xFF6BA286), Color(0xFF9DB58A), Color(0xFFDDD0A0),
-)
-private val HIGHLAND = Color(0xAA3C6B4A)
-private val RIDGE = Color(0x5522452F)
-private val URBAN = Color(0xE6CFC9DA)
-private val CITY = Color(0xFFCFC9DA)
-private val APRON = Color(0xFFE4E1EA)
-private val ROAD = Color(0xD9FFFFFF)
-
-private const val MAP_ASPECT = Regions.ASPECT
+/** Everything pinned to one spot of an open region. [place] is null for the region's catch-all pin. */
+private data class Pin(val place: Place?, val at: Pair<Float, Float>, val entries: List<Entry>) {
+    val key: String get() = place?.name ?: ""
+}
 
 /**
- * The app's front page: the active playthrough and where the player is in the story, above the map of the game world
- * (the player's own picture of it once they import one, the app's sketch until then). Tapping a region asks what the player is after there (story, loot, easter eggs…) and opens that list.
+ * The home screen: the map, edge to edge. Tapping a region flies the map into it and pins everything the guide knows
+ * there (story missions, loot, easter eggs, collectibles, activities) to the towns and landmarks its text names.
+ * With the player's own map picture imported, that picture is shown instead and regions are labels on it.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -122,18 +113,19 @@ fun HomeScreen(
     onOpenEntry: (Long) -> Unit,
     onOpenPins: () -> Unit,
     onOpenSettings: () -> Unit,
-    onAskNext: () -> Unit,
-    onManagePlaythroughs: () -> Unit,
+    onOpenNow: () -> Unit,
     onNewPlaythrough: () -> Unit,
     onOpenAi: () -> Unit,
 ) {
     val settings by app.settings.state.collectAsStateWithLifecycle()
+    val playthrough = settings.activePlaythrough
     val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
-    val active = playthroughs.firstOrNull { it.id == settings.activePlaythrough }
-    val placed by remember(settings.activePlaythrough) { app.repo.placed(settings.activePlaythrough) }.collectAsStateWithLifecycle(emptyList())
-    var picked by remember { mutableStateOf<Region?>(null) }
+    val active = playthroughs.firstOrNull { it.id == playthrough }
+    val placed by remember(playthrough) { app.repo.placed(playthrough) }.collectAsStateWithLifecycle(emptyList())
+    val needPlaythrough = LocalNeedPlaythrough.current
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+
     // The same picture the pins map uses. With one imported, it becomes the home map and the regions sit on it as labels.
     val image by produceState<ImageBitmap?>(null, settings.mapVersion) {
         value = withContext(Dispatchers.IO) { app.mapFile.takeIf { it.exists() }?.let { BitmapFactory.decodeFile(it.path)?.asImageBitmap() } }
@@ -144,66 +136,176 @@ fun HomeScreen(
             else app.generator.message.value = "That picture couldn't be read."
         }
     }
-    val pickPicture = { picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
 
-    Column(modifier.fillMaxSize()) {
-        Box(Modifier.fillMaxWidth().height(132.dp)) {
-            Canvas(Modifier.fillMaxSize()) { drawSunsetScene() }
-            Row(Modifier.statusBarsPadding().fillMaxWidth().padding(start = 20.dp, end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text("POCKET GUIDE", style = MaterialTheme.typography.headlineMedium, color = Color.White)
-                    Text("Unofficial companion for GTA VI", style = MaterialTheme.typography.labelMedium, color = Color.White.copy(alpha = 0.85f))
+    var openName by rememberSaveable { mutableStateOf<String?>(null) }
+    val open = Regions.all.firstOrNull { it.name == openName }
+    var hidden by rememberSaveable { mutableStateOf(emptyList<String>()) }
+    var pinSheet by remember { mutableStateOf<String?>(null) }
+    var topicsFor by remember { mutableStateOf<Region?>(null) }
+    BackHandler(enabled = open != null) { openName = null }
+
+    // What is pinned where in the open region: an entry counts if it is tagged with the region or names a place in it.
+    val pins = remember(open, placed, hidden) {
+        val region = open ?: return@remember emptyList<Pin>()
+        placed.filter { it.kind.name !in hidden }
+            .mapNotNull { entry ->
+                val place = Places.locate(entry)
+                val inRegion = if (place != null) Regions.at(place.x, place.y) == region else entry.region == region.name
+                if (inRegion) place to entry else null
+            }
+            .groupBy({ it.first }, { it.second })
+            // The catch-all pin sits on the region's name; for the Keys, whose name is out at sea, in the middle of the chain.
+            .map { (place, entries) -> Pin(place, place?.let { it.x to it.y } ?: if (region.area.isEmpty()) region.focus else region.label, entries) }
+    }
+    // Only the groups that have something in the open region get a filter chip.
+    val kindsHere = remember(open, placed) {
+        val region = open ?: return@remember emptyList<Kind>()
+        val here = placed.filter { entry -> Places.locate(entry)?.let { Regions.at(it.x, it.y) == region } ?: (entry.region == region.name) }.map { it.kind }.toSet()
+        Kind.REGIONAL.filter { it in here }
+    }
+    val standing = remember(placed, active) { Companion.standing(placed, active?.setup ?: Setup()) }
+    val picture = image
+
+    Box(modifier.fillMaxSize()) {
+        if (picture != null) {
+            PictureMap(placed, picture, settings.regionAnchors, Modifier.fillMaxSize(), onPick = { topicsFor = it }) { region, x, y ->
+                app.settings.setRegionAnchor(region.name, x, y)
+            }
+        } else {
+            DrawnMap(placed, open, pins, Modifier.fillMaxSize(), onOpenRegion = { openName = it.name }, onOpenPin = { pinSheet = it.key })
+        }
+
+        // ---------- Top: where you are, or the open region ----------
+        Row(Modifier.statusBarsPadding().fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f), modifier = Modifier.weight(1f, fill = false)) {
+                if (open != null) {
+                    Row(Modifier.padding(end = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                        AppIconButton(R.drawable.ic_arrow_back, "Back to the whole map") { openName = null }
+                        Column {
+                            Text(open.name.uppercase(), style = MaterialTheme.typography.titleLarge, maxLines = 1)
+                            Text(open.tagline, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        }
+                    }
+                } else {
+                    val next = standing.next
+                    Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                        Text(active?.name?.uppercase() ?: "POCKET GUIDE", style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(
+                            when {
+                                active == null -> "Tap to start a playthrough"
+                                next != null -> "Next: ${next.title}"
+                                else -> "Story complete"
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.primary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
                 }
-                AppIconButton(R.drawable.ic_image, "Use my own map picture", onClick = pickPicture)
-                AppIconButton(R.drawable.ic_pin, "My pins", onClick = onOpenPins)
-                AppIconButton(R.drawable.ic_settings, "Settings", onClick = onOpenSettings)
+            }
+            Spacer(Modifier.width(8.dp))
+            Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f)) {
+                Row {
+                    AppIconButton(R.drawable.ic_image, "Use my own map picture") { picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
+                    AppIconButton(R.drawable.ic_pin, "My pins", onClick = onOpenPins)
+                    AppIconButton(R.drawable.ic_settings, "Settings", onClick = onOpenSettings)
+                }
             }
         }
 
-        PlaythroughCard(active, placed.filter { it.kind == Kind.MISSION }, onOpenEntry, onAskNext, onManagePlaythroughs, onNewPlaythrough)
-
-        Box(Modifier.weight(1f).fillMaxWidth()) {
-            RegionMap(
-                placed, image, settings.regionAnchors,
-                Modifier.fillMaxSize().padding(horizontal = 12.dp),
-                onPick = { picked = it },
-                onMove = { region, x, y -> app.settings.setRegionAnchor(region.name, x, y) },
-            )
-            // Hands a question to the player's own assistant (Claude, ChatGPT or Gemini) in its own app.
+        // ---------- Bottom: what to show in the open region, and the AI button ----------
+        Column(Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(bottom = 10.dp)) {
             ExtendedFloatingActionButton(
                 onClick = onOpenAi,
                 icon = { AppIcon(R.drawable.ic_sparkle, null, Modifier.size(20.dp)) },
                 text = { Text("AI") },
                 containerColor = MaterialTheme.colorScheme.primary,
                 contentColor = MaterialTheme.colorScheme.onPrimary,
-                // Top corner: open sea on the drawn map, so it covers no region or label.
-                modifier = Modifier.align(Alignment.TopEnd).padding(end = 24.dp, top = 12.dp),
+                modifier = Modifier.align(Alignment.End).padding(end = 16.dp, bottom = 8.dp),
             )
-        }
-        if (image == null) {
-            TextButton(onClick = pickPicture, modifier = Modifier.align(Alignment.CenterHorizontally)) {
-                Text("Hand-drawn map  ·  use my own map picture")
+            if (open != null) {
+                Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    kindsHere.forEach { kind ->
+                        val on = kind.name !in hidden
+                        FilterChip(
+                            selected = on,
+                            onClick = { hidden = if (on) hidden + kind.name else hidden - kind.name },
+                            label = { Text(kind.label) },
+                            leadingIcon = { AppIcon(kindIcon(kind), null, Modifier.size(16.dp)) },
+                            colors = FilterChipDefaults.filterChipColors(
+                                containerColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f),
+                                selectedContainerColor = kindColor(kind),
+                                selectedLabelColor = INK,
+                                selectedLeadingIconColor = INK,
+                            ),
+                        )
+                    }
+                    FilterChip(
+                        selected = false,
+                        onClick = { topicsFor = open },
+                        label = { Text("Lists") },
+                        colors = FilterChipDefaults.filterChipColors(containerColor = MaterialTheme.colorScheme.surface.copy(alpha = 0.88f)),
+                    )
+                }
+            } else if (picture == null) {
+                Text(
+                    "Tap a region to open it",
+                    style = MaterialTheme.typography.labelMedium.copy(shadow = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)),
+                    color = Color.White,
+                    modifier = Modifier.align(Alignment.CenterHorizontally),
+                )
             }
-        } else {
-            Text(
-                "Tap a region  ·  hold a label and drag to place it on your map",
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 8.dp, top = 4.dp),
-            )
         }
     }
 
-    picked?.let { region ->
-        ModalBottomSheet(onDismissRequest = { picked = null }) {
+    // ---------- Sheets ----------
+    val shownPin = pins.firstOrNull { it.key == pinSheet }
+    if (shownPin != null && open != null) {
+        ModalBottomSheet(onDismissRequest = { pinSheet = null }) {
+            Column(Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp)) {
+                Text((shownPin.place?.name ?: "Around ${open.name}").uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
+                Text(
+                    if (shownPin.place != null) "The pin marks the area, not the exact spot. Each page says where to look."
+                    else "These are somewhere in ${open.name}, at a place the map can't position yet. Each page says where to look.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 24.dp),
+                )
+                Spacer(Modifier.height(8.dp))
+                shownPin.entries.sortedBy { Kind.REGIONAL.indexOf(it.kind) }.forEach { entry ->
+                    Row(
+                        Modifier.fillMaxWidth().clickable { pinSheet = null; onOpenEntry(entry.id) }.padding(start = 12.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Checkbox(checked = entry.done, onCheckedChange = { done ->
+                            if (playthrough == 0L) needPlaythrough() else scope.launch { app.repo.setEntryDone(playthrough, entry.id, done) }
+                        })
+                        Column(Modifier.weight(1f).padding(vertical = 6.dp)) {
+                            Text(entry.kind.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = kindColor(entry.kind))
+                            Text(entry.title, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                            if (entry.summary.isNotBlank()) {
+                                Text(entry.summary, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    topicsFor?.let { region ->
+        ModalBottomSheet(onDismissRequest = { topicsFor = null }) {
             Column(Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp)) {
                 Text(region.name.uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
                 Text(region.tagline, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 24.dp))
                 Spacer(Modifier.height(12.dp))
                 Kind.REGIONAL.forEach { kind ->
                     val rows = placed.filter { it.kind == kind && it.region == region.name }
+                    // The story is always offered; a map group only when it has something in this region.
+                    if (rows.isEmpty() && kind != Kind.MISSION) return@forEach
                     Row(
-                        Modifier.fillMaxWidth().clickable { picked = null; onOpenList(kind, region.name) }.padding(horizontal = 24.dp, vertical = 14.dp),
+                        Modifier.fillMaxWidth().clickable { topicsFor = null; onOpenList(kind, region.name) }.padding(horizontal = 24.dp, vertical = 14.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         AppIcon(kindIcon(kind), null, Modifier.size(24.dp))
@@ -212,12 +314,13 @@ fun HomeScreen(
                             Text(kind.label, style = MaterialTheme.typography.titleMedium)
                             Text(kind.blurb, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
-                        Text(
-                            if (rows.isEmpty()) "—" else "${rows.count { it.done }}/${rows.size}",
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
+                        Text(if (rows.isEmpty()) "—" else "${rows.count { it.done }}/${rows.size}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         AppIcon(R.drawable.ic_chevron, null, Modifier.padding(start = 8.dp).size(20.dp))
+                    }
+                }
+                if (picture != null) {
+                    TextButton(onClick = { topicsFor = null; app.mapFile.delete(); app.settings.bumpMapVersion() }, modifier = Modifier.padding(horizontal = 12.dp)) {
+                        Text("Go back to the drawn map")
                     }
                 }
             }
@@ -225,111 +328,102 @@ fun HomeScreen(
     }
 }
 
+/**
+ * The drawn map with its camera. With no region open it shows the whole of Leonida with a name and a count on each
+ * region; with one open it flies in, fades the others, names the places and pins what is there.
+ */
 @Composable
-private fun PlaythroughCard(
-    active: Playthrough?,
-    missions: List<Entry>,
-    onOpenEntry: (Long) -> Unit,
-    onAskNext: () -> Unit,
-    onManage: () -> Unit,
-    onNew: () -> Unit,
-) {
-    Tile(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp)) {
-        if (active == null) {
-            Column(Modifier.padding(20.dp)) {
-                Text("START A PLAYTHROUGH", style = MaterialTheme.typography.titleLarge)
-                Text(
-                    "Say how you want to play and the build you're aiming for. The app then tracks where you are in the story for that run.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(12.dp))
-                Button(onClick = onNew) { Text("+ New Playthrough") }
+private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifier: Modifier, onOpenRegion: (Region) -> Unit, onOpenPin: (Pin) -> Unit) {
+    val measurer = rememberTextMeasurer()
+    val halo = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)
+    val regionLabel = MaterialTheme.typography.titleLarge.copy(fontSize = MaterialTheme.typography.titleSmall.fontSize, color = Color.White, shadow = halo)
+    val countLabel = MaterialTheme.typography.labelMedium.copy(color = Color.White, shadow = halo)
+    val countyLabel = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp, letterSpacing = 1.5.sp, color = Color.White.copy(alpha = 0.72f), shadow = halo)
+    val placeLabel = MaterialTheme.typography.labelMedium.copy(color = Color.White, shadow = halo)
+    val pinCount = MaterialTheme.typography.labelLarge.copy(color = INK)
+
+    val zoom by animateFloatAsState(open?.zoom ?: 1f, tween(450), label = "zoom")
+    val focusX by animateFloatAsState(open?.focus?.first ?: 0.5f, tween(450), label = "focusX")
+    val focusY by animateFloatAsState(open?.focus?.second ?: 0.5f, tween(450), label = "focusY")
+
+    // The tap handler is a long-lived coroutine, so it reads the current camera and pins through these.
+    val cameraParts by rememberUpdatedState(Triple(zoom, focusX, focusY))
+    val pinsNow by rememberUpdatedState(pins)
+    val openNow by rememberUpdatedState(open)
+    val openRegion by rememberUpdatedState(onOpenRegion)
+    val openPin by rememberUpdatedState(onOpenPin)
+
+    Canvas(
+        modifier.pointerInput(Unit) {
+            detectTapGestures { tap ->
+                val (z, fx, fy) = cameraParts
+                val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), z, fx, fy)
+                // A pin under the finger wins over the region beneath it.
+                val pin = pinsNow.map { it to (camera.at(it.at) - tap).let { d -> hypot(d.x, d.y) } }
+                    .filter { it.second <= 30.dp.toPx() }.minByOrNull { it.second }?.first
+                if (pin != null) {
+                    openPin(pin)
+                } else {
+                    val (x, y) = camera.toMap(tap)
+                    val region = Regions.at(x, y)
+                    if (region != null && region != openNow) openRegion(region)
+                }
             }
-            return@Tile
+        },
+    ) {
+        val camera = MapCamera(size, zoom, focusX, focusY)
+        drawLeonida(camera, open?.name)
+
+        fun label(text: String, style: TextStyle, centre: Offset, below: Float = 0f) {
+            val measured = measurer.measure(text, style)
+            val left = (centre.x - measured.size.width / 2f).coerceIn(4.dp.toPx(), (size.width - measured.size.width - 4.dp.toPx()).coerceAtLeast(4.dp.toPx()))
+            drawText(measured, topLeft = Offset(left, centre.y + below - if (below == 0f) measured.size.height / 2f else 0f))
         }
-        Column(Modifier.clickable(onClick = onManage).padding(start = 20.dp, end = 12.dp, top = 14.dp, bottom = 8.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text(active.name.uppercase(), style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                    val setup = listOf(active.style, active.build).filter { it.isNotBlank() }.joinToString("  ·  ")
-                    if (setup.isNotBlank()) Text(setup, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                }
-                AppIcon(R.drawable.ic_person, "Playthroughs", Modifier.padding(end = 8.dp).size(22.dp))
+
+        if (open == null) {
+            Regions.counties.forEach { (name, where) -> label(name.uppercase(), countyLabel, camera.at(where)) }
+            Regions.all.forEach { region ->
+                val rows = placed.filter { it.region == region.name }
+                val centre = camera.at(region.label)
+                label(region.name.uppercase(), regionLabel, centre)
+                if (rows.isNotEmpty()) label("${rows.count { it.done }}/${rows.size}", countLabel, centre, below = 10.dp.toPx())
             }
-            Spacer(Modifier.height(10.dp))
-            val done = missions.count { it.done }
-            SunsetBar(if (missions.isEmpty()) 0f else done.toFloat() / missions.size, Modifier.padding(end = 8.dp))
-            Spacer(Modifier.height(6.dp))
-            // Where the player is: the story list is in play order, so the first unticked mission is next.
-            val next = missions.firstOrNull { !it.done }
-            val last = missions.filter { it.done }.maxByOrNull { it.doneAt }
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        when {
-                            missions.isEmpty() -> "STORY NOT LISTED YET"
-                            next == null -> "STORY COMPLETE  ·  $done/${missions.size}"
-                            else -> "NEXT UP  ·  STORY $done/${missions.size}"
-                        },
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.primary,
-                    )
-                    Text(
-                        when {
-                            missions.isEmpty() -> "No missions listed yet. Add them in Story."
-                            next != null -> next.title
-                            else -> last?.title ?: ""
-                        },
-                        style = MaterialTheme.typography.titleMedium,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = if (next != null) Modifier.clickable { onOpenEntry(next.id) } else Modifier,
-                    )
-                    if (active.notes.isNotBlank()) Text(active.notes, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                }
-                TextButton(onClick = onAskNext) { Text("What next?") }
-            }
+            return@Canvas
+        }
+
+        // An open region: name every known place in it, then pin what the guide has there.
+        val pinned = pins.mapNotNull { it.place?.name }.toSet()
+        Places.all.filter { it.name !in pinned && Regions.at(it.x, it.y) == open }.forEach { place ->
+            val spot = camera.at(place.x to place.y)
+            drawCircle(Color.White.copy(alpha = 0.85f), 3.dp.toPx(), spot)
+            label(place.name, placeLabel.copy(color = Color.White.copy(alpha = 0.8f)), spot, below = 5.dp.toPx())
+        }
+        pins.forEach { pin ->
+            val spot = camera.at(pin.at)
+            val allDone = pin.entries.all { it.done }
+            // The pin takes the colour of whatever there is most of at that place.
+            val colour = kindColor(pin.entries.groupingBy { it.kind }.eachCount().maxBy { it.value }.key)
+            val radius = if (pin.entries.size > 9) 17.dp.toPx() else 14.dp.toPx()
+            drawCircle(Color(0x66000000), radius + 3.dp.toPx(), spot + Offset(0f, 2.dp.toPx()))
+            drawCircle(Color.White, radius + 2.dp.toPx(), spot)
+            drawCircle(colour.copy(alpha = if (allDone) 0.45f else 1f), radius, spot)
+            // The catch-all pin is ringed with dashes: it stands for the region, not for a spot.
+            if (pin.place == null) drawCircle(INK, radius - 3.dp.toPx(), spot, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))))
+            val count = measurer.measure(pin.entries.size.toString(), pinCount)
+            drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
+            label(pin.place?.name ?: "Around ${open.name}", placeLabel, spot, below = radius + 3.dp.toPx())
         }
     }
 }
 
-/** The map's rectangle inside a canvas of [size]: as large as fits, centred, with width over height of [aspect]. */
-private fun mapRect(size: Size, aspect: Float): Rect {
-    val width = minOf(size.width, size.height * aspect)
-    val height = width / aspect
-    return Rect(Offset((size.width - width) / 2, (size.height - height) / 2), Size(width, height))
-}
-
 /**
- * A path through [points], rounded with Catmull-Rom curves so a few dozen hand-placed points read as a coastline
- * or a road rather than a polygon. [place] maps the drawing's fractions to canvas pixels.
- */
-private fun smooth(points: Outline, closed: Boolean, place: (Pair<Float, Float>) -> Offset): Path {
-    val p = points.map(place)
-    val n = p.size
-    fun get(i: Int) = if (closed) p[Math.floorMod(i, n)] else p[i.coerceIn(0, n - 1)]
-    return Path().apply {
-        moveTo(p[0].x, p[0].y)
-        for (i in 0 until if (closed) n else n - 1) {
-            val a = get(i - 1); val b = get(i); val c = get(i + 1); val d = get(i + 2)
-            val c1 = b + (c - a) / 6f
-            val c2 = c - (d - b) / 6f
-            cubicTo(c1.x, c1.y, c2.x, c2.y, c.x, c.y)
-        }
-        if (closed) close()
-    }
-}
-
-/**
- * The home map. Without a picture it draws the app's own sketch and a tap is tested against the region outlines.
- * With the player's picture it draws that, with one label per region: a tap picks the nearest label, and a label
- * can be held and dragged to where that region really is on their map.
+ * The player's own picture as the map: one label per region, where a tap picks the nearest label and a label can be
+ * held and dragged to where that region really is on their map.
  */
 @Composable
-private fun RegionMap(
+private fun PictureMap(
     placed: List<Entry>,
-    image: ImageBitmap?,
+    image: ImageBitmap,
     saved: Map<String, Pair<Float, Float>>,
     modifier: Modifier,
     onPick: (Region) -> Unit,
@@ -338,24 +432,16 @@ private fun RegionMap(
     val measurer = rememberTextMeasurer()
     val labelStyle = MaterialTheme.typography.titleLarge.copy(fontSize = MaterialTheme.typography.titleSmall.fontSize, color = INK)
     val outline = MaterialTheme.colorScheme.background
-    // White capitals with a dark halo, the way place names sit on a printed map.
-    val halo = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)
-    val mapLabel = MaterialTheme.typography.titleLarge.copy(fontSize = MaterialTheme.typography.titleSmall.fontSize, color = Color.White, shadow = halo)
-    val mapCount = MaterialTheme.typography.labelMedium.copy(color = Color.White, shadow = halo)
-    val countyLabel = MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp, letterSpacing = 1.5.sp, color = Color.White.copy(alpha = 0.72f), shadow = halo)
-    val aspect = image?.let { it.width.toFloat() / it.height } ?: MAP_ASPECT
+    val aspect = image.width.toFloat() / image.height
     // A label being dragged, before it is saved on release.
     var dragging by remember { mutableStateOf<Pair<Region, Offset>?>(null) }
-    fun anchor(region: Region): Pair<Float, Float> =
-        dragging?.takeIf { it.first == region }?.second?.let { it.x to it.y } ?: saved[region.name] ?: region.label
 
     val pick by rememberUpdatedState(onPick)
     val move by rememberUpdatedState(onMove)
     val aspectNow by rememberUpdatedState(aspect)
-    val hasImage by rememberUpdatedState(image != null)
     // Read through state, not through a captured function: the gesture coroutines below outlive any one composition.
     val savedNow by rememberUpdatedState(saved)
-    val anchorNow = { region: Region -> dragging?.takeIf { it.first == region }?.second?.let { it.x to it.y } ?: savedNow[region.name] ?: region.label }
+    val anchor = { region: Region -> dragging?.takeIf { it.first == region }?.second?.let { it.x to it.y } ?: savedNow[region.name] ?: region.label }
     Canvas(
         modifier
             .pointerInput(Unit) {
@@ -363,25 +449,18 @@ private fun RegionMap(
                     val rect = mapRect(Size(size.width.toFloat(), size.height.toFloat()), aspectNow)
                     val x = (tap.x - rect.left) / rect.width
                     val y = (tap.y - rect.top) / rect.height
-                    val region = if (hasImage) {
-                        Regions.all.takeIf { x in 0f..1f && y in 0f..1f }?.minByOrNull { r -> anchorNow(r).let { hypot(it.first - x, it.second - y) } }
-                    } else {
-                        Regions.at(x, y)
-                    }
-                    region?.let { pick(it) }
+                    Regions.all.takeIf { x in 0f..1f && y in 0f..1f }?.minByOrNull { r -> anchor(r).let { hypot(it.first - x, it.second - y) } }?.let { pick(it) }
                 }
             }
             .pointerInput(Unit) {
                 detectDragGesturesAfterLongPress(
                     onDragStart = { start ->
-                        if (hasImage) {
-                            val rect = mapRect(Size(size.width.toFloat(), size.height.toFloat()), aspectNow)
-                            val x = (start.x - rect.left) / rect.width
-                            val y = (start.y - rect.top) / rect.height
-                            Regions.all.minByOrNull { r -> anchorNow(r).let { hypot(it.first - x, it.second - y) } }
-                                ?.takeIf { r -> anchorNow(r).let { hypot((it.first - x) * rect.width, (it.second - y) * rect.height) } < 56.dp.toPx() }
-                                ?.let { dragging = it to Offset(x, y) }
-                        }
+                        val rect = mapRect(Size(size.width.toFloat(), size.height.toFloat()), aspectNow)
+                        val x = (start.x - rect.left) / rect.width
+                        val y = (start.y - rect.top) / rect.height
+                        Regions.all.minByOrNull { r -> anchor(r).let { hypot(it.first - x, it.second - y) } }
+                            ?.takeIf { r -> anchor(r).let { hypot((it.first - x) * rect.width, (it.second - y) * rect.height) } < 56.dp.toPx() }
+                            ?.let { dragging = it to Offset(x, y) }
                     },
                     onDrag = { change, amount ->
                         change.consume()
@@ -396,86 +475,22 @@ private fun RegionMap(
             },
     ) {
         val rect = mapRect(size, aspect)
-        fun at(point: Pair<Float, Float>) = Offset(rect.left + point.first * rect.width, rect.top + point.second * rect.height)
-
-        if (image != null) {
-            drawImage(image, dstOffset = IntOffset(rect.left.roundToInt(), rect.top.roundToInt()), dstSize = IntSize(rect.width.roundToInt(), rect.height.roundToInt()))
-            Regions.all.forEachIndexed { index, region ->
-                val rows = placed.filter { it.region == region.name }
-                val text = region.name.uppercase() + if (rows.isEmpty()) "" else "  ${rows.count { it.done }}/${rows.size}"
-                val label = measurer.measure(text, labelStyle)
-                val centre = at(anchor(region))
-                val pad = Offset(10.dp.toPx(), 5.dp.toPx())
-                val box = Size(label.size.width + pad.x * 2, label.size.height + pad.y * 2)
-                val corner = Offset(
-                    (centre.x - box.width / 2).coerceIn(0f, (size.width - box.width).coerceAtLeast(0f)),
-                    (centre.y - box.height / 2).coerceIn(0f, (size.height - box.height).coerceAtLeast(0f)),
-                )
-                val lifted = dragging?.first == region
-                drawRoundRect(outline, corner - Offset(2.dp.toPx(), 2.dp.toPx()), Size(box.width + 4.dp.toPx(), box.height + 4.dp.toPx()), CornerRadius(box.height))
-                drawRoundRect(REGION_COLORS[index % REGION_COLORS.size].copy(alpha = if (lifted) 0.7f else 1f), corner, box, CornerRadius(box.height))
-                drawText(label, topLeft = corner + pad)
-            }
-            return@Canvas
-        }
-
-        // The drawn map, back to front: sea, shallows around every coast, land tinted by region, relief, water,
-        // built-up areas, roads, then the names.
-        fun closed(shape: Outline) = smooth(shape, true, ::at)
-        fun line(shape: Outline) = smooth(shape, false, ::at)
-        fun straight(shape: Outline) = Path().apply {
-            shape.forEachIndexed { i, point -> at(point).let { if (i == 0) moveTo(it.x, it.y) else lineTo(it.x, it.y) } }
-            close()
-        }
-        val coast = closed(Regions.coast)
-        val islands = (Regions.all.flatMap { it.shapes } + Regions.islets).map(::closed)
-
-        clipPath(Path().apply { addRoundRect(RoundRect(Rect(Offset.Zero, size), CornerRadius(22.dp.toPx()))) }) {
-            drawRect(Brush.verticalGradient(listOf(SEA, SEA_DEEP)))
-            (islands + coast).forEach { drawPath(it, SHALLOWS, style = Stroke(26.dp.toPx())) }
-            (islands + coast).forEach { drawPath(it, SHALLOWS_NEAR, style = Stroke(10.dp.toPx())) }
-
-            // Bridges and the Keys causeway run under the islands they join.
-            Regions.bridges.forEach { drawPath(line(it), ROAD, style = Stroke(1.6.dp.toPx())) }
-            Regions.islets.forEach { drawPath(closed(it), LAND_COLORS[0]); drawPath(closed(it), SAND, style = Stroke(1.5.dp.toPx())) }
-            Regions.all.forEachIndexed { index, region ->
-                region.shapes.forEach {
-                    // Vice City's beach and bay islands are built up, so they take the city colour rather than the land's.
-                    drawPath(closed(it), if (region.name == "Vice City") CITY else LAND_COLORS[index])
-                    drawPath(closed(it), SAND, style = Stroke(1.5.dp.toPx()))
-                }
-            }
-
-            clipPath(coast) {
-                Regions.all.forEachIndexed { index, region -> if (region.area.isNotEmpty()) drawPath(straight(region.area), LAND_COLORS[index]) }
-                Regions.highlands.forEach { drawPath(closed(it), HIGHLAND) }
-                Regions.ridges.forEach { drawPath(line(it), RIDGE, style = Stroke(2.dp.toPx(), cap = StrokeCap.Round)) }
-                Regions.urban.forEach { drawPath(closed(it), URBAN) }
-                Regions.water.forEach { drawPath(closed(it), SEA); drawPath(closed(it), SHALLOWS_NEAR, style = Stroke(1.2.dp.toPx())) }
-                Regions.airfields.forEach { drawPath(closed(it), APRON) }
-                Regions.roads.forEach { drawPath(line(it), ROAD, style = Stroke(1.6.dp.toPx(), cap = StrokeCap.Round)) }
-                // Region boundaries, faint, so the tappable areas can be told apart.
-                Regions.all.forEach { region -> if (region.area.isNotEmpty()) drawPath(straight(region.area), Color.White.copy(alpha = 0.28f), style = Stroke(1.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f)))) }
-            }
-            Regions.runways.forEach { drawLine(Color.White, at(it[0]), at(it[1]), 2.dp.toPx(), StrokeCap.Round) }
-            drawPath(coast, SAND, style = Stroke(1.8.dp.toPx()))
-
-            Regions.counties.forEach { (name, where) ->
-                val text = measurer.measure(name.uppercase(), countyLabel)
-                val centre = at(where)
-                drawText(text, topLeft = Offset(centre.x - text.size.width / 2f, centre.y - text.size.height / 2f))
-            }
-            Regions.all.forEach { region ->
-                val rows = placed.filter { it.region == region.name }
-                val name = measurer.measure(region.name.uppercase(), mapLabel)
-                val centre = at(region.label)
-                val left = (centre.x - name.size.width / 2f).coerceIn(4.dp.toPx(), (size.width - name.size.width - 4.dp.toPx()).coerceAtLeast(4.dp.toPx()))
-                drawText(name, topLeft = Offset(left, centre.y - name.size.height / 2f))
-                if (rows.isNotEmpty()) {
-                    val count = measurer.measure("${rows.count { it.done }}/${rows.size}", mapCount)
-                    drawText(count, topLeft = Offset(left + (name.size.width - count.size.width) / 2f, centre.y + name.size.height / 2f - 2.dp.toPx()))
-                }
-            }
+        drawImage(image, dstOffset = IntOffset(rect.left.roundToInt(), rect.top.roundToInt()), dstSize = IntSize(rect.width.roundToInt(), rect.height.roundToInt()))
+        Regions.all.forEachIndexed { index, region ->
+            val rows = placed.filter { it.region == region.name }
+            val text = region.name.uppercase() + if (rows.isEmpty()) "" else "  ${rows.count { it.done }}/${rows.size}"
+            val label = measurer.measure(text, labelStyle)
+            val (ax, ay) = anchor(region)
+            val centre = Offset(rect.left + ax * rect.width, rect.top + ay * rect.height)
+            val pad = Offset(10.dp.toPx(), 5.dp.toPx())
+            val box = Size(label.size.width + pad.x * 2, label.size.height + pad.y * 2)
+            val corner = Offset(
+                (centre.x - box.width / 2).coerceIn(0f, (size.width - box.width).coerceAtLeast(0f)),
+                (centre.y - box.height / 2).coerceIn(0f, (size.height - box.height).coerceAtLeast(0f)),
+            )
+            drawRoundRect(outline, corner - Offset(2.dp.toPx(), 2.dp.toPx()), Size(box.width + 4.dp.toPx(), box.height + 4.dp.toPx()), CornerRadius(box.height))
+            drawRoundRect(REGION_COLORS[index % REGION_COLORS.size].copy(alpha = if (dragging?.first == region) 0.7f else 1f), corner, box, CornerRadius(box.height))
+            drawText(label, topLeft = corner + pad)
         }
     }
 }
