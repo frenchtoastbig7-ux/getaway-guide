@@ -20,7 +20,7 @@ Releases are signed by Sovereign Edge Inc. with this certificate (SHA-256):
 
 | Map | Now | Walkthrough | Setup |
 | --- | --- | --- | --- |
-| ![The map](docs/home.png) | ![The Now tab](docs/now.png) | ![A walkthrough with its sketch map](docs/walkthrough-map.png) | ![Playthrough setup](docs/setup-summary.png) |
+| ![The map](docs/home.png) | ![The Now tab](docs/now.png) | ![A walkthrough with its site map](docs/walkthrough-map.png) | ![Playthrough setup](docs/setup-summary.png) |
 
 - **Map (home).** A hand-drawn map of Leonida fills the screen. Tap a region to zoom in: the places in it are named
   and everything the guide knows there is pinned to the town or landmark its text mentions. Pins mark the area, not
@@ -32,8 +32,10 @@ Releases are signed by Sovereign Edge Inc. with this certificate (SHA-256):
   tick off.
 - **Play mode.** A walkthrough one objective at a time in large type, with the screen kept awake. Finishing a mission
   moves the story on to the next.
-- **Sketch maps.** Missions and Illegal Operations hideouts carry a small schematic: the places the steps name, and the
-  route through them as numbered stops. They are pieced together from written guides and are not to scale.
+- **Site maps.** Missions and Illegal Operations hideouts carry a small map of the place the objective happens: the
+  real building outlines, roads and shoreline, north up and to scale, with the route as numbered stops. Outlines are
+  traced from the community map at [gtadb.org](https://gtadb.org) (CC BY 4.0); which building is which, and the
+  route, are read from written guides, and each map says what is uncertain.
 - **Playthroughs.** A guided setup asks how you want to play, which of the game's map groups you are going after, the
   Criminal Profile you are steering each character toward (quiet or loud), the stats to keep up, and how much the guide
   should say. Ticks are kept per playthrough.
@@ -63,8 +65,9 @@ The pack is built from the research files in `content/` with `tools/build_pack.p
 content/explore.json content/operations.json content/reference.json`. Every row there was written for this app, in its own words, from public
 guides and wikis, and carries its sources and a confidence. The build drops low-confidence rows, marks single-source
 ones on the page, and lists sources under each write-up. `tools/overlap_check.py` checks that text is in the
-repository's own words; `tools/check_maps.py` and `tools/check_builds.py` validate the sketch maps in `content/maps/`
-and the build advice in `content/builds/`. Nothing is filled in by guessing: a mission with no confirmed
+repository's own words; `tools/site_map.py` traces the site maps in `content/sites/` from the community map (see
+`content/sites/README.md`); `tools/check_maps.py` and `tools/check_builds.py` validate them and the build advice in
+`content/builds/`. Nothing is filled in by guessing: a mission with no confirmed
 region has none, and a mission with no confirmed walkthrough has none.
 
 Players can add their own entries and write or edit the notes on any page.

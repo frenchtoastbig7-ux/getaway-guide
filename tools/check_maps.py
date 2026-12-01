@@ -37,7 +37,32 @@ def step_counts() -> dict:
 
 
 def problems(entry: dict, steps: int) -> list:
-    out, m = [], entry.get("map") or {}
+    out = []
+    site = "span" in entry
+    # A site row (content/sites) carries its map fields at the top level, plus the steps that happen elsewhere.
+    m = entry if site else (entry.get("map") or {})
+    areas, points = m.get("areas", []), m.get("points", [])
+    if site:
+        if not all(isinstance(entry.get(k), (int, float)) for k in ("x", "y", "span")) or not 40 <= entry["span"] <= 600:
+            out.append("site needs x, y and a span of 40 to 600 metres")
+        if not entry.get("site"):
+            out.append("site needs a name")
+        if entry.get("confidence") not in ("high", "medium"):
+            out.append("site confidence must be high or medium (leave uncertain places out)")
+        for label in m.get("labels", []):
+            if len(label.get("t", "")) > 22 or not (0 <= label.get("x", -1) <= W and 0 <= label.get("y", -1) <= H):
+                out.append(f"bad label {label}")
+        for label in m.get("labels", []):
+            # A label is drawn centred on its spot, roughly 1.5 grid units per letter and 4 tall; no stop may sit on it.
+            half = max(len(label.get("t", "")) * 0.75, 3) + 5
+            for p in points:
+                try:
+                    if abs(p["x"] - label["x"]) < half and abs(p["y"] - label["y"]) < 7.5:
+                        out.append(f"label {label.get('t')!r} is under the stop for steps {p.get('steps')}")
+                except (KeyError, TypeError):
+                    pass
+        if not 1 <= len(m.get("labels", [])) <= 8:
+            out.append("a site map has 1 to 8 labels")
     areas, points = m.get("areas", []), m.get("points", [])
     if len(areas) > 8:
         out.append(f"{len(areas)} areas (max 8)")
@@ -61,6 +86,10 @@ def problems(entry: dict, steps: int) -> list:
             out.append(f"point missing x/y: {p.get('steps')}")
         if len(p.get("label", "")) > 14:
             out.append(f"point label too long: {p.get('label')!r}")
+    if site:
+        seen = sorted(seen + m.get("off", []))
+        if not points:
+            out.append("no step happens on the site")
     if seen != list(range(1, steps + 1)):
         out.append(f"steps on the map are {seen}, the walkthrough has 1..{steps}")
     for i, a in enumerate(points):

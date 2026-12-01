@@ -1,0 +1,947 @@
+[
+ {
+  "kind": "ROBBERY",
+  "title": "Kingpin Bowling (Kolt & Associates)",
+  "site": "Kingpin Bowling",
+  "x": -6334,
+  "y": 3290,
+  "span": 70,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "bowling alley",
+    "x": 50,
+    "y": 8
+   },
+   {
+    "t": "yard",
+    "x": 72,
+    "y": 52
+   },
+   {
+    "t": "road",
+    "x": 24,
+    "y": 20
+   },
+   {
+    "t": "lanes",
+    "x": 46,
+    "y": 40
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2
+    ],
+    "x": 67,
+    "y": 36,
+    "label": "side door"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 51,
+    "y": 30,
+    "label": "main hall"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 56,
+    "y": 43,
+    "label": "watch"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 56,
+    "y": 17,
+    "label": "shotgun"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 45,
+    "y": 16,
+    "label": "safe 0300"
+   },
+   {
+    "steps": [
+     7
+    ],
+    "x": 70,
+    "y": 22,
+    "label": "side exit"
+   }
+  ],
+  "off": [
+   1
+  ],
+  "note": "We took the building at the marker as the alley; a bigger box stands 65 m south-west. Which wall has the side door, and where the yard and fence gap are, is our reading; rooms are placed by compass corner."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Stash House (Kolt & Associates)",
+  "site": "Stash House",
+  "x": -6360,
+  "y": 4328,
+  "span": 60,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "stash house",
+    "x": 70,
+    "y": 38
+   },
+   {
+    "t": "neighbour",
+    "x": 80,
+    "y": 10
+   },
+   {
+    "t": "street",
+    "x": 12,
+    "y": 30
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 30,
+    "y": 32,
+    "label": "way in"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 46,
+    "y": 36,
+    "label": "kitchen"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 52,
+    "y": 46,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 42,
+    "y": 48,
+    "label": "wall vent"
+   }
+  ],
+  "off": [],
+  "note": "Two houses sit about 20 m from the marker; we picked the regular one to the south. No guide gives the way in or the room layout, so the door side and the three stops inside are only spread over the footprint."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Watson Bay Safehouse (La Polilla Negra)",
+  "site": "Watson Bay Safehouse",
+  "x": -4578,
+  "y": -2945,
+  "span": 110,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "house",
+    "x": 47,
+    "y": 11
+   },
+   {
+    "t": "North Heron River",
+    "x": 16,
+    "y": 46
+   },
+   {
+    "t": "drive",
+    "x": 86,
+    "y": 62
+   },
+   {
+    "t": "pool side",
+    "x": 30,
+    "y": 22
+   }
+  ],
+  "areas": [
+   {
+    "label": "gate guards",
+    "kind": "hazard",
+    "x": 68,
+    "y": 44,
+    "w": 12,
+    "h": 8
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 31,
+    "y": 34,
+    "label": "tarp climb"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 59,
+    "y": 27,
+    "label": "outside stairs"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 51,
+    "y": 19,
+    "label": "VF-G1"
+   },
+   {
+    "steps": [
+     4,
+     5
+    ],
+    "x": 42,
+    "y": 24,
+    "label": "kitchen safe"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 60,
+    "y": 40,
+    "label": "garage truck"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Guards either side of the gate"
+   }
+  ],
+  "note": "Only the house is drawn; fence, pool, shed and garage are not on the map. The tarp spot on the river side, the stairs side, the gate on the drive and the room positions are our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Palmer Fishing Warehouse (La Polilla Negra)",
+  "site": "Palmer Fishing Warehouse",
+  "x": -5372,
+  "y": -3125,
+  "span": 110,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "warehouse",
+    "x": 77,
+    "y": 50
+   },
+   {
+    "t": "second warehouse",
+    "x": 33,
+    "y": 44
+   },
+   {
+    "t": "docks",
+    "x": 62,
+    "y": 14
+   },
+   {
+    "t": "island road",
+    "x": 22,
+    "y": 40
+   },
+   {
+    "t": "shed",
+    "x": 14,
+    "y": 64
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 47,
+    "y": 52,
+    "label": "way in"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 58,
+    "y": 45,
+    "label": "computer"
+   },
+   {
+    "steps": [
+     3,
+     4
+    ],
+    "x": 66,
+    "y": 38,
+    "label": "rifle + safe"
+   }
+  ],
+  "off": [],
+  "note": "The marker sits on the smaller of two warehouses by the docks, so we drew the loot there; it may be the larger. No guide gives the approach, and the computer and upstairs room spots are only spread over the footprint."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Hog Stars Garage (Final Chapter)",
+  "site": "Hog Stars Garage",
+  "x": -2768,
+  "y": 4068,
+  "span": 90,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "garage",
+    "x": 24,
+    "y": 20
+   },
+   {
+    "t": "car wash",
+    "x": 90,
+    "y": 25
+   },
+   {
+    "t": "street",
+    "x": 74,
+    "y": 48
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 66,
+    "y": 24,
+    "label": "round the back"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 38,
+    "y": 30,
+    "label": "roof hatch"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 30,
+    "y": 44,
+    "label": "shotgun"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 46,
+    "y": 50,
+    "label": "safe"
+   }
+  ],
+  "off": [],
+  "note": "The big building at the marker is the garage. Calling the long building across the street the car wash is our reading, and the hatch, shotgun table and safe are only spread over the footprint; guides give no layout."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Irons Building Supply (Final Chapter)",
+  "site": "Irons Building Supply",
+  "x": -3026,
+  "y": 3960,
+  "span": 80,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "warehouse",
+    "x": 74,
+    "y": 30
+   },
+   {
+    "t": "yard",
+    "x": 33,
+    "y": 24
+   },
+   {
+    "t": "road",
+    "x": 17,
+    "y": 44
+   },
+   {
+    "t": "rail side",
+    "x": 82,
+    "y": 54
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 52,
+    "y": 9,
+    "label": "ladder up"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 37,
+    "y": 52,
+    "label": "open garage"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 51,
+    "y": 44,
+    "label": "lounge safe"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 53,
+    "y": 22,
+    "label": "KVGA-12"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 36,
+    "y": 36,
+    "label": "Nightblade"
+   }
+  ],
+  "off": [],
+  "note": "The warehouse is the building at the marker, with the north ladder and north room at its north end. Putting the yard and open garage on the west, road side is our reading; the lounge spot is approximate."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Sound4Sound Studio (San4San)",
+  "site": "Sound4Sound Studio",
+  "x": -397,
+  "y": 1921,
+  "span": 100,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "studio",
+    "x": 51,
+    "y": 12
+   },
+   {
+    "t": "back car park",
+    "x": 15,
+    "y": 53
+   },
+   {
+    "t": "alley",
+    "x": 44,
+    "y": 59
+   },
+   {
+    "t": "street",
+    "x": 77,
+    "y": 60
+   },
+   {
+    "t": "highway ramps",
+    "x": 14,
+    "y": 8
+   }
+  ],
+  "areas": [
+   {
+    "label": "garage guards",
+    "kind": "hazard",
+    "x": 67,
+    "y": 33,
+    "w": 10,
+    "h": 13
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 31,
+    "y": 40,
+    "label": "back gate"
+   },
+   {
+    "steps": [
+     2,
+     6
+    ],
+    "x": 43,
+    "y": 34,
+    "label": "workroom"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 50,
+    "y": 46,
+    "label": "stage"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 59,
+    "y": 28,
+    "label": "K17"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 48,
+    "y": 23,
+    "label": "studio safe"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Two guards by the open garage"
+   }
+  ],
+  "note": "The studio is the big building at the marker. Taking the west car park as the back, the east street as the front with the garage, and the south strip as the alley is our reading; rooms inside are approximate."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "JanJak's Garage (San4San)",
+  "site": "JanJak's Garage",
+  "x": -1268,
+  "y": 1183,
+  "span": 100,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "garage block",
+    "x": 52,
+    "y": 10
+   },
+   {
+    "t": "south alley",
+    "x": 30,
+    "y": 62
+   },
+   {
+    "t": "east street",
+    "x": 86,
+    "y": 20
+   },
+   {
+    "t": "next building",
+    "x": 14,
+    "y": 22
+   }
+  ],
+  "areas": [
+   {
+    "label": "east gate",
+    "kind": "hazard",
+    "x": 69,
+    "y": 38,
+    "w": 9,
+    "h": 12
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 50,
+    "y": 60,
+    "label": "alley gate"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 60,
+    "y": 48,
+    "label": "workshop door"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 47,
+    "y": 41,
+    "label": "Cash Only"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 42,
+    "y": 29,
+    "label": "fridge note"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 53,
+    "y": 26,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 73,
+    "y": 32,
+    "label": "gate panel"
+   },
+   {
+    "steps": [
+     7
+    ],
+    "x": 61,
+    "y": 36,
+    "label": "pink Tulip"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "East gate: guard and dog"
+   }
+  ],
+  "note": "The marker is on the north edge of this block; the map draws yard and workshop as one outline, so we may have the wrong neighbour. Gate spots follow the guide's compass sides; rooms are only spread out."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Illegal Sneaker Trade (San4San)",
+  "site": "Drip Drops",
+  "x": -996,
+  "y": 1507,
+  "span": 120,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "Drip Drops block",
+    "x": 42,
+    "y": 62
+   },
+   {
+    "t": "alley",
+    "x": 55,
+    "y": 14
+   },
+   {
+    "t": "upstairs rooms",
+    "x": 80,
+    "y": 52
+   },
+   {
+    "t": "street",
+    "x": 15,
+    "y": 62
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 34,
+    "y": 32,
+    "label": "shop clerk"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 46,
+    "y": 36,
+    "label": "back-room safe"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 62,
+    "y": 50,
+    "label": "stairs"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 63,
+    "y": 36,
+    "label": "safe 4124"
+   }
+  ],
+  "off": [],
+  "note": "Drip Drops is in the long block at the marker and the building across the alley to the east fits the second safe. Where the shop sits along the block, its street side and the third door upstairs are our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Kamar Devon Community Center (PTT Youngin$)",
+  "site": "Kamar Devon Community Center",
+  "x": -1686,
+  "y": -1962,
+  "span": 55,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "main hall",
+    "x": 55,
+    "y": 8
+   },
+   {
+    "t": "side building",
+    "x": 64,
+    "y": 52
+   },
+   {
+    "t": "paved path",
+    "x": 62,
+    "y": 31
+   },
+   {
+    "t": "front, street side",
+    "x": 16,
+    "y": 14
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2,
+     6
+    ],
+    "x": 22,
+    "y": 31,
+    "label": "wall gap"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 38,
+    "y": 35,
+    "label": "side door"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 48,
+    "y": 50,
+    "label": "kitchen K17"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 40,
+    "y": 45,
+    "label": "watch"
+   }
+  ],
+  "off": [
+   1
+  ],
+  "note": "Two outlines stand at the marker. We read the path as running between them and the side door as into the smaller southern one, where the marker sits; it may be the larger hall. Room spots are approximate."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Nova Auto Junkyard (M7)",
+  "site": "Nova Auto Junkyard",
+  "x": -2490,
+  "y": -3398,
+  "span": 80,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "garage + office",
+    "x": 80,
+    "y": 47
+   },
+   {
+    "t": "shed",
+    "x": 62,
+    "y": 10
+   },
+   {
+    "t": "yard",
+    "x": 32,
+    "y": 38
+   },
+   {
+    "t": "highway",
+    "x": 90,
+    "y": 30
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 24,
+    "y": 30,
+    "label": "fence climb"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 46,
+    "y": 42,
+    "label": "side door"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 57,
+    "y": 44,
+    "label": "meth table"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 58,
+    "y": 54,
+    "label": "safe 7777"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 47,
+    "y": 58,
+    "label": "lowrider"
+   }
+  ],
+  "off": [],
+  "note": "The yard at the marker is the junkyard, and its biggest, south-east building fits the garage with office. Where the fence can be climbed and which wall has the side door are our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Manatee Motel (Kingfishers)",
+  "site": "Manatee Motel",
+  "x": -3013,
+  "y": -4115,
+  "span": 90,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "motel block",
+    "x": 62,
+    "y": 28
+   },
+   {
+    "t": "forecourt",
+    "x": 48,
+    "y": 53
+   },
+   {
+    "t": "outbuilding",
+    "x": 14,
+    "y": 24
+   }
+  ],
+  "areas": [
+   {
+    "label": "tiger room",
+    "kind": "hazard",
+    "x": 34,
+    "y": 25,
+    "w": 12,
+    "h": 9
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2
+    ],
+    "x": 32,
+    "y": 39,
+    "label": "shoot from out"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 41,
+    "y": 30,
+    "label": "first room"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 52,
+    "y": 36,
+    "label": "other rooms"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 63,
+    "y": 42,
+    "label": "Laird 350"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 62,
+    "y": 56,
+    "label": "drive off"
+   }
+  ],
+  "off": [
+   1
+  ],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Tiger loose in the rooms"
+   }
+  ],
+  "note": "The long block at the marker is the motel. That the doors face the paved forecourt to the south, and that the first room is at the west end with the rifle room further east, is our reading."
+ }
+]

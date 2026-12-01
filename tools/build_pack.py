@@ -32,11 +32,26 @@ def host(url: str) -> str:
 def main() -> None:
     version = int(sys.argv[1])
     maps = {}
-    for path in sorted((Path(__file__).resolve().parent.parent / "content/maps").glob("*.json")):
+    # The box sketches in content/maps are no longer shipped: they drew a whole journey from descriptions. They stay in
+    # the repository as the record of which entries wanted a map.
+    # Site maps replace sketches: the real outlines of the place the objective happens (see tools/site_map.py).
+    sites_dir = Path(__file__).resolve().parent.parent / "content/sites"
+    shapes = json.loads((sites_dir / "shapes.json").read_text()) if (sites_dir / "shapes.json").exists() else {}
+    sited = 0
+    for path in sorted(sites_dir.glob("*.json")):
+        if path.name == "shapes.json":
+            continue
         for item in json.loads(path.read_text()):
-            # A sketch with fewer than two places says nothing a sentence does not (phone errands, for one).
-            if item.get("map") and len(item["map"].get("areas", [])) >= 2:
-                maps[(item.get("kind"), item.get("title"))] = item["map"]
+            traced = shapes.get(f'{item["x"]:.0f},{item["y"]:.0f},{item["span"]:.0f}')
+            if not traced or not item.get("points"):
+                continue
+            maps[(item.get("kind"), item.get("title"))] = {
+                "site": item.get("site", ""), "span": item["span"], "shapes": traced,
+                "labels": item.get("labels", []), "areas": item.get("areas", []), "points": item["points"],
+                "legend": item.get("legend", []), "note": item.get("note", ""),
+            }
+            sited += 1
+    print(f"{sited} site maps")
     mapped = 0
     builds = {}
     for path in sorted((Path(__file__).resolve().parent.parent / "content/builds").glob("*.json")):

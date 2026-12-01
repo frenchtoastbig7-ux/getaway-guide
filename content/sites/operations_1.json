@@ -1,0 +1,25 @@
+[
+ {
+  "kind": "ROBBERY", "title": "Brooks Boatworks (Kolt & Associates)",
+  "site": "Brooks Boatworks", "x": -6557, "y": 4338, "span": 110, "confidence": "medium",
+  "labels": [
+   {"t": "main warehouse", "x": 40, "y": 30},
+   {"t": "grey office", "x": 76, "y": 18},
+   {"t": "first building", "x": 49, "y": 54},
+   {"t": "water", "x": 16, "y": 12},
+   {"t": "road in", "x": 80, "y": 62}
+  ],
+  "areas": [
+   {"label": "main gate", "kind": "hazard", "x": 61, "y": 48, "w": 11, "h": 6}
+  ],
+  "points": [
+   {"steps": [1], "x": 50, "y": 63, "label": "fence climb"},
+   {"steps": [2], "x": 39, "y": 46},
+   {"steps": [3], "x": 64, "y": 26, "label": "wall map"},
+   {"steps": [4], "x": 57, "y": 38, "label": "safe"},
+   {"steps": [5], "x": 27, "y": 53, "label": "pickup"}
+  ],
+  "legend": [{"kind": "hazard", "label": "Guarded gate: go round it"}],
+  "note": "Guides agree on a big warehouse, an office across the yard on the east side and a first building by the barrels; matching them to these outlines is our reading."
+ }
+]

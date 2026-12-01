@@ -1,0 +1,941 @@
+[
+ {
+  "kind": "ROBBERY",
+  "title": "Saber Shipping Facility (Guardia Brothers)",
+  "site": "Saber Shipping Facility",
+  "x": -1546,
+  "y": 590,
+  "span": 130,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "warehouse",
+    "x": 70,
+    "y": 16
+   },
+   {
+    "t": "river",
+    "x": 88,
+    "y": 24
+   },
+   {
+    "t": "access road",
+    "x": 42,
+    "y": 7
+   }
+  ],
+  "areas": [
+   {
+    "label": "main gate",
+    "kind": "hazard",
+    "x": 27,
+    "y": 20,
+    "w": 10,
+    "h": 8
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 33,
+    "y": 40,
+    "label": "containers"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 46,
+    "y": 29,
+    "label": "roof door"
+   },
+   {
+    "steps": [
+     3,
+     4
+    ],
+    "x": 56,
+    "y": 27,
+    "label": "office"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 55,
+    "y": 38,
+    "label": "SMG"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 46,
+    "y": 50,
+    "label": "truck bay"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Guarded gate: climb instead"
+   }
+  ],
+  "note": "The big box at the marker is the warehouse. The gate at the end of the north-west access road, the container climb and the spots inside are our reading, spread over the footprint."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Casa Guardia (Guardia Brothers)",
+  "site": "Casa Guardia",
+  "x": -1124,
+  "y": 388,
+  "span": 90,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "Casa Guardia",
+    "x": 58,
+    "y": 27
+   },
+   {
+    "t": "highway ramps",
+    "x": 80,
+    "y": 10
+   },
+   {
+    "t": "street",
+    "x": 14,
+    "y": 59
+   },
+   {
+    "t": "rear yard",
+    "x": 18,
+    "y": 14
+   }
+  ],
+  "areas": [
+   {
+    "label": "front gate",
+    "kind": "hazard",
+    "x": 34,
+    "y": 51,
+    "w": 12,
+    "h": 8
+   },
+   {
+    "label": "orange Schafter",
+    "kind": "pickup",
+    "x": 32,
+    "y": 9,
+    "w": 12,
+    "h": 10
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 27,
+    "y": 48,
+    "label": "ladder"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 38,
+    "y": 25,
+    "label": "watch"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 40,
+    "y": 35,
+    "label": "safe 1965"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 36,
+    "y": 44,
+    "label": "FRA rifle"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 40,
+    "y": 55,
+    "label": "open gate"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 38,
+    "y": 14,
+    "label": "Schafter"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Front gate: open before car"
+   },
+   {
+    "kind": "pickup",
+    "label": "Nightlight Schafter"
+   }
+  ],
+  "note": "We take the box at the marker as the house; the U-shaped block to its east is the other candidate. Gate on the south, yard on the north and the room spots are our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Saber Shipping Yard (Guardia Brothers)",
+  "site": "Saber Shipping Yard",
+  "x": -1411,
+  "y": 192,
+  "span": 120,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "warehouse",
+    "x": 62,
+    "y": 38
+   },
+   {
+    "t": "blue building",
+    "x": 48,
+    "y": 65
+   },
+   {
+    "t": "river",
+    "x": 10,
+    "y": 30
+   },
+   {
+    "t": "dock",
+    "x": 27,
+    "y": 61
+   },
+   {
+    "t": "main road",
+    "x": 83,
+    "y": 24
+   },
+   {
+    "t": "neighbouring sheds",
+    "x": 48,
+    "y": 18
+   }
+  ],
+  "areas": [
+   {
+    "label": "main gate",
+    "kind": "hazard",
+    "x": 72,
+    "y": 42,
+    "w": 8,
+    "h": 7
+   },
+   {
+    "label": "Cherry Bomb Chino",
+    "kind": "pickup",
+    "x": 60,
+    "y": 44,
+    "w": 11,
+    "h": 8
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 77,
+    "y": 53,
+    "label": "gap"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 27,
+    "y": 50,
+    "label": "walkway"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 35,
+    "y": 42,
+    "label": "ES18"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 46,
+    "y": 43,
+    "label": "safe 8046"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 66,
+    "y": 48,
+    "label": "red car"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Main gate: use the gap beside"
+   },
+   {
+    "kind": "pickup",
+    "label": "Cherry Bomb Chino (red car)"
+   }
+  ],
+  "note": "Our reading: the dead-end lane is the yard with its gate at the main road, the shed at the marker is the warehouse and the block south of the lane the blue building. The map does not confirm which is which."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Exotic Animals Front (Three Sheets Liquor)",
+  "site": "Three Sheets Liquor",
+  "x": -2466,
+  "y": -5983,
+  "span": 70,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "Three Sheets Liquor",
+    "x": 42,
+    "y": 8
+   },
+   {
+    "t": "alley",
+    "x": 17,
+    "y": 31
+   },
+   {
+    "t": "back lot",
+    "x": 72,
+    "y": 50
+   },
+   {
+    "t": "highway side",
+    "x": 11,
+    "y": 8
+   }
+  ],
+  "areas": [
+   {
+    "label": "armed thugs",
+    "kind": "hazard",
+    "x": 58,
+    "y": 21,
+    "w": 28,
+    "h": 24
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 25,
+    "y": 18,
+    "label": "shop front"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 38,
+    "y": 40,
+    "label": "alley"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 66,
+    "y": 40,
+    "label": "clear lot"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 78,
+    "y": 34,
+    "label": "macaw"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 65,
+    "y": 28,
+    "label": "vent cash"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 48,
+    "y": 27,
+    "label": "safe"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Back lot: thugs behind cages"
+   }
+  ],
+  "note": "The marker sits on the east end of the upper block, so we take it as the shop with the lot behind that end. Front on the highway side, the alley between the two blocks and all spots are our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Leonida Carrier Warehouse",
+  "site": "Leonida Carrier Warehouse",
+  "x": -2335,
+  "y": 708,
+  "span": 120,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "warehouse",
+    "x": 64,
+    "y": 5
+   },
+   {
+    "t": "yard",
+    "x": 30,
+    "y": 20
+   },
+   {
+    "t": "rail tracks",
+    "x": 89,
+    "y": 50
+   },
+   {
+    "t": "road",
+    "x": 30,
+    "y": 65
+   }
+  ],
+  "areas": [
+   {
+    "label": "Gunrunner Camacho",
+    "kind": "pickup",
+    "x": 56,
+    "y": 48,
+    "w": 16,
+    "h": 12
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 84,
+    "y": 28,
+    "label": "ladder"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 68,
+    "y": 20,
+    "label": "office"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 60,
+    "y": 14,
+    "label": "laptop"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 70,
+    "y": 30,
+    "label": "safe 9256"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 62,
+    "y": 40,
+    "label": "GRX-556"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 64,
+    "y": 54,
+    "label": "garage"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "pickup",
+    "label": "Gunrunner Camacho truck"
+   }
+  ],
+  "note": "The big building beside the tracks is the warehouse. The ladder on its east wall and the office, safe, roller-door and garage spots inside are our reading, spread over the footprint."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Ocean Beach Lab",
+  "site": "Ocean Beach Lab",
+  "x": 1817,
+  "y": 602,
+  "span": 80,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "alley",
+    "x": 20,
+    "y": 12
+   },
+   {
+    "t": "passage",
+    "x": 60,
+    "y": 23
+   },
+   {
+    "t": "garage + lab",
+    "x": 61,
+    "y": 33
+   },
+   {
+    "t": "to the road",
+    "x": 21,
+    "y": 5
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 22,
+    "y": 38,
+    "label": "open garage"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 36,
+    "y": 23,
+    "label": "side gate"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 38,
+    "y": 34,
+    "label": "Nipper .38"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 50,
+    "y": 44,
+    "label": "stairs"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 62,
+    "y": 44,
+    "label": "office safe"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 74,
+    "y": 44,
+    "label": "lab tables"
+   }
+  ],
+  "off": [],
+  "note": "Our reading: the lane on the left is the alley, the middle block the garage and the gap along its north side the passage; the block to the north is the other candidate. Indoor spots are spread out; the lab is upstairs."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Vespucci Mansion",
+  "site": "Vespucci Mansion",
+  "x": 496,
+  "y": 1207,
+  "span": 90,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "mansion",
+    "x": 36,
+    "y": 16
+   },
+   {
+    "t": "Rialto Causeway",
+    "x": 22,
+    "y": 6
+   },
+   {
+    "t": "island road",
+    "x": 88,
+    "y": 46
+   },
+   {
+    "t": "bay",
+    "x": 7,
+    "y": 58
+   }
+  ],
+  "areas": [
+   {
+    "label": "driveway gate",
+    "kind": "hazard",
+    "x": 74,
+    "y": 11,
+    "w": 12,
+    "h": 10
+   },
+   {
+    "label": "Royal Ruby Emerus",
+    "kind": "pickup",
+    "x": 60,
+    "y": 11,
+    "w": 12,
+    "h": 10
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 72,
+    "y": 34,
+    "label": "vault wall"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 54,
+    "y": 36,
+    "label": "lookouts"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 58,
+    "y": 25,
+    "label": "front doors"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 40,
+    "y": 30,
+    "label": "rifle, safes"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 30,
+    "y": 37,
+    "label": "cocaine"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 80,
+    "y": 16,
+    "label": "gate button"
+   },
+   {
+    "steps": [
+     7
+    ],
+    "x": 66,
+    "y": 16,
+    "label": "Emerus"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Gate: open on foot first"
+   },
+   {
+    "kind": "pickup",
+    "label": "Royal Ruby Emerus (garage)"
+   }
+  ],
+  "note": "The winged building is the mansion and the paved court to its north-east the driveway. Gate, wall, garage and pool-side positions are our reading; the square block to the south may be a neighbour."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Walker Farm",
+  "site": "Walker Farm",
+  "x": -4718,
+  "y": 4157,
+  "span": 130,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "farm building",
+    "x": 56,
+    "y": 27
+   },
+   {
+    "t": "track",
+    "x": 14,
+    "y": 63
+   },
+   {
+    "t": "loop track",
+    "x": 85,
+    "y": 42
+   },
+   {
+    "t": "fields",
+    "x": 84,
+    "y": 58
+   }
+  ],
+  "areas": [
+   {
+    "label": "guards at entrance",
+    "kind": "hazard",
+    "x": 37,
+    "y": 47,
+    "w": 14,
+    "h": 9
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2
+    ],
+    "x": 30,
+    "y": 55,
+    "label": "gap"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 44,
+    "y": 52,
+    "label": "crouch"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 54,
+    "y": 38,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 66,
+    "y": 36,
+    "label": "side rooms"
+   }
+  ],
+  "off": [
+   1,
+   6
+  ],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Guards by the entrance"
+   }
+  ],
+  "note": "The large building at the marker is the farm building. We read the looping track as the boundary, so the gap sits at its south-west bend; the entrance side and room spots are our guess."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Carter Mining Boathouse",
+  "site": "Carter Mining Boathouse",
+  "x": -3893,
+  "y": 8594,
+  "span": 70,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "boathouse",
+    "x": 41,
+    "y": 33
+   },
+   {
+    "t": "water",
+    "x": 14,
+    "y": 24
+   },
+   {
+    "t": "shore",
+    "x": 86,
+    "y": 52
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2
+    ],
+    "x": 72,
+    "y": 48,
+    "label": "SE entrance"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 62,
+    "y": 40,
+    "label": "note"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 56,
+    "y": 50,
+    "label": "tall safe"
+   }
+  ],
+  "off": [
+   1
+  ],
+  "note": "The U-shaped building on the spit is the boathouse. The south-east door, packing table and safe are placed from the guide's directions over that outline, not from a floor plan."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Parlor Apartments (San4San)",
+  "site": "Parlor Apartments",
+  "x": -1323,
+  "y": 682,
+  "span": 170,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "Parlor Apartments",
+    "x": 69,
+    "y": 8
+   },
+   {
+    "t": "second block",
+    "x": 50,
+    "y": 61
+   },
+   {
+    "t": "bus stop side",
+    "x": 22,
+    "y": 44
+   }
+  ],
+  "areas": [
+   {
+    "label": "guards at bus stop",
+    "kind": "hazard",
+    "x": 23,
+    "y": 13,
+    "w": 12,
+    "h": 14
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 58,
+    "y": 20,
+    "label": "east door"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 50,
+    "y": 11,
+    "label": "white door"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 46,
+    "y": 22,
+    "label": "Gorse 425"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 43,
+    "y": 31,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 62,
+    "y": 32,
+    "label": "out east"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Guards at the bus stop"
+   }
+  ],
+  "note": "The two long blocks form the V. We put the flat in the northern block, where the marker sits; it could be the other. East door and room spots are our reading, spread over the footprint."
+ }
+]

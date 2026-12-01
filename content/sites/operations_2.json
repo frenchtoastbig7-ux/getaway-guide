@@ -1,0 +1,323 @@
+[
+ {
+  "kind": "ROBBERY",
+  "title": "La Cascara Motel (Kolt & Associates)",
+  "site": "La Cascara Motel",
+  "x": -6860,
+  "y": 3970,
+  "span": 140,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "motel block",
+    "x": 30,
+    "y": 42
+   },
+   {
+    "t": "Draper Bay",
+    "x": 14,
+    "y": 14
+   },
+   {
+    "t": "shore road",
+    "x": 80,
+    "y": 62
+   },
+   {
+    "t": "beach",
+    "x": 82,
+    "y": 8
+   }
+  ],
+  "areas": [
+   {
+    "label": "red muscle car",
+    "kind": "pickup",
+    "x": 58,
+    "y": 33,
+    "w": 11,
+    "h": 9
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     2
+    ],
+    "x": 62,
+    "y": 19,
+    "label": "north stairs"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 51,
+    "y": 31,
+    "label": "grow floor"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 45,
+    "y": 43,
+    "label": "roof safe"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 36,
+    "y": 53,
+    "label": "TV room"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 63,
+    "y": 38,
+    "label": "car"
+   }
+  ],
+  "off": [
+   1
+  ],
+  "legend": [
+   {
+    "kind": "pickup",
+    "label": "Getaway car in the lot"
+   }
+  ],
+  "note": "The motel is placed by name. Stops 3 to 5 are on upper floors of the one long block, so their spots along it are approximate, and which paved patch is the car park is our reading."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Sunrise RV Park (Kingfishers)",
+  "site": "Sunrise RV Park",
+  "x": -3450,
+  "y": -4515,
+  "span": 190,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "sign cabin",
+    "x": 56,
+    "y": 9
+   },
+   {
+    "t": "middle trailer",
+    "x": 54,
+    "y": 32
+   },
+   {
+    "t": "dock",
+    "x": 54,
+    "y": 62
+   },
+   {
+    "t": "Bushwack Road",
+    "x": 16,
+    "y": 10
+   },
+   {
+    "t": "lake",
+    "x": 86,
+    "y": 50
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1,
+     2
+    ],
+    "x": 51,
+    "y": 23,
+    "label": "trailer"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 42,
+    "y": 13,
+    "label": "cabin safe"
+   },
+   {
+    "steps": [
+     4
+    ],
+    "x": 39,
+    "y": 59,
+    "label": "dock safe"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 31,
+    "y": 22,
+    "label": "way out"
+   }
+  ],
+  "off": [],
+  "note": "The camp and its dock are placed by name. Guides do not say which outline is the middle trailer or the sign cabin; those two are our reading, and smaller RVs are not drawn."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Farm Fix Meth Lab (Final Chapter)",
+  "site": "McKittrick Farm",
+  "x": -3938,
+  "y": 4002,
+  "span": 105,
+  "confidence": "medium",
+  "labels": [
+   {
+    "t": "main lab building",
+    "x": 62,
+    "y": 11
+   },
+   {
+    "t": "barn",
+    "x": 68,
+    "y": 66
+   },
+   {
+    "t": "road south",
+    "x": 70,
+    "y": 46
+   },
+   {
+    "t": "farm tracks",
+    "x": 22,
+    "y": 42
+   }
+  ],
+  "areas": [
+   {
+    "label": "main gate guard",
+    "kind": "hazard",
+    "x": 2,
+    "y": 22,
+    "w": 14,
+    "h": 8
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 90,
+    "y": 58,
+    "label": "fence gap"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 62,
+    "y": 30,
+    "label": "containers"
+   },
+   {
+    "steps": [
+     3
+    ],
+    "x": 44,
+    "y": 18,
+    "label": "notepad"
+   },
+   {
+    "steps": [
+     4,
+     5
+    ],
+    "x": 29,
+    "y": 8,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     6
+    ],
+    "x": 35,
+    "y": 15,
+    "label": "bike"
+   }
+  ],
+  "off": [],
+  "legend": [
+   {
+    "kind": "hazard",
+    "label": "Gate guard sees a long way"
+   }
+  ],
+  "note": "The farm is placed by name, but guides do not say which barn is the lab: we took the largest. Fence, gap, containers and gate are not on the source map; their spots follow the text only."
+ },
+ {
+  "kind": "ROBBERY",
+  "title": "Biker Hideout (Final Chapter)",
+  "site": "The Thirsty Wolf",
+  "x": -2020,
+  "y": 3900,
+  "span": 90,
+  "confidence": "high",
+  "labels": [
+   {
+    "t": "The Thirsty Wolf",
+    "x": 22,
+    "y": 24
+   },
+   {
+    "t": "courtyard",
+    "x": 76,
+    "y": 36
+   },
+   {
+    "t": "main road",
+    "x": 84,
+    "y": 64
+   }
+  ],
+  "points": [
+   {
+    "steps": [
+     1
+    ],
+    "x": 50,
+    "y": 57,
+    "label": "open gate"
+   },
+   {
+    "steps": [
+     2
+    ],
+    "x": 57,
+    "y": 39,
+    "label": "side door"
+   },
+   {
+    "steps": [
+     3,
+     4
+    ],
+    "x": 47,
+    "y": 28,
+    "label": "safe"
+   },
+   {
+    "steps": [
+     5
+    ],
+    "x": 66,
+    "y": 22,
+    "label": "bike"
+   }
+  ],
+  "off": [],
+  "note": "The bar is placed by name and the paved yard beside it is taken as the courtyard. Where the gate, side door and work bay sit around that yard is our reading of the guides."
+ }
+]

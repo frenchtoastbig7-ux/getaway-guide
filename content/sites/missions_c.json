@@ -1,0 +1,175 @@
+[
+ {
+  "kind": "MISSION", "title": "Clonin' Keys, Makin' Gs",
+  "site": "Hathaway Apartments", "x": 1975, "y": 80, "span": 180, "confidence": "medium",
+  "labels": [
+   {"t": "Hathaway Apartments", "x": 45, "y": 9},
+   {"t": "pool deck", "x": 62, "y": 52},
+   {"t": "beach", "x": 91, "y": 30},
+   {"t": "street", "x": 6, "y": 46}
+  ],
+  "points": [
+   {"steps": [1, 2], "x": 15, "y": 24, "label": "wall climb"},
+   {"steps": [3], "x": 73, "y": 18, "label": "Zorrusso"}
+  ],
+  "off": [4, 5],
+  "note": "The block is the named Hathaway Apartments. Guides do not say where the garage sits; we assume the ground level of the long block, car at its east end. The wall-climb side is a guess."
+ },
+ {
+  "kind": "MISSION", "title": "Ride or Die",
+  "site": "Jack of Hearts", "x": -680, "y": 1190, "span": 150, "confidence": "high",
+  "labels": [
+   {"t": "Jack of Hearts", "x": 48, "y": 8},
+   {"t": "parking (our reading)", "x": 67, "y": 48}
+  ],
+  "points": [
+   {"steps": [1], "x": 37, "y": 33, "label": "ledge"},
+   {"steps": [3], "x": 48, "y": 22, "label": "bouncer"},
+   {"steps": [4], "x": 58, "y": 17, "label": "DWNPLY"},
+   {"steps": [5], "x": 81, "y": 36, "label": "VIP spots"}
+  ],
+  "off": [2, 6],
+  "note": "The club's pale roof (upper left of the big block) is not outlined by the tracer. Which side the door and ledge face, and that the dark block beside it is the car park, are our reading; guides only say east side."
+ },
+ {
+  "kind": "MISSION", "title": "Company Property",
+  "site": "Southpoint Airfield", "x": -2775, "y": -4372, "span": 480, "confidence": "medium",
+  "labels": [
+   {"t": "first hangar", "x": 57, "y": 3},
+   {"t": "second hangar", "x": 28, "y": 61},
+   {"t": "runway", "x": 49, "y": 40},
+   {"t": "Southpoint Airfield", "x": 24, "y": 28}
+  ],
+  "points": [
+   {"steps": [2], "x": 50, "y": 17, "label": "crates"},
+   {"steps": [3], "x": 58, "y": 11, "label": "hangar"},
+   {"steps": [4], "x": 62, "y": 21, "label": "rooftop"},
+   {"steps": [5], "x": 43, "y": 61, "label": "plane"}
+  ],
+  "off": [1, 6, 7],
+  "note": "Guides say only 'the airfield south of Hamlet'; Southpoint fits (hangars either side of the runway, a road running south). Which small building is the rooftop, and the crate spot, are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Bricked Up",
+  "site": "Venture Apartments", "x": -1324, "y": 675, "span": 190, "confidence": "medium",
+  "labels": [
+   {"t": "Venture Apts North", "x": 47, "y": 4},
+   {"t": "Venture Apts South", "x": 56, "y": 62}
+  ],
+  "areas": [
+   {"label": "car lot", "kind": "pickup", "x": 35, "y": 40, "w": 16, "h": 12}
+  ],
+  "points": [
+   {"steps": [2], "x": 60, "y": 18, "label": "entrance"},
+   {"steps": [3], "x": 50, "y": 13, "label": "red door"},
+   {"steps": [4], "x": 46, "y": 22, "label": "elevators"},
+   {"steps": [5], "x": 41, "y": 30, "label": "window"},
+   {"steps": [6], "x": 43, "y": 46, "label": "take a car"}
+  ],
+  "off": [1],
+  "legend": [{"kind": "pickup", "label": "Lot to the south: grab a car"}],
+  "note": "Guides do not say which of the two Venture blocks is raided. The north one is assumed because a lot lies just south of it. Entrance side, window side and floor positions are guesses."
+ },
+ {
+  "kind": "MISSION", "title": "Ocean Beach",
+  "site": "Y Hotel", "x": 1958, "y": 1591, "span": 200, "confidence": "medium",
+  "labels": [
+   {"t": "Y Hotel", "x": 45, "y": 16},
+   {"t": "pool", "x": 90, "y": 51},
+   {"t": "main road", "x": 9, "y": 30}
+  ],
+  "points": [
+   {"steps": [2], "x": 40, "y": 56, "label": "valet"},
+   {"steps": [3], "x": 36, "y": 42, "label": "lobby"},
+   {"steps": [4], "x": 50, "y": 33, "label": "floor 7"},
+   {"steps": [5, 6], "x": 66, "y": 38, "label": "Room 701"}
+  ],
+  "off": [1],
+  "note": "Placed on the map's 'Y Vice City' hotel. Its pale roof is only partly outlined. The valet side and every indoor position (lobby, corridor, suite on floor 7) are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Company Cars",
+  "site": "Status Auto", "x": -546, "y": 1467, "span": 170, "confidence": "medium",
+  "labels": [
+   {"t": "Status Auto", "x": 40, "y": 22}
+  ],
+  "points": [
+   {"steps": [3], "x": 35, "y": 42, "label": "red car"},
+   {"steps": [4], "x": 48, "y": 36, "label": "pick cars"},
+   {"steps": [5], "x": 63, "y": 49, "label": "race start"}
+  ],
+  "off": [1, 2],
+  "note": "The map names this building 'Status Auto Resort'; guides say Status Auto Imports, taken to be the same dealership. Showroom positions and the exit side are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Party Hard",
+  "site": "Megamundo offices", "x": -465, "y": -295, "span": 150, "confidence": "high",
+  "labels": [
+   {"t": "Megamundo", "x": 40, "y": 24}
+  ],
+  "points": [
+   {"steps": [3], "x": 48, "y": 58, "label": "entrance"},
+   {"steps": [4], "x": 27, "y": 36, "label": "conference"},
+   {"steps": [5], "x": 30, "y": 46, "label": "stairwell"},
+   {"steps": [6], "x": 56, "y": 30, "label": "vent"},
+   {"steps": [7], "x": 56, "y": 44, "label": "party floor"},
+   {"steps": [8, 9], "x": 44, "y": 40, "label": "helipad"}
+  ],
+  "off": [1, 2],
+  "note": "The tower is the pale roof around the helipad ring; the tracer outlines only the ring. Steps 3 to 7 are on different floors, so their positions and the entrance side are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Heavy Lifting",
+  "site": "Ajax Gym", "x": 1410, "y": 1756, "span": 170, "confidence": "high",
+  "labels": [
+   {"t": "Ajax Gym", "x": 83, "y": 46},
+   {"t": "water", "x": 18, "y": 46},
+   {"t": "causeway", "x": 30, "y": 13}
+  ],
+  "points": [
+   {"steps": [3], "x": 38, "y": 46, "label": "dock"},
+   {"steps": [4], "x": 56, "y": 44, "label": "reception"},
+   {"steps": [5], "x": 66, "y": 44, "label": "lockers"},
+   {"steps": [6], "x": 72, "y": 32, "label": "upstairs"},
+   {"steps": [7], "x": 58, "y": 30, "label": "tanning"},
+   {"steps": [8], "x": 44, "y": 34, "label": "meet Jason"}
+  ],
+  "off": [1, 2, 9],
+  "note": "The gym is the pale roof right of the water, north of the side street; the tracer does not outline it. The dock spot and all indoor positions (the tanning salon may be next door) are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Making Gainz",
+  "site": "Ajax Gym", "x": 1410, "y": 1756, "span": 170, "confidence": "high",
+  "labels": [
+   {"t": "Ajax Gym", "x": 83, "y": 46},
+   {"t": "water", "x": 18, "y": 46},
+   {"t": "causeway", "x": 30, "y": 13}
+  ],
+  "points": [
+   {"steps": [2], "x": 62, "y": 31, "label": "Nate"},
+   {"steps": [3], "x": 74, "y": 34, "label": "workouts"},
+   {"steps": [4], "x": 66, "y": 44, "label": "montage"},
+   {"steps": [5], "x": 58, "y": 21, "label": "north side"},
+   {"steps": [6], "x": 52, "y": 40, "label": "Trauma Floor"},
+   {"steps": [7], "x": 47, "y": 50, "label": "exit"}
+  ],
+  "off": [1],
+  "note": "The gym is the pale roof right of the water; the tracer does not outline it. Step 5 starts on its north side and then leaves. Indoor, pool and deadlift positions are approximate."
+ },
+ {
+  "kind": "MISSION", "title": "Adventures in Babysitting",
+  "site": "The Vault", "x": -774, "y": 467, "span": 160, "confidence": "high",
+  "labels": [
+   {"t": "The Vault", "x": 56, "y": 15}
+  ],
+  "points": [
+   {"steps": [2], "x": 42, "y": 40, "label": "door, bar"},
+   {"steps": [3], "x": 52, "y": 28, "label": "upper booth"},
+   {"steps": [4], "x": 64, "y": 36, "label": "DJ, office"},
+   {"steps": [5], "x": 78, "y": 40, "label": "SE bar"},
+   {"steps": [6], "x": 74, "y": 26, "label": "fight out"}
+  ],
+  "off": [1, 7, 8],
+  "note": "The club is the pale two-part roof in the middle block; the tracer does not outline it. The door side, the alley with the car (step 5 starts there) and all indoor positions are approximate."
+ }
+]

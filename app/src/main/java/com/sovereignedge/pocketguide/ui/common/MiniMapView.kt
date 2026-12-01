@@ -30,6 +30,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.PathFillType
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
@@ -52,6 +53,19 @@ private val ROAD = Color(0xFF4A5F66)
 private val BUILDING = Color(0xFF39606B)
 private val HAZARD = Color(0xFFE5737F)
 private val INK = Color(0xFF0E2229)
+
+private val GROUND = Color(0xFF2C434B)
+private val SAND = Color(0xFF8E8562)
+private val ROOF = Color(0xFF55818E)
+private val SHAPE_ORDER = listOf("w", "s", "g", "r", "b")
+
+private fun shapeColor(kind: String) = when (kind) {
+    "w" -> WATER
+    "s" -> SAND
+    "g" -> GREEN
+    "r" -> ROAD
+    else -> ROOF
+}
 
 /** Back to front, so that water and roads sit behind the buildings drawn over them. */
 private val ORDER = listOf("water", "green", "road", "zone", "building", "hazard", "pickup")
@@ -102,7 +116,31 @@ fun MiniMapView(map: MiniMap, modifier: Modifier = Modifier, current: Int? = nul
             ) {
                 val sx = size.width / MiniMap.WIDTH
                 val sy = size.height / MiniMap.HEIGHT
-                drawRect(BOARD)
+                drawRect(if (map.isSite) GROUND else BOARD)
+
+                // The real place first: water, sand and greenery, then roads, then every roof on the block.
+                for (kind in SHAPE_ORDER) {
+                    val path = Path().apply { fillType = PathFillType.EvenOdd }
+                    map.shapes.filter { it.kind == kind }.forEach { shape ->
+                        path.moveTo(shape.points[0] * sx, shape.points[1] * sy)
+                        for (i in 2 until shape.points.size - 1 step 2) path.lineTo(shape.points[i] * sx, shape.points[i + 1] * sy)
+                        path.close()
+                    }
+                    if (path.isEmpty) continue
+                    drawPath(path, shapeColor(kind))
+                    if (kind == "b") {
+                        // Each roof is outlined on its own, so buildings that touch still read as separate.
+                        map.shapes.filter { it.kind == "b" }.forEach { shape ->
+                            val outline = Path().apply {
+                                moveTo(shape.points[0] * sx, shape.points[1] * sy)
+                                for (i in 2 until shape.points.size - 1 step 2) lineTo(shape.points[i] * sx, shape.points[i + 1] * sy)
+                                close()
+                            }
+                            drawPath(outline, ROOF)
+                            drawPath(outline, Color.White.copy(alpha = 0.5f), style = Stroke(1.2.dp.toPx()))
+                        }
+                    }
+                }
 
                 map.areas.sortedBy { ORDER.indexOf(it.kind).let { i -> if (i < 0) ORDER.size else i } }.forEach { area ->
                     val topLeft = Offset(area.x * sx, area.y * sy)
@@ -133,7 +171,8 @@ fun MiniMapView(map: MiniMap, modifier: Modifier = Modifier, current: Int? = nul
                             drawRoundRect(Color.White.copy(alpha = 0.28f), topLeft, box, corner, style = Stroke(1.5.dp.toPx()))
                         }
                     }
-                    if (area.label.isNotBlank()) {
+                    // On a site map a box the legend already explains carries no name: the stops' captions need the room.
+                    if (area.label.isNotBlank() && !(map.isSite && map.legend.any { it.first == area.kind })) {
                         val text = measurer.measure(
                             area.label, areaLabel, overflow = TextOverflow.Ellipsis, maxLines = 2,
                             constraints = Constraints(maxWidth = (box.width - 6.dp.toPx()).roundToInt().coerceAtLeast(40)),
@@ -156,6 +195,37 @@ fun MiniMapView(map: MiniMap, modifier: Modifier = Modifier, current: Int? = nul
                     }
                 }
 
+                map.labels.forEach { label ->
+                    val text = measurer.measure(label.text, areaLabel)
+                    val left = (label.x * sx - text.size.width / 2f).coerceIn(2f, (size.width - text.size.width - 2f).coerceAtLeast(2f))
+                    val top = (label.y * sy - text.size.height / 2f).coerceIn(0f, (size.height - text.size.height).coerceAtLeast(0f))
+                    val pad = 3.dp.toPx()
+                    drawRoundRect(INK.copy(alpha = 0.62f), Offset(left - pad, top - pad / 2), Size(text.size.width + pad * 2, text.size.height + pad), CornerRadius(4.dp.toPx()))
+                    drawText(text, topLeft = Offset(left, top))
+                }
+
+                if (map.isSite) {
+                    // North is up on a site map, and a bar shows how far a short walk is.
+                    val north = measurer.measure("N", number.copy(color = Color.White))
+                    val tip = Offset(size.width - 16.dp.toPx(), 10.dp.toPx())
+                    val arrow = Path().apply {
+                        moveTo(tip.x, tip.y)
+                        lineTo(tip.x - 5.dp.toPx(), tip.y + 11.dp.toPx())
+                        lineTo(tip.x + 5.dp.toPx(), tip.y + 11.dp.toPx())
+                        close()
+                    }
+                    drawPath(arrow, Color.White)
+                    drawText(north, topLeft = Offset(tip.x - north.size.width / 2f, tip.y + 11.dp.toPx()))
+                    if (map.span > 0f) {
+                        val metres = listOf(10, 20, 25, 50, 100, 200).firstOrNull { it >= map.span / 6f } ?: 200
+                        val length = metres / map.span * size.width
+                        val from = Offset(10.dp.toPx(), size.height - 10.dp.toPx())
+                        drawLine(Color.White, from, from + Offset(length, 0f), 2.dp.toPx(), StrokeCap.Square)
+                        val scale = measurer.measure("$metres m", pointLabel.copy(color = Color.White))
+                        drawText(scale, topLeft = Offset(from.x, from.y - scale.size.height - 2.dp.toPx()))
+                    }
+                }
+
                 // The route: a dotted line through the stops, in order.
                 val stops = map.points.map { Offset(it.x * sx, it.y * sy) }
                 if (stops.size > 1) {
@@ -171,7 +241,13 @@ fun MiniMapView(map: MiniMap, modifier: Modifier = Modifier, current: Int? = nul
                     val radius = if (here) 14.dp.toPx() else 11.dp.toPx()
                     drawCircle(Color.White, radius + 2.dp.toPx(), at)
                     drawCircle(if (here) SunsetPink else SunsetTeal, radius, at)
-                    val label = if (point.steps.size > 1) "${point.steps.first()}-${point.steps.last()}" else point.steps.first().toString()
+                    // "3-5" for a run of steps at one spot; "2,6" when the route comes back here later.
+                    val run = point.steps.zipWithNext().all { (a, b) -> b == a + 1 }
+                    val label = when {
+                        point.steps.size == 1 -> point.steps.first().toString()
+                        run -> "${point.steps.first()}-${point.steps.last()}"
+                        else -> point.steps.joinToString(",")
+                    }
                     val text = measurer.measure(label, if (point.steps.size > 1) number.copy(fontSize = number.fontSize * 0.8f) else number)
                     drawText(text, topLeft = Offset(at.x - text.size.width / 2f, at.y - text.size.height / 2f))
                     if (point.label.isNotBlank()) {
@@ -198,7 +274,11 @@ fun MiniMapView(map: MiniMap, modifier: Modifier = Modifier, current: Int? = nul
                     }
                 }
                 Text(
-                    listOf(map.note, "Not to scale. Pieced together from written guides, so it may not line up exactly with your game.").filter { it.isNotBlank() }.joinToString(" "),
+                    listOf(
+                        map.note,
+                        if (map.isSite) "Outlines from the community map at gtadb.org (CC BY 4.0). Which building is which, and the route, come from written guides."
+                        else "Not to scale. Pieced together from written guides, so it may not line up exactly with your game.",
+                    ).filter { it.isNotBlank() }.joinToString(" "),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = 2.dp),
