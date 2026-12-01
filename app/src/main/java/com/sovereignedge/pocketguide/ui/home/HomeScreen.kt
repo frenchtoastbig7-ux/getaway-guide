@@ -5,12 +5,13 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -38,6 +39,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
@@ -94,9 +96,9 @@ private val REGION_COLORS = listOf(
 )
 private val INK = Color(0xFF1A0B2E)
 
-/** Everything pinned to one spot of an open region. [place] is null for the region's catch-all pin. */
-private data class Pin(val place: Place?, val at: Pair<Float, Float>, val entries: List<Entry>) {
-    val key: String get() = place?.name ?: ""
+/** Everything pinned to one spot. [place] is null for a region's catch-all pin. */
+private data class Pin(val region: Region, val place: Place?, val at: Pair<Float, Float>, val entries: List<Entry>) {
+    val key: String get() = place?.name ?: "region:${region.name}"
 }
 
 /**
@@ -144,18 +146,21 @@ fun HomeScreen(
     var topicsFor by remember { mutableStateOf<Region?>(null) }
     BackHandler(enabled = open != null) { openName = null }
 
-    // What is pinned where in the open region: an entry counts if it is tagged with the region or names a place in it.
-    val pins = remember(open, placed, hidden) {
-        val region = open ?: return@remember emptyList<Pin>()
+    // What is pinned where, across the whole map: an entry goes to the place its text names, or failing that to its
+    // region's catch-all pin. The map shows one region's pins when it is open, and all of them once pinched in.
+    val pins = remember(placed, hidden) {
         placed.filter { it.kind.name !in hidden }
             .mapNotNull { entry ->
                 val place = Places.locate(entry)
-                val inRegion = if (place != null) Regions.at(place.x, place.y) == region else entry.region == region.name
-                if (inRegion) place to entry else null
+                val region = place?.let { Regions.at(it.x, it.y) } ?: Regions.all.firstOrNull { it.name == entry.region }
+                region?.let { Triple(it, place, entry) }
             }
-            .groupBy({ it.first }, { it.second })
+            .groupBy({ it.first to it.second }, { it.third })
             // The catch-all pin sits on the region's name; for the Keys, whose name is out at sea, in the middle of the chain.
-            .map { (place, entries) -> Pin(place, place?.let { it.x to it.y } ?: if (region.area.isEmpty()) region.focus else region.label, entries) }
+            .map { (where, entries) ->
+                val (region, place) = where
+                Pin(region, place, place?.let { it.x to it.y } ?: if (region.area.isEmpty()) region.focus else region.label, entries)
+            }
     }
     // Only the groups that have something in the open region get a filter chip.
     val kindsHere = remember(open, placed) {
@@ -172,7 +177,7 @@ fun HomeScreen(
                 app.settings.setRegionAnchor(region.name, x, y)
             }
         } else {
-            DrawnMap(placed, open, pins, Modifier.fillMaxSize(), onOpenRegion = { openName = it.name }, onOpenPin = { pinSheet = it.key })
+            DrawnMap(placed, open, pins, Modifier.fillMaxSize(), onOpenRegion = { openName = it?.name }, onOpenPin = { pinSheet = it.key })
         }
 
         // ---------- Top: where you are, or the open region ----------
@@ -250,7 +255,7 @@ fun HomeScreen(
                 }
             } else if (picture == null) {
                 Text(
-                    "Tap a region to open it",
+                    "Tap a region to open it  ·  pinch to zoom",
                     style = MaterialTheme.typography.labelMedium.copy(shadow = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)),
                     color = Color.White,
                     modifier = Modifier.align(Alignment.CenterHorizontally),
@@ -261,13 +266,14 @@ fun HomeScreen(
 
     // ---------- Sheets ----------
     val shownPin = pins.firstOrNull { it.key == pinSheet }
-    if (shownPin != null && open != null) {
+    if (shownPin != null) {
+        val around = shownPin.region.name
         ModalBottomSheet(onDismissRequest = { pinSheet = null }) {
             Column(Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp)) {
-                Text((shownPin.place?.name ?: "Around ${open.name}").uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
+                Text((shownPin.place?.name ?: "Around $around").uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
                 Text(
                     if (shownPin.place != null) "The pin marks the area, not the exact spot. Each page says where to look."
-                    else "These are somewhere in ${open.name}, at a place the map can't position yet. Each page says where to look.",
+                    else "These are somewhere in $around, at a place the map can't position yet. Each page says where to look.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(horizontal = 24.dp),
@@ -330,11 +336,14 @@ fun HomeScreen(
 
 /**
  * The drawn map with its camera. With no region open it shows the whole of Leonida with a name and a count on each
- * region; with one open it flies in, fades the others, names the places and pins what is there.
+ * region; opening one flies in, fades the others, names the places and pins what is there. The player can also pinch
+ * and drag freely: pinched in far enough, the whole-map view names places and shows every pin as well, and pinching an
+ * open region back out to the whole map closes it.
  */
 @Composable
-private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifier: Modifier, onOpenRegion: (Region) -> Unit, onOpenPin: (Pin) -> Unit) {
+private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifier: Modifier, onOpenRegion: (Region?) -> Unit, onOpenPin: (Pin) -> Unit) {
     val measurer = rememberTextMeasurer()
+    val scope = rememberCoroutineScope()
     val halo = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)
     val regionLabel = MaterialTheme.typography.titleLarge.copy(fontSize = MaterialTheme.typography.titleSmall.fontSize, color = Color.White, shadow = halo)
     val countLabel = MaterialTheme.typography.labelMedium.copy(color = Color.White, shadow = halo)
@@ -342,40 +351,72 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
     val placeLabel = MaterialTheme.typography.labelMedium.copy(color = Color.White, shadow = halo)
     val pinCount = MaterialTheme.typography.labelLarge.copy(color = INK)
 
-    val zoom by animateFloatAsState(open?.zoom ?: 1f, tween(450), label = "zoom")
-    val focusX by animateFloatAsState(open?.focus?.first ?: 0.5f, tween(450), label = "focusX")
-    val focusY by animateFloatAsState(open?.focus?.second ?: 0.5f, tween(450), label = "focusY")
+    // The camera: animated when a region opens or closes, moved directly by the player's fingers.
+    val zoom = remember { Animatable(1f) }
+    val focusX = remember { Animatable(0.5f) }
+    val focusY = remember { Animatable(0.5f) }
+    LaunchedEffect(open) {
+        launch { zoom.animateTo(open?.zoom ?: 1f, tween(450)) }
+        launch { focusX.animateTo(open?.focus?.first ?: 0.5f, tween(450)) }
+        launch { focusY.animateTo(open?.focus?.second ?: 0.5f, tween(450)) }
+    }
+    val detailed = open != null || zoom.value >= DETAIL_ZOOM
+    val shown = when {
+        open != null -> pins.filter { it.region == open }
+        detailed -> pins
+        else -> emptyList()
+    }
+    // Back, with no region open but the map pinched in, returns to the whole map.
+    BackHandler(enabled = open == null && zoom.value > 1.05f) {
+        scope.launch { zoom.animateTo(1f, tween(300)) }
+        scope.launch { focusX.animateTo(0.5f, tween(300)) }
+        scope.launch { focusY.animateTo(0.5f, tween(300)) }
+    }
 
-    // The tap handler is a long-lived coroutine, so it reads the current camera and pins through these.
-    val cameraParts by rememberUpdatedState(Triple(zoom, focusX, focusY))
-    val pinsNow by rememberUpdatedState(pins)
+    // The gesture handlers are long-lived coroutines, so they read the current pins and callbacks through these.
+    val pinsNow by rememberUpdatedState(shown)
     val openNow by rememberUpdatedState(open)
     val openRegion by rememberUpdatedState(onOpenRegion)
     val openPin by rememberUpdatedState(onOpenPin)
 
     Canvas(
-        modifier.pointerInput(Unit) {
-            detectTapGestures { tap ->
-                val (z, fx, fy) = cameraParts
-                val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), z, fx, fy)
-                // A pin under the finger wins over the region beneath it.
-                val pin = pinsNow.map { it to (camera.at(it.at) - tap).let { d -> hypot(d.x, d.y) } }
-                    .filter { it.second <= 30.dp.toPx() }.minByOrNull { it.second }?.first
-                if (pin != null) {
-                    openPin(pin)
-                } else {
-                    val (x, y) = camera.toMap(tap)
-                    val region = Regions.at(x, y)
-                    if (region != null && region != openNow) openRegion(region)
+        modifier
+            .pointerInput(Unit) {
+                detectTransformGestures { centroid, pan, factor, _ ->
+                    val canvas = Size(size.width.toFloat(), size.height.toFloat())
+                    val next = MapCamera(canvas, zoom.value, focusX.value, focusY.value).moved(centroid, pan, factor)
+                    scope.launch {
+                        zoom.snapTo(next.zoom)
+                        focusX.snapTo(next.focusX)
+                        focusY.snapTo(next.focusY)
+                    }
+                    // Pinching an open region all the way back out closes it.
+                    if (openNow != null && next.zoom <= 1.08f) openRegion(null)
                 }
             }
-        },
+            .pointerInput(Unit) {
+                detectTapGestures { tap ->
+                    val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), zoom.value, focusX.value, focusY.value)
+                    // A pin under the finger wins over the region beneath it.
+                    val pin = pinsNow.map { it to (camera.at(it.at) - tap).let { d -> hypot(d.x, d.y) } }
+                        .filter { it.second <= 30.dp.toPx() }.minByOrNull { it.second }?.first
+                    if (pin != null) {
+                        openPin(pin)
+                    } else {
+                        val (x, y) = camera.toMap(tap)
+                        val region = Regions.at(x, y)
+                        if (region != null && region != openNow) openRegion(region)
+                    }
+                }
+            },
     ) {
-        val camera = MapCamera(size, zoom, focusX, focusY)
+        val camera = MapCamera(size, zoom.value, focusX.value, focusY.value)
         drawLeonida(camera, open?.name)
 
         fun label(text: String, style: TextStyle, centre: Offset, below: Float = 0f) {
             val measured = measurer.measure(text, style)
+            // Off-screen names are skipped rather than squeezed against the edge.
+            if (centre.x < -40f || centre.x > size.width + 40f || centre.y < -40f || centre.y > size.height + 40f) return
             val left = (centre.x - measured.size.width / 2f).coerceIn(4.dp.toPx(), (size.width - measured.size.width - 4.dp.toPx()).coerceAtLeast(4.dp.toPx()))
             drawText(measured, topLeft = Offset(left, centre.y + below - if (below == 0f) measured.size.height / 2f else 0f))
         }
@@ -385,20 +426,21 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
             Regions.all.forEach { region ->
                 val rows = placed.filter { it.region == region.name }
                 val centre = camera.at(region.label)
-                label(region.name.uppercase(), regionLabel, centre)
-                if (rows.isNotEmpty()) label("${rows.count { it.done }}/${rows.size}", countLabel, centre, below = 10.dp.toPx())
+                // Pinched in, the region's catch-all pin takes the place of its count.
+                label(region.name.uppercase(), regionLabel, centre, below = if (detailed) -30.dp.toPx() else 0f)
+                if (rows.isNotEmpty() && !detailed) label("${rows.count { it.done }}/${rows.size}", countLabel, centre, below = 10.dp.toPx())
             }
-            return@Canvas
+            if (!detailed) return@Canvas
         }
 
-        // An open region: name every known place in it, then pin what the guide has there.
-        val pinned = pins.mapNotNull { it.place?.name }.toSet()
-        Places.all.filter { it.name !in pinned && Regions.at(it.x, it.y) == open }.forEach { place ->
+        // Detail: name every known place in view, then pin what the guide has there.
+        val pinned = shown.mapNotNull { it.place?.name }.toSet()
+        Places.all.filter { it.name !in pinned && (open == null || Regions.at(it.x, it.y) == open) }.forEach { place ->
             val spot = camera.at(place.x to place.y)
             drawCircle(Color.White.copy(alpha = 0.85f), 3.dp.toPx(), spot)
             label(place.name, placeLabel.copy(color = Color.White.copy(alpha = 0.8f)), spot, below = 5.dp.toPx())
         }
-        pins.forEach { pin ->
+        shown.forEach { pin ->
             val spot = camera.at(pin.at)
             val allDone = pin.entries.all { it.done }
             // The pin takes the colour of whatever there is most of at that place.
@@ -411,7 +453,7 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
             if (pin.place == null) drawCircle(INK, radius - 3.dp.toPx(), spot, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))))
             val count = measurer.measure(pin.entries.size.toString(), pinCount)
             drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
-            label(pin.place?.name ?: "Around ${open.name}", placeLabel, spot, below = radius + 3.dp.toPx())
+            label(pin.place?.name ?: "Around ${pin.region.name}", placeLabel, spot, below = radius + 3.dp.toPx())
         }
     }
 }

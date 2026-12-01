@@ -64,11 +64,35 @@ internal fun mapRect(size: Size, aspect: Float): Rect {
  * region raises the zoom and moves the focus to that region. Because every shape is placed through [at], line widths
  * and text stay the same size while the geometry grows.
  */
+/** How far the map can be pinched in. */
+internal const val MAX_ZOOM = 7f
+
+/** From this zoom on, the whole-map view names places and shows pins, as an open region does. */
+internal const val DETAIL_ZOOM = 1.6f
+
 internal data class MapCamera(val canvas: Size, val zoom: Float, val focusX: Float, val focusY: Float) {
     private val rect = mapRect(canvas, Regions.ASPECT)
     private val centre get() = Offset(canvas.width / 2f, canvas.height / 2f)
 
     fun at(point: Pair<Float, Float>) = centre + Offset((point.first - focusX) * rect.width * zoom, (point.second - focusY) * rect.height * zoom)
+
+    /**
+     * The camera after a pinch or drag: zoomed by [factor] about [centroid] (so the spot under the fingers stays put)
+     * and moved by [pan]. Zoom is kept between the whole map and [MAX_ZOOM].
+     */
+    fun moved(centroid: Offset, pan: Offset, factor: Float): MapCamera {
+        val next = (zoom * factor).coerceIn(1f, MAX_ZOOM)
+        val (mx, my) = toMap(centroid)
+        val anchor = centroid + pan - centre
+        // The focus may move only as far as keeps the drawing covering the middle of the screen: not at all when the
+        // whole map is showing, further the more it is zoomed in.
+        val reach = 0.5f / next
+        return copy(
+            zoom = next,
+            focusX = (mx - anchor.x / (rect.width * next)).coerceIn(reach, 1f - reach),
+            focusY = (my - anchor.y / (rect.height * next)).coerceIn(reach, 1f - reach),
+        )
+    }
 
     /** A canvas point as fractions of the drawing. */
     fun toMap(point: Offset): Pair<Float, Float> {
