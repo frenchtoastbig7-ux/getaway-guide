@@ -9,22 +9,41 @@ playthrough. AI is an optional extra on top, never a requirement. The app contai
 
 ## What it does
 
-- **Map (home).** Tap a region of Leonida, pick what you're after there (Story, Loot, Easter eggs, Collectibles,
-  Activities) and open the walkthrough for any entry. Out of the box the map is hand-drawn for this app from the layout of the
-  game world (simplified outlines in a map-like style); it is not the in-game map artwork, which is Rockstar's.
-  Import a screenshot or photo of your own map and it becomes the home map, with the regions as labels you can
-  hold and drag to where they really are.
-- **Playthroughs.** `+ New Playthrough` asks how you want to play and the character build you intend. Ticks are kept
-  per playthrough, so the home card always shows how far the story is and which mission is next.
-- **Story / Explore / Reference.** The same pages as lists: the story in play order, everything else by region, and
-  reference sections for characters, vehicles, weapons, locations, activities, money and cheats.
-- **Ask.** Free-form questions. Claude is told the active playthrough's play style, build and progress, and is asked
-  not to spoil anything past the last mission you completed.
-- **AI button.** Opens the assistant you already pay for (Claude or ChatGPT) in a browser panel inside the guide, with
-  your question and playthrough filled in. You sign in on the provider's own page with your own subscription; the app
-  never sees the login or the chat and runs no script in the page. Gemini opens in its own app or the phone's browser,
-  because Google refuses sign-in from browsers embedded in other apps.
-- **My pins.** Drop your own pins on the same map picture.
+| Map | Now | Walkthrough | Setup |
+| --- | --- | --- | --- |
+| ![The map](docs/home.png) | ![The Now tab](docs/now.png) | ![A walkthrough with its sketch map](docs/walkthrough-map.png) | ![Playthrough setup](docs/setup-summary.png) |
+
+- **Map (home).** A hand-drawn map of Leonida fills the screen. Tap a region to zoom in: the places in it are named
+  and everything the guide knows there is pinned to the town or landmark its text mentions. Pins mark the area, not
+  the exact spot; entries that name no positioned place sit on one pin for the region. The drawing is the app's own,
+  made from the layout of the game world; it is not the in-game map artwork, which is Rockstar's. A player can import a
+  picture of their own map to use instead.
+- **Now.** The companion tab for the active playthrough: the next mission and how far through the chapter you are,
+  progress on the goals you chose, things worth doing near your current mission, and a journal that logs what you
+  tick off.
+- **Play mode.** A walkthrough one objective at a time in large type, with the screen kept awake. Finishing a mission
+  moves the story on to the next.
+- **Sketch maps.** Missions and Illegal Operations hideouts carry a small schematic: the places the steps name, and the
+  route through them as numbered stops. They are pieced together from written guides and are not to scale.
+- **Playthroughs.** A guided setup asks how you want to play, which of the game's map groups you are going after, the
+  Criminal Profile you are steering each character toward (quiet or loud), the stats to keep up, and how much the guide
+  should say. Ticks are kept per playthrough.
+- **Build advice.** Where a page has something different to say to a quiet character, a loud one, or one relying on
+  Strength, Cardio or Focus, the player sees only the advice for the build they chose.
+- **Story / Explore / Reference.** The same pages as lists: the story in play order, the map items under the game's own
+  groups (Personal, Robberies, Activities, Collectibles, Collectible Cards, Vehicles, Weapons & Items, Style, Food &
+  Drink, Local Places), and reference pages.
+- **AI button (optional).** Opens the assistant you already pay for (Claude or ChatGPT) in a browser panel inside the
+  guide, with your question and playthrough filled in. You sign in on the provider's own page with your own
+  subscription; the app never sees the login or the chat and runs no script in the page. Gemini opens in its own app
+  or the phone's browser, because Google refuses sign-in from browsers embedded in other apps.
+- **My pins.** Drop your own pins on an imported map picture.
+
+## How accurate it is
+
+The guide was researched from public guides and wikis in the days after the game's release and has not been played
+through against the game. Pages rest on one or two sources each, listed at the foot of the page; single-source pages
+say so. Expect some steps, counts and locations to be wrong. Every page can be edited in the app.
 
 ## The built-in guide
 
@@ -32,9 +51,11 @@ playthrough. AI is an optional extra on top, never a requirement. The app contai
 newer version. An update refreshes built-in pages only: ticks, notes the player wrote and entries they added are kept.
 
 The pack is built from the research files in `content/` with `tools/build_pack.py VERSION content/missions.json
-content/explore.json content/reference.json`. Every row there was written for this app, in its own words, from public
+content/explore.json content/operations.json content/reference.json`. Every row there was written for this app, in its own words, from public
 guides and wikis, and carries its sources and a confidence. The build drops low-confidence rows, marks single-source
-ones on the page, and lists sources under each write-up. Nothing is filled in by guessing: a mission with no confirmed
+ones on the page, and lists sources under each write-up. `tools/overlap_check.py` checks that text is in the
+repository's own words; `tools/check_maps.py` and `tools/check_builds.py` validate the sketch maps in `content/maps/`
+and the build advice in `content/builds/`. Nothing is filled in by guessing: a mission with no confirmed
 region has none, and a mission with no confirmed walkthrough has none.
 
 Players can add their own entries and write or edit the notes on any page.
