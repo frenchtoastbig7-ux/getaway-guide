@@ -194,7 +194,7 @@ fun HomeScreen(
                 } else {
                     val next = standing.next
                     Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                        Text(active?.name?.uppercase() ?: "POCKET GUIDE", style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        Text(active?.name?.uppercase() ?: "GETAWAY GUIDE", style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Text(
                             when {
                                 active == null -> "Tap to start a playthrough"

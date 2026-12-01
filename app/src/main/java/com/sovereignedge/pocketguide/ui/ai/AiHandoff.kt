@@ -175,7 +175,7 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenPanel: (
             Spacer(Modifier.height(4.dp))
             Text(
                 "Tip: sign in with your email, not \"Continue with Google\", which Google blocks inside other apps. " +
-                    "Pocket Guide is not affiliated with any of these services.",
+                    "Getaway Guide is not affiliated with any of these services.",
                 style = MaterialTheme.typography.labelSmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(horizontal = 24.dp),

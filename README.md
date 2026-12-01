@@ -1,4 +1,4 @@
-# Pocket Guide
+# Getaway Guide
 
 An unofficial, fan-made Android companion for Grand Theft Auto VI. The guide ships inside the app and works offline:
 story missions in play order, things to find by region, and reference pages, with your progress tracked per

@@ -142,7 +142,7 @@ fun SettingsScreen(app: GuideApp, onBack: () -> Unit) {
 
             GroupLabel("About")
             Section {
-                Text("Pocket Guide ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.titleMedium)
+                Text("Getaway Guide ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.titleMedium)
                 Spacer(Modifier.height(4.dp))
                 Text(
                     "An unofficial, fan-made companion. Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. " +

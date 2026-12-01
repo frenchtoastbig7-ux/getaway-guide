@@ -13,7 +13,7 @@ object Prompts {
 
     /** [playthrough] is the player's own setup and progress (see [playthroughBrief]); only the Ask tab passes it. */
     fun system(webSearch: Boolean, spoilerFree: Boolean, playthrough: String? = null): String = buildString {
-        append("You write for Pocket Guide, an unofficial fan-made companion app for $GAME (Rockstar Games; PlayStation 5 and Xbox Series X|S, ")
+        append("You write for Getaway Guide, an unofficial fan-made companion app for $GAME (Rockstar Games; PlayStation 5 and Xbox Series X|S, ")
         append("announced for release on 19 November 2026). The reader is a player with the game in front of them and this text on their phone.\n\n")
         append("The game is newer than your training data, so what you remember about it is pre-release material at best. ")
         if (webSearch) {
