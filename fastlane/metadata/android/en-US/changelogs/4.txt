@@ -1,0 +1,3 @@
+• Map pins and region lists can be filtered by type: story, robberies, activities and the rest.
+• Tap a chapter heading to fold it away.
+• Finished missions shrink to a single line, so what is left stands out.
