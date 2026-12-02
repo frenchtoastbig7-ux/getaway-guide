@@ -38,7 +38,11 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.material3.Icon
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -93,8 +97,9 @@ fun EntryListScreen(
     onOpen: (Long) -> Unit,
     onOpenSettings: () -> Unit,
     onBack: (() -> Unit)? = null,
+    initial: Kind = kinds.first(),
 ) {
-    var kind by rememberSaveable(kinds) { mutableStateOf(kinds.first()) }
+    var kind by rememberSaveable(kinds) { mutableStateOf(if (initial in kinds) initial else kinds.first()) }
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val playthrough = settings.activePlaythrough
     val needPlaythrough = LocalNeedPlaythrough.current
@@ -119,6 +124,7 @@ fun EntryListScreen(
     // Rows are grouped the way the game's map groups them: by chapter for the story, by sub-category otherwise.
     val groups = shown.groupBy { it.category }
     var adding by rememberSaveable { mutableStateOf(false) }
+    var collapsed by rememberSaveable { mutableStateOf(emptyList<String>()) }
     val generate = { app.generator.generateList(kind, region, category) }
     val done = scoped.count { it.done }
 
@@ -180,11 +186,17 @@ fun EntryListScreen(
                         }
                     }
                     groups.forEach { (name, rows) ->
+                        // A tap on a heading folds its chapter or group away; a search shows every match regardless.
+                        val folded = kind != Kind.REFERENCE && query.isBlank() && "${kind.name}:$name" in collapsed
                         // Type-prefixed keys: a header and a row must never collide.
                         if (kind != Kind.REFERENCE) item(key = "h:$name") {
-                            GroupLabel(if (kind.checkable) "$name  ·  ${rows.count { it.done }}/${rows.size}" else name)
+                            GroupHeader(
+                                if (kind.checkable) "$name  ·  ${rows.count { it.done }}/${rows.size}" else name,
+                                open = !folded,
+                                onToggle = { val k = "${kind.name}:$name"; collapsed = if (k in collapsed) collapsed - k else collapsed + k },
+                            )
                         }
-                        items(rows, key = { "e:${it.id}" }) { entry ->
+                        if (!folded) items(rows, key = { "e:${it.id}" }) { entry ->
                             val hidden = hideAfter != null && entry.sort > hideAfter && !entry.done
                             if (hidden) HiddenRow() else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
                                 // Ticks belong to a playthrough, so the first tick asks for one to be set up.
@@ -210,6 +222,19 @@ fun EntryListScreen(
             adding = false
         },
     )
+}
+
+/**
+ * One region's lists. The player arrives on the type they picked and can switch to any other type that has something in the
+ * region (the story is always offered), so they don't have to go back to the map to change type.
+ */
+@Composable
+fun RegionListScreen(app: GuideApp, region: String, initial: Kind, onOpen: (Long) -> Unit, onOpenSettings: () -> Unit, onBack: () -> Unit) {
+    val settings by app.settings.state.collectAsStateWithLifecycle()
+    val placed by remember(settings.activePlaythrough) { app.repo.placed(settings.activePlaythrough) }.collectAsStateWithLifecycle(null)
+    val here = placed?.filter { it.region == region }?.map { it.kind }?.toSet() ?: return
+    val kinds = Kind.REGIONAL.filter { it == Kind.MISSION || it == initial || it in here }
+    EntryListScreen(app, kinds, region, region, Modifier, onOpen, onOpenSettings, onBack, initial)
 }
 
 @Composable
@@ -296,8 +321,45 @@ private fun HiddenRow() {
     )
 }
 
+/** A group heading that folds its rows away when tapped. */
+@Composable
+private fun GroupHeader(text: String, open: Boolean, onToggle: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(onClickLabel = if (open) "Collapse" else "Expand", onClick = onToggle).padding(end = 20.dp),
+        verticalAlignment = Alignment.Bottom,
+    ) {
+        GroupLabel(text, Modifier.weight(1f))
+        Icon(
+            painterResource(R.drawable.ic_chevron), null,
+            Modifier.padding(bottom = 8.dp).size(18.dp).rotate(if (open) 90f else 0f),
+            tint = MaterialTheme.colorScheme.primary,
+        )
+    }
+}
+
+/** A ticked row, slimmed to one line so what is left to do stands out. */
+@Composable
+private fun DoneRow(entry: Entry, onOpen: () -> Unit, onToggle: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().height(40.dp).clickable(onClick = onOpen).padding(start = 8.dp, end = 20.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Checkbox(checked = true, onCheckedChange = onToggle, modifier = Modifier.scale(0.85f))
+        Text(
+            entry.title,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textDecoration = TextDecoration.LineThrough,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f),
+        )
+    }
+}
+
 @Composable
 private fun EntryRow(entry: Entry, checkable: Boolean, showRegion: Boolean, onOpen: () -> Unit, onToggle: (Boolean) -> Unit) {
+    if (checkable && entry.done) return DoneRow(entry, onOpen, onToggle)
     Row(
         Modifier.fillMaxWidth().clickable(onClick = onOpen).padding(start = if (checkable) 8.dp else 24.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,

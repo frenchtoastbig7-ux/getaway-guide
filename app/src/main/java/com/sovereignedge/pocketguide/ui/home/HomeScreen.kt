@@ -280,7 +280,24 @@ fun HomeScreen(
                     modifier = Modifier.padding(horizontal = 24.dp),
                 )
                 Spacer(Modifier.height(8.dp))
-                shownPin.entries.sortedBy { Kind.REGIONAL.indexOf(it.kind) }.forEach { entry ->
+                // A pin can hold several types; with more than one, chips narrow the list to one of them.
+                var only by remember(shownPin.key) { mutableStateOf<Kind?>(null) }
+                val kindsInPin = Kind.REGIONAL.filter { k -> shownPin.entries.any { it.kind == k } }
+                if (kindsInPin.size > 1) {
+                    Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterChip(selected = only == null, onClick = { only = null }, label = { Text("All ${shownPin.entries.size}") })
+                        kindsInPin.forEach { kind ->
+                            FilterChip(
+                                selected = only == kind,
+                                onClick = { only = if (only == kind) null else kind },
+                                label = { Text("${kind.label} ${shownPin.entries.count { it.kind == kind }}") },
+                                leadingIcon = { AppIcon(kindIcon(kind), null, Modifier.size(16.dp)) },
+                                colors = FilterChipDefaults.filterChipColors(selectedContainerColor = kindColor(kind), selectedLabelColor = INK, selectedLeadingIconColor = INK),
+                            )
+                        }
+                    }
+                }
+                shownPin.entries.filter { only == null || it.kind == only }.sortedBy { Kind.REGIONAL.indexOf(it.kind) }.forEach { entry ->
                     Row(
                         Modifier.fillMaxWidth().clickable { pinSheet = null; onOpenEntry(entry.id) }.padding(start = 12.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically,

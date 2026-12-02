@@ -207,7 +207,7 @@ fun AppRoot(app: GuideApp) {
                         is Route.Setup -> SetupScreen(app, route.playthroughId, onDone = back)
                         Route.Journal -> JournalScreen(app, onBack = back, onOpenEntry = openPage)
                         Route.Chat -> AskScreen(app, Modifier.navigationBarsPadding(), onOpenSettings = openSettings, onOpenAi = { aiFor = 0L }, onBack = back)
-                        is Route.RegionList -> EntryListScreen(app, listOf(route.kind), route.region, route.region, Modifier, openPage, openSettings, onBack = back)
+                        is Route.RegionList -> com.sovereignedge.pocketguide.ui.entries.RegionListScreen(app, route.region, route.kind, openPage, openSettings, onBack = back)
                     } }
                     if (routes.isNotEmpty()) {
                         // The assistant panel handles Back itself: it steps through the site's history first.
