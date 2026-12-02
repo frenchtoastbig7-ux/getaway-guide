@@ -67,6 +67,9 @@ internal fun mapRect(size: Size, aspect: Float): Rect {
 /** How far the map can be pinched in. */
 internal const val MAX_ZOOM = 7f
 
+/** How far it can be pinched out: a little past the whole map, so Leonida sits in some open sea. */
+internal const val MIN_ZOOM = 0.8f
+
 /** From this zoom on, the whole-map view names places and shows pins, as an open region does. */
 internal const val DETAIL_ZOOM = 1.6f
 
@@ -78,10 +81,12 @@ internal data class MapCamera(val canvas: Size, val zoom: Float, val focusX: Flo
 
     /**
      * The camera after a pinch or drag: zoomed by [factor] about [centroid] (so the spot under the fingers stays put)
-     * and moved by [pan]. Zoom is kept between the whole map and [MAX_ZOOM].
+     * and moved by [pan]. Zoom is kept between [MIN_ZOOM] and [MAX_ZOOM].
      */
     fun moved(centroid: Offset, pan: Offset, factor: Float): MapCamera {
-        val next = (zoom * factor).coerceIn(1f, MAX_ZOOM)
+        val next = (zoom * factor).coerceIn(MIN_ZOOM, MAX_ZOOM)
+        // At or past the whole map there is nowhere to pan to, so the map stays centred.
+        if (next <= 1f) return copy(zoom = next, focusX = 0.5f, focusY = 0.5f)
         val (mx, my) = toMap(centroid)
         val anchor = centroid + pan - centre
         // The focus may move only as far as keeps the drawing covering the middle of the screen: not at all when the
