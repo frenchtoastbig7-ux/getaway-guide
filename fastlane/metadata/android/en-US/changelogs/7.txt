@@ -1,0 +1,4 @@
+• Fixes a crash when flicking the map quickly.
+• A drag that stops before you let go no longer keeps gliding, and the glide never runs past the map's edge.
+• Pins always finish popping in after you change a type filter.
+• With the story ahead hidden, a later mission's page no longer flashes before it is covered.
