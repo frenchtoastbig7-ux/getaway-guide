@@ -35,17 +35,27 @@ object Spoilers {
 
 /**
  * Whether an entry is story still ahead of the player that the active playthrough asks to hide. Story missions are
- * in play order, so anything past the first unticked one is ahead.
+ * in play order, so anything past the first unticked one is ahead. Until the playthrough and its progress have loaded,
+ * [loaded] is false and every unfinished mission counts as ahead, so nothing can flash uncovered.
  */
+class StoryAhead(val loaded: Boolean, private val test: (Entry) -> Boolean) {
+    operator fun invoke(entry: Entry): Boolean =
+        if (loaded) test(entry) else entry.kind == Kind.MISSION && !entry.done && !Spoilers.isRevealed(entry.id)
+}
+
 @Composable
-fun rememberStoryAhead(app: GuideApp): (Entry) -> Boolean {
+fun rememberStoryAhead(app: GuideApp): StoryAhead {
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val playthrough = settings.activePlaythrough
-    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
-    val hide = playthroughs.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true
-    val missions by remember(playthrough) { app.repo.entries(Kind.MISSION, playthrough) }.collectAsStateWithLifecycle(emptyList())
-    val next = missions.firstOrNull { !it.done }?.sort
-    return { entry ->
+    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(null)
+    // Keyed on the playthrough, so a switch starts from "not loaded" rather than the last one's progress.
+    val missions by remember(playthrough) { app.repo.entries(Kind.MISSION, playthrough) }.collectAsStateWithLifecycle(null)
+    val all = playthroughs
+    val list = missions
+    if (all == null || list == null) return StoryAhead(false) { false }
+    val hide = all.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true
+    val next = list.firstOrNull { !it.done }?.sort
+    return StoryAhead(true) { entry ->
         hide && next != null && entry.kind == Kind.MISSION && !entry.done && entry.sort > next && !Spoilers.isRevealed(entry.id)
     }
 }

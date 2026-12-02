@@ -86,6 +86,8 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
         },
     ) { padding ->
         val current = entry ?: return@Scaffold
+        // Wait for the spoiler check, so a page further on never shows for a frame before it is covered.
+        if (!ahead.loaded) return@Scaffold
         // Story still ahead stays covered until the player chooses to read it.
         if (ahead(current)) {
             Column(Modifier.padding(padding).fillMaxSize().padding(horizontal = 4.dp)) {

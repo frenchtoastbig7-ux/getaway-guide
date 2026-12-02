@@ -1,10 +1,11 @@
 package com.sovereignedge.pocketguide.ui.home
 
+import androidx.compose.ui.geometry.isSpecified
 import androidx.compose.animation.core.AnimationVector1D
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.exponentialDecay
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.LinearOutSlowInEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.calculateTargetValue
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -452,7 +453,10 @@ private fun DrawnMap(
         val fresh = shownKeys.filter { it !in grown }
         fresh.forEach { grown[it] = Animatable(0f) }
         if (fresh.isNotEmpty() && zoom.isRunning) delay(160)
-        fresh.forEachIndexed { i, key -> launch { delay(i.coerceAtMost(12) * 18L); grown[key]?.animateTo(1f, Springs.pop()) } }
+        // Every pin not yet fully grown carries on, including ones a cancelled earlier run left part-way.
+        grown.keys.filter { (grown[it]?.value ?: 1f) < 1f }.sortedBy { it !in fresh }.forEachIndexed { i, key ->
+            launch { delay(i.coerceAtMost(12) * 18L); grown[key]?.animateTo(1f, Springs.pop()) }
+        }
     }
     // A pin squishes while it is held, then springs back.
     var held by remember { mutableStateOf<String?>(null) }
@@ -486,6 +490,9 @@ private fun DrawnMap(
                     var pinched = false
                     var travelled = 0f
                     var scaled = 1f
+                    // When the finger last moved, and when it lifted: a hold before release means no glide.
+                    var lastMoveAt = 0L
+                    var liftedAt = 0L
                     do {
                         val event = awaitPointerEvent()
                         if (event.changes.any { it.isConsumed }) break
@@ -499,13 +506,21 @@ private fun DrawnMap(
                         if (moving) {
                             if (event.changes.count { it.pressed } > 1) pinched = true
                             val canvas = Size(size.width.toFloat(), size.height.toFloat())
-                            val next = MapCamera(canvas, zoom.value, focusX.value, focusY.value).moved(event.calculateCentroid(useCurrent = false), pan, factor, elastic = true)
-                            scope.launch { zoom.snapTo(next.zoom); focusX.snapTo(next.focusX); focusY.snapTo(next.focusY) }
+                            // A pointer-up event can have no centroid (NaN); moving the camera by it would wreck every value.
+                            val centroid = event.calculateCentroid(useCurrent = false)
+                            val next = if (centroid.isSpecified && centroid.x.isFinite() && centroid.y.isFinite()) {
+                                MapCamera(canvas, zoom.value, focusX.value, focusY.value).moved(centroid, pan, factor, elastic = true)
+                            } else null
+                            if (next != null && next.zoom.isFinite() && next.focusX.isFinite() && next.focusY.isFinite()) {
+                                scope.launch { zoom.snapTo(next.zoom); focusX.snapTo(next.focusX); focusY.snapTo(next.focusY) }
+                            }
                             event.changes.firstOrNull { it.pressed }?.let { tracker.addPosition(it.uptimeMillis, it.position) }
+                            if (event.changes.any { it.positionChanged() }) lastMoveAt = event.changes.maxOf { it.uptimeMillis }
                             event.changes.forEach { if (it.positionChanged()) it.consume() }
                             // Pinching an open region all the way back out closes it.
-                            if (openNow != null && next.zoom <= 1.08f) openRegion(null)
+                            if (openNow != null && next != null && next.zoom <= 1.08f) openRegion(null)
                         }
+                        liftedAt = event.changes.maxOf { it.uptimeMillis }
                     } while (event.changes.any { it.pressed })
                     if (!moving) return@awaitEachGesture
 
@@ -517,18 +532,18 @@ private fun DrawnMap(
                         scope.launch { zoom.animateTo(home.zoom, Springs.pop()) }
                         scope.launch { focusX.animateTo(home.focusX, Springs.settle()) }
                         scope.launch { focusY.animateTo(home.focusY, Springs.settle()) }
-                    } else if (!pinched) {
+                    } else if (!pinched && liftedAt - lastMoveAt < 80L) {
                         val range = camera.focusRange() ?: return@awaitEachGesture
                         val (vx, vy) = camera.focusVelocity(tracker.calculateVelocity().let { Offset(it.x, it.y) })
-                        // Where a natural slow-down would stop, kept on the map, reached by a no-bounce spring that starts at the
-                        // finger's speed: the drag carries on and eases to rest.
+                        // Where a natural slow-down would stop, kept on the map, reached with an ease-out: the drag carries on
+                        // and comes to rest. An ease-out never overshoots, so the glide cannot pass the map's edge.
                         val decay = exponentialDecay<Float>(frictionMultiplier = 1.6f)
-                        val glide = spring<Float>(dampingRatio = Spring.DampingRatioNoBouncy, stiffness = Spring.StiffnessVeryLow)
-                        if (vx.isFinite() && vy.isFinite()) {
+                        val glide = tween<Float>(durationMillis = 650, easing = LinearOutSlowInEasing)
+                        if (vx.isFinite() && vy.isFinite() && camera.focusX.isFinite() && camera.focusY.isFinite()) {
                             val tx = decay.calculateTargetValue(camera.focusX, vx).coerceIn(range)
                             val ty = decay.calculateTargetValue(camera.focusY, vy).coerceIn(range)
-                            scope.launch { focusX.animateTo(tx, glide, initialVelocity = if (tx == camera.focusX) 0f else vx) }
-                            scope.launch { focusY.animateTo(ty, glide, initialVelocity = if (ty == camera.focusY) 0f else vy) }
+                            scope.launch { focusX.animateTo(tx, glide) }
+                            scope.launch { focusY.animateTo(ty, glide) }
                         }
                     }
                 }
