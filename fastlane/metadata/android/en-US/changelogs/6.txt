@@ -1,0 +1,3 @@
+• Hide the story ahead now has a switch right on the Story page.
+• Springier feel: rows and cards bounce when tapped, lists animate as chapters fold and missions are ticked, and progress bars spring forward.
+• The map stretches a little past its zoom limits and springs back, drags glide to a stop, and pins pop in and squish when pressed.
