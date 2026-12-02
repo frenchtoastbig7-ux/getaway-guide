@@ -1,36 +1,31 @@
-# Privacy policy
+# Getaway Guide privacy policy
 
-*Getaway Guide, by Sovereign Edge Inc. Last updated 1 December 2026.*
+Last updated: 1 December 2026
 
-Getaway Guide is a game guide that works on your phone without an account. Sovereign Edge Inc. does not collect,
-receive or store any of your data, and the app contains no analytics, advertising or tracking.
+Getaway Guide is published by Sovereign Edge Inc. as part of Waypoint - A Project by Sovereign Edge Inc. It is an unofficial fan guide and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
 
-## What stays on your phone
+## What we collect
 
-Your playthroughs, ticks, journal, notes, pins, settings and any map picture you import are stored only in the app's
-private storage on your phone. If Android backup is turned on for your phone, your playthroughs, ticks, notes and pins
-are included in your own Google backup so they can be restored to a new phone; your settings and API key are not.
-Erase everything at any time with Settings > Erase all guide data, or by uninstalling the app.
+Nothing. Getaway Guide has no account, no analytics, no advertising and no server of ours. Your progress, ticks, notes, pins and settings are stored only on your phone. Uninstalling the app deletes them.
 
-## Features that use the internet, only when you use them
+## Optional features that go online
 
-- **Ask your own AI.** When you pick Claude, ChatGPT or Gemini, the question you wrote, plus a short summary of your
-  playthrough, is handed to that service's app or opened on its website. That service's own privacy policy applies.
-  The app does not see your login or the conversation.
-- **Claude API key (optional).** If you add your own key, your questions and the page being written are sent to
-  Anthropic's API with that key, under Anthropic's terms. The key is encrypted with your phone's Android Keystore and
-  is sent only to Anthropic.
-- **Xbox sync (optional, where available).** If you sign in with Microsoft, the app reads the list of Grand Theft
-  Auto VI achievements you have unlocked, to tick matching missions. You sign in on Microsoft's own page; the app
-  never sees your password, and it keeps nothing from your account after the sync.
-- **Links.** Source links on guide pages open in your browser.
+The guide works fully offline. Three optional features use the internet, and only when you choose to use them:
 
-None of these send anything to Sovereign Edge Inc.
+- **AI button.** Opens Claude, ChatGPT or Gemini on the provider's own page, with your question and playthrough filled in. You sign in with your own account on their page. The app does not see your login or the conversation. That provider's privacy policy applies.
+- **Claude API key.** If you add your own Anthropic API key in Settings, your questions and the relevant guide context are sent from your phone directly to Anthropic to produce answers. The key is stored on your phone only. Anthropic's privacy policy applies, and usage is billed to your key.
+- **Xbox sync.** If you sign in on Microsoft's page, the app reads which Grand Theft Auto VI achievements are unlocked and offers to tick the matching story missions. No password reaches the app and nothing from your account is stored. Microsoft's privacy policy applies.
+
+None of this data is sent to Sovereign Edge Inc.
 
 ## Children
 
-The app is a guide to a game rated for adults and is not directed at children.
+Getaway Guide is intended for adults and is not directed at children.
+
+## Changes
+
+If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
 
-Questions about this policy: open an issue at https://github.com/frenchtoastbig7-ux/getaway-guide/issues.
+Questions: open an issue at https://github.com/frenchtoastbig7-ux/getaway-guide/issues
