@@ -1,5 +1,6 @@
 package com.sovereignedge.pocketguide.ui.ai
 
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import android.content.ActivityNotFoundException
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -8,7 +9,6 @@ import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
 import androidx.browser.customtabs.CustomTabsIntent
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -135,7 +135,7 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenChat: ()
             AiProvider.entries.forEach { provider ->
                 Row(
                     Modifier.fillMaxWidth()
-                        .clickable(enabled = question.isNotBlank()) {
+                        .bouncyClickable(enabled = question.isNotBlank()) {
                             val prompt = Prompts.handOff(question.trim(), brief, entry, app.settings.current.spoilerFree)
                             onDismiss()
                             handOff(context, provider, prompt)
@@ -160,7 +160,7 @@ fun AiSheet(app: GuideApp, entryId: Long?, onDismiss: () -> Unit, onOpenChat: ()
             GroupLabel("With an API key")
             val keyed = app.settings.current.hasApiKey
             Row(
-                    Modifier.fillMaxWidth().clickable { onDismiss(); if (keyed) onOpenChat() else onOpenSettings() }.padding(horizontal = 24.dp, vertical = 10.dp),
+                    Modifier.fillMaxWidth().bouncyClickable { onDismiss(); if (keyed) onOpenChat() else onOpenSettings() }.padding(horizontal = 24.dp, vertical = 10.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Monogram("K")

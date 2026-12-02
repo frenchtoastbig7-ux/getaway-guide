@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.entries
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,6 +26,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
+import androidx.compose.animation.animateContentSize
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.layout.Box
+import com.sovereignedge.pocketguide.ui.common.Springs
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.Text
@@ -189,7 +193,7 @@ fun EntryListScreen(
                                 if (kind == Kind.MISSION && region == null) all.firstOrNull { !it.done }?.let { next ->
                                     Spacer(Modifier.height(14.dp))
                                     Text("NEXT UP", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
-                                    Text(next.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.clickable { onOpen(next.id) })
+                                    Text(next.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.bouncyClickable { onOpen(next.id) })
                                 }
                                 if (kind == Kind.MISSION && region == null) {
                                     Spacer(Modifier.height(8.dp))
@@ -224,16 +228,20 @@ fun EntryListScreen(
                         // Type-prefixed keys: a header and a row must never collide.
                         if (kind != Kind.REFERENCE) item(key = "h:$name") {
                             GroupHeader(
-                                if (kind.checkable) "$name  ·  ${rows.count { it.done }}/${rows.size}" else name,
+                                modifier = Modifier.animateItem(placementSpec = Springs.settle()),
+                                text = if (kind.checkable) "$name  ·  ${rows.count { it.done }}/${rows.size}" else name,
                                 open = !folded,
                                 onToggle = { val k = "${kind.name}:$name"; collapsed = if (k in collapsed) collapsed - k else collapsed + k },
                             )
                         }
                         if (!folded) items(rows, key = { "e:${it.id}" }) { entry ->
-                            if (ahead(entry)) SpoilerRow { Spoilers.reveal(entry.id) } else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
-                                // Ticks belong to a playthrough, so the first tick asks for one to be set up.
-                                if (playthrough == 0L) needPlaythrough() else scope.launch { app.repo.setEntryDone(playthrough, entry.id, ticked) }
-                            })
+                            // Rows slide into place when a chapter folds or opens, and resize on a spring when ticked or revealed.
+                            Box(Modifier.animateItem(fadeInSpec = Springs.settle(), placementSpec = Springs.settle(), fadeOutSpec = Springs.settle()).animateContentSize(Springs.settle())) {
+                                if (ahead(entry)) SpoilerRow { Spoilers.reveal(entry.id) } else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
+                                    // Ticks belong to a playthrough, so the first tick asks for one to be set up.
+                                    if (playthrough == 0L) needPlaythrough() else scope.launch { app.repo.setEntryDone(playthrough, entry.id, ticked) }
+                                })
+                            }
                         }
                     }
                     if (shown.isEmpty()) item(key = "none") {
@@ -344,15 +352,16 @@ private fun AddEntryDialog(kind: Kind, region: String?, fixedCategory: String?, 
 
 /** A group heading that folds its rows away when tapped. */
 @Composable
-private fun GroupHeader(text: String, open: Boolean, onToggle: () -> Unit) {
+private fun GroupHeader(text: String, open: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
+    val turn by animateFloatAsState(if (open) 90f else 0f, Springs.pop(), label = "chevron")
     Row(
-        Modifier.fillMaxWidth().clickable(onClickLabel = if (open) "Collapse" else "Expand", onClick = onToggle).padding(end = 20.dp),
+        modifier.fillMaxWidth().bouncyClickable(onClickLabel = if (open) "Collapse" else "Expand", onClick = onToggle).padding(end = 20.dp),
         verticalAlignment = Alignment.Bottom,
     ) {
         GroupLabel(text, Modifier.weight(1f))
         Icon(
             painterResource(R.drawable.ic_chevron), null,
-            Modifier.padding(bottom = 8.dp).size(18.dp).rotate(if (open) 90f else 0f),
+            Modifier.padding(bottom = 8.dp).size(18.dp).rotate(turn),
             tint = MaterialTheme.colorScheme.primary,
         )
     }
@@ -362,7 +371,7 @@ private fun GroupHeader(text: String, open: Boolean, onToggle: () -> Unit) {
 @Composable
 private fun DoneRow(entry: Entry, onOpen: () -> Unit, onToggle: (Boolean) -> Unit) {
     Row(
-        Modifier.fillMaxWidth().height(40.dp).clickable(onClick = onOpen).padding(start = 8.dp, end = 20.dp),
+        Modifier.fillMaxWidth().height(40.dp).bouncyClickable(onClick = onOpen).padding(start = 8.dp, end = 20.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Checkbox(checked = true, onCheckedChange = onToggle, modifier = Modifier.scale(0.85f))
@@ -382,7 +391,7 @@ private fun DoneRow(entry: Entry, onOpen: () -> Unit, onToggle: (Boolean) -> Uni
 private fun EntryRow(entry: Entry, checkable: Boolean, showRegion: Boolean, onOpen: () -> Unit, onToggle: (Boolean) -> Unit) {
     if (checkable && entry.done) return DoneRow(entry, onOpen, onToggle)
     Row(
-        Modifier.fillMaxWidth().clickable(onClick = onOpen).padding(start = if (checkable) 8.dp else 24.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
+        Modifier.fillMaxWidth().bouncyClickable(onClick = onOpen).padding(start = if (checkable) 8.dp else 24.dp, end = 20.dp, top = 6.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         if (checkable) Checkbox(checked = entry.done, onCheckedChange = onToggle)

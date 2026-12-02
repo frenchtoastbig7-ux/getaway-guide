@@ -1,14 +1,30 @@
 package com.sovereignedge.pocketguide.ui.home
 
+import androidx.compose.animation.core.AnimationVector1D
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.exponentialDecay
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.calculateTargetValue
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.calculateCentroid
+import androidx.compose.foundation.gestures.calculatePan
+import androidx.compose.foundation.gestures.calculateZoom
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.ui.input.pointer.positionChanged
+import androidx.compose.ui.input.pointer.util.VelocityTracker
+import kotlin.math.abs
+import com.sovereignedge.pocketguide.ui.common.Springs
+import kotlinx.coroutines.delay
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import android.graphics.BitmapFactory
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGesturesAfterLongPress
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.detectTransformGestures
@@ -210,7 +226,7 @@ fun HomeScreen(
                     }
                 } else {
                     val next = standing.next
-                    Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    Column(Modifier.bouncyClickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
                         Text(active?.name?.uppercase() ?: "GETAWAY GUIDE", style = MaterialTheme.typography.titleLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         Text(
                             when {
@@ -333,7 +349,7 @@ fun HomeScreen(
                         return@forEach
                     }
                     Row(
-                        Modifier.fillMaxWidth().clickable { pinSheet = null; onOpenEntry(entry.id) }.padding(start = 12.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
+                        Modifier.fillMaxWidth().bouncyClickable { pinSheet = null; onOpenEntry(entry.id) }.padding(start = 12.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Checkbox(checked = entry.done, onCheckedChange = { done ->
@@ -363,7 +379,7 @@ fun HomeScreen(
                     // The story is always offered; a map group only when it has something in this region.
                     if (rows.isEmpty() && kind != Kind.MISSION) return@forEach
                     Row(
-                        Modifier.fillMaxWidth().clickable { topicsFor = null; onOpenList(kind, region.name) }.padding(horizontal = 24.dp, vertical = 14.dp),
+                        Modifier.fillMaxWidth().bouncyClickable { topicsFor = null; onOpenList(kind, region.name) }.padding(horizontal = 24.dp, vertical = 14.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         AppIcon(kindIcon(kind), null, Modifier.size(24.dp))
@@ -417,9 +433,9 @@ private fun DrawnMap(
     val focusX = remember { Animatable(0.5f) }
     val focusY = remember { Animatable(0.5f) }
     LaunchedEffect(open) {
-        launch { zoom.animateTo(open?.zoom ?: 1f, tween(450)) }
-        launch { focusX.animateTo(open?.focus?.first ?: 0.5f, tween(450)) }
-        launch { focusY.animateTo(open?.focus?.second ?: 0.5f, tween(450)) }
+        launch { zoom.animateTo(open?.zoom ?: 1f, Springs.settle()) }
+        launch { focusX.animateTo(open?.focus?.first ?: 0.5f, Springs.settle()) }
+        launch { focusY.animateTo(open?.focus?.second ?: 0.5f, Springs.settle()) }
     }
     val detailed = open != null || zoom.value >= DETAIL_ZOOM
     val shown = when {
@@ -427,11 +443,26 @@ private fun DrawnMap(
         detailed -> pins
         else -> emptyList()
     }
+    // Each pin pops in on a spring when it appears: a region opening, pinching into detail, or a type chip switched on.
+    // While the camera is still flying, the pop waits a moment so pins land with it.
+    val grown = remember { mutableStateMapOf<String, Animatable<Float, AnimationVector1D>>() }
+    val shownKeys = shown.map { it.key }.toSet()
+    LaunchedEffect(shownKeys) {
+        grown.keys.retainAll(shownKeys)
+        val fresh = shownKeys.filter { it !in grown }
+        fresh.forEach { grown[it] = Animatable(0f) }
+        if (fresh.isNotEmpty() && zoom.isRunning) delay(160)
+        fresh.forEachIndexed { i, key -> launch { delay(i.coerceAtMost(12) * 18L); grown[key]?.animateTo(1f, Springs.pop()) } }
+    }
+    // A pin squishes while it is held, then springs back.
+    var held by remember { mutableStateOf<String?>(null) }
+    var lastHeld by remember { mutableStateOf<String?>(null) }
+    val squish by animateFloatAsState(if (held != null) 0.82f else 1f, Springs.press(), label = "pin press")
     // Back, with no region open but the map pinched in, returns to the whole map.
     BackHandler(enabled = open == null && zoom.value > 1.05f) {
-        scope.launch { zoom.animateTo(1f, tween(300)) }
-        scope.launch { focusX.animateTo(0.5f, tween(300)) }
-        scope.launch { focusY.animateTo(0.5f, tween(300)) }
+        scope.launch { zoom.animateTo(1f, Springs.settle()) }
+        scope.launch { focusX.animateTo(0.5f, Springs.settle()) }
+        scope.launch { focusY.animateTo(0.5f, Springs.settle()) }
     }
 
     // The gesture handlers are long-lived coroutines, so they read the current pins and callbacks through these.
@@ -445,20 +476,77 @@ private fun DrawnMap(
     Canvas(
         modifier
             .pointerInput(Unit) {
-                detectTransformGestures { centroid, pan, factor, _ ->
+                // Pinch and drag. Past the zoom limits the map stretches a little and springs back on release; a
+                // drag let go while moving keeps gliding and eases to a stop.
+                awaitEachGesture {
+                    awaitFirstDown(requireUnconsumed = false)
+                    scope.launch { zoom.stop(); focusX.stop(); focusY.stop() }
+                    val tracker = VelocityTracker()
+                    var moving = false
+                    var pinched = false
+                    var travelled = 0f
+                    var scaled = 1f
+                    do {
+                        val event = awaitPointerEvent()
+                        if (event.changes.any { it.isConsumed }) break
+                        val factor = event.calculateZoom()
+                        val pan = event.calculatePan()
+                        if (!moving) {
+                            travelled += pan.getDistance()
+                            scaled *= factor
+                            moving = travelled > viewConfiguration.touchSlop || abs(1f - scaled) * size.width / 2f > viewConfiguration.touchSlop
+                        }
+                        if (moving) {
+                            if (event.changes.count { it.pressed } > 1) pinched = true
+                            val canvas = Size(size.width.toFloat(), size.height.toFloat())
+                            val next = MapCamera(canvas, zoom.value, focusX.value, focusY.value).moved(event.calculateCentroid(useCurrent = false), pan, factor, elastic = true)
+                            scope.launch { zoom.snapTo(next.zoom); focusX.snapTo(next.focusX); focusY.snapTo(next.focusY) }
+                            event.changes.firstOrNull { it.pressed }?.let { tracker.addPosition(it.uptimeMillis, it.position) }
+                            event.changes.forEach { if (it.positionChanged()) it.consume() }
+                            // Pinching an open region all the way back out closes it.
+                            if (openNow != null && next.zoom <= 1.08f) openRegion(null)
+                        }
+                    } while (event.changes.any { it.pressed })
+                    if (!moving) return@awaitEachGesture
+
                     val canvas = Size(size.width.toFloat(), size.height.toFloat())
-                    val next = MapCamera(canvas, zoom.value, focusX.value, focusY.value).moved(centroid, pan, factor)
-                    scope.launch {
-                        zoom.snapTo(next.zoom)
-                        focusX.snapTo(next.focusX)
-                        focusY.snapTo(next.focusY)
+                    val camera = MapCamera(canvas, zoom.value, focusX.value, focusY.value)
+                    val home = camera.settled()
+                    if (home.zoom != camera.zoom) {
+                        // Stretched past a limit: spring back with a little overshoot.
+                        scope.launch { zoom.animateTo(home.zoom, Springs.pop()) }
+                        scope.launch { focusX.animateTo(home.focusX, Springs.settle()) }
+                        scope.launch { focusY.animateTo(home.focusY, Springs.settle()) }
+                    } else if (!pinched) {
+                        val range = camera.focusRange() ?: return@awaitEachGesture
+                        val (vx, vy) = camera.focusVelocity(tracker.calculateVelocity().let { Offset(it.x, it.y) })
+                        // Where a natural slow-down would stop, kept on the map, reached by a no-bounce spring that starts at the
+                        // finger's speed: the drag carries on and eases to rest.
+                        val decay = exponentialDecay<Float>(frictionMultiplier = 1.6f)
+                        val glide = spring<Float>(dampingRatio = Spring.DampingRatioNoBouncy, stiffness = Spring.StiffnessVeryLow)
+                        if (vx.isFinite() && vy.isFinite()) {
+                            val tx = decay.calculateTargetValue(camera.focusX, vx).coerceIn(range)
+                            val ty = decay.calculateTargetValue(camera.focusY, vy).coerceIn(range)
+                            scope.launch { focusX.animateTo(tx, glide, initialVelocity = if (tx == camera.focusX) 0f else vx) }
+                            scope.launch { focusY.animateTo(ty, glide, initialVelocity = if (ty == camera.focusY) 0f else vy) }
+                        }
                     }
-                    // Pinching an open region all the way back out closes it.
-                    if (openNow != null && next.zoom <= 1.08f) openRegion(null)
                 }
             }
             .pointerInput(Unit) {
-                detectTapGestures { tap ->
+                detectTapGestures(
+                    onPress = { at ->
+                        val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), zoom.value, focusX.value, focusY.value)
+                        val under = pinsNow.zip(pinSpots(camera, pinsNow, PIN_GAP.toPx())).firstOrNull { (_, spot) -> (spot - at).getDistance() <= 30.dp.toPx() }?.first?.key
+                            ?: ACROSS_KEY.takeIf { openNow == null && acrossNow.isNotEmpty() && (camera.at(ACROSS_AT) - at).getDistance() <= 30.dp.toPx() }
+                        if (under != null) {
+                            held = under
+                            lastHeld = under
+                            tryAwaitRelease()
+                            held = null
+                        }
+                    },
+                ) { tap ->
                     val camera = MapCamera(Size(size.width.toFloat(), size.height.toFloat()), zoom.value, focusX.value, focusY.value)
                     // A pin under the finger wins over the region beneath it.
                     val pin = pinsNow.zip(pinSpots(camera, pinsNow, PIN_GAP.toPx())).map { (pin, spot) -> pin to (spot - tap).let { d -> hypot(d.x, d.y) } }
@@ -510,7 +598,7 @@ private fun DrawnMap(
             // Statewide entries and places the map can't position share one marker out at sea.
             if (across.isNotEmpty()) {
                 val spot = camera.at(ACROSS_AT)
-                val radius = 15.dp.toPx()
+                val radius = 15.dp.toPx() * (if (lastHeld == ACROSS_KEY) squish else 1f)
                 drawCircle(Color(0x66000000), radius + 3.dp.toPx(), spot + Offset(0f, 2.dp.toPx()))
                 drawCircle(Color.White, radius + 2.dp.toPx(), spot)
                 drawCircle(Color(0xFF16323F), radius, spot)
@@ -536,14 +624,18 @@ private fun DrawnMap(
             val allDone = pin.entries.all { it.done }
             // The pin takes the colour of whatever there is most of at that place.
             val colour = kindColor(pin.entries.groupingBy { it.kind }.eachCount().maxBy { it.value }.key)
-            val radius = if (pin.entries.size > 9) 17.dp.toPx() else 14.dp.toPx()
+            val grow = grown[pin.key]?.value ?: 1f
+            val radius = (if (pin.entries.size > 9) 17.dp.toPx() else 14.dp.toPx()) * grow * (if (lastHeld == pin.key) squish else 1f)
+            if (radius < 4f) return@forEach
             drawCircle(Color(0x66000000), radius + 3.dp.toPx(), spot + Offset(0f, 2.dp.toPx()))
             drawCircle(Color.White, radius + 2.dp.toPx(), spot)
             drawCircle(colour.copy(alpha = if (allDone) 0.45f else 1f), radius, spot)
             // The catch-all pin is ringed with dashes: it stands for the region, not for a spot.
             if (pin.place == null) drawCircle(INK, radius - 3.dp.toPx(), spot, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))))
-            val count = measurer.measure(pin.entries.size.toString(), pinCount)
-            drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
+            if (grow > 0.6f) {
+                val count = measurer.measure(pin.entries.size.toString(), pinCount)
+                drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
+            }
             label(pin.place?.name ?: "Around ${pin.region.name}", placeLabel, spot, below = radius + 3.dp.toPx(), above = radius + 3.dp.toPx())
         }
     }

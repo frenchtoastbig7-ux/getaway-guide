@@ -83,8 +83,15 @@ internal data class MapCamera(val canvas: Size, val zoom: Float, val focusX: Flo
      * The camera after a pinch or drag: zoomed by [factor] about [centroid] (so the spot under the fingers stays put)
      * and moved by [pan]. Zoom is kept between [MIN_ZOOM] and [MAX_ZOOM].
      */
-    fun moved(centroid: Offset, pan: Offset, factor: Float): MapCamera {
-        val next = (zoom * factor).coerceIn(MIN_ZOOM, MAX_ZOOM)
+    fun moved(centroid: Offset, pan: Offset, factor: Float, elastic: Boolean = false): MapCamera {
+        val raw = zoom * factor
+        // Elastic, a pinch past either limit still gives a little, with growing resistance; [settled] springs it back.
+        val next = when {
+            !elastic -> raw.coerceIn(MIN_ZOOM, MAX_ZOOM)
+            raw < MIN_ZOOM && factor < 1f -> (zoom * (1f - (1f - factor) * 0.3f)).coerceAtLeast(MIN_ZOOM * 0.85f)
+            raw > MAX_ZOOM && factor > 1f -> (zoom * (1f + (factor - 1f) * 0.3f)).coerceAtMost(MAX_ZOOM * 1.15f)
+            else -> raw
+        }
         // At or past the whole map there is nowhere to pan to, so the map stays centred.
         if (next <= 1f) return copy(zoom = next, focusX = 0.5f, focusY = 0.5f)
         val (mx, my) = toMap(centroid)
@@ -98,6 +105,20 @@ internal data class MapCamera(val canvas: Size, val zoom: Float, val focusX: Flo
             focusY = (my - anchor.y / (rect.height * next)).coerceIn(reach, 1f - reach),
         )
     }
+
+    /** The nearest camera inside the limits: where a stretched pinch springs back to. */
+    fun settled(): MapCamera {
+        val z = zoom.coerceIn(MIN_ZOOM, MAX_ZOOM)
+        if (z <= 1f) return copy(zoom = z, focusX = 0.5f, focusY = 0.5f)
+        val reach = 0.5f / z
+        return copy(zoom = z, focusX = focusX.coerceIn(reach, 1f - reach), focusY = focusY.coerceIn(reach, 1f - reach))
+    }
+
+    /** How far the focus may travel each way at this zoom, as (low, high); null when the whole map is showing. */
+    fun focusRange(): ClosedFloatingPointRange<Float>? = if (zoom <= 1f) null else (0.5f / zoom)..(1f - 0.5f / zoom)
+
+    /** A screen velocity in pixels per second as a focus velocity in fractions of the drawing. */
+    fun focusVelocity(pixels: Offset): Pair<Float, Float> = -pixels.x / (rect.width * zoom) to -pixels.y / (rect.height * zoom)
 
     /** A canvas point as fractions of the drawing. */
     fun toMap(point: Offset): Pair<Float, Float> {

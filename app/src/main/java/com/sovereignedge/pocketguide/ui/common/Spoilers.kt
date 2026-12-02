@@ -1,6 +1,5 @@
 package com.sovereignedge.pocketguide.ui.common
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -55,7 +54,7 @@ fun rememberStoryAhead(app: GuideApp): (Entry) -> Boolean {
 @Composable
 fun SpoilerRow(modifier: Modifier = Modifier, onReveal: () -> Unit) {
     Row(
-        modifier.fillMaxWidth().clickable(onClickLabel = "Reveal spoiler", onClick = onReveal).padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 12.dp),
+        modifier.fillMaxWidth().bouncyClickable(onClickLabel = "Reveal spoiler", onClick = onReveal).padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(16.dp),
     ) {

@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.sync
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -146,7 +146,7 @@ private fun Review(review: XboxSync.State.Review, onApply: (Set<Long>) -> Unit, 
                 items(items, key = { it.entry.id }) { item ->
                     val id = item.entry.id
                     Row(
-                        Modifier.fillMaxWidth().clickable { chosen = if (id in chosen) chosen - id else chosen + id }.padding(horizontal = 12.dp, vertical = 2.dp),
+                        Modifier.fillMaxWidth().bouncyClickable { chosen = if (id in chosen) chosen - id else chosen + id }.padding(horizontal = 12.dp, vertical = 2.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Checkbox(checked = id in chosen, onCheckedChange = { chosen = if (it) chosen + id else chosen - id })

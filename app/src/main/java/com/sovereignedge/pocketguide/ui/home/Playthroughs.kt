@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.home
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -46,7 +46,7 @@ fun PlaythroughSheet(app: GuideApp, onDismiss: () -> Unit, onEdit: (Playthrough)
             Spacer(Modifier.height(8.dp))
             playthroughs.forEach { playthrough ->
                 Row(
-                    Modifier.fillMaxWidth().clickable { app.settings.setActivePlaythrough(playthrough.id) }.padding(start = 12.dp, end = 8.dp),
+                    Modifier.fillMaxWidth().bouncyClickable { app.settings.setActivePlaythrough(playthrough.id) }.padding(start = 12.dp, end = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     RadioButton(selected = playthrough.id == settings.activePlaythrough, onClick = { app.settings.setActivePlaythrough(playthrough.id) })

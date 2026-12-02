@@ -1,7 +1,7 @@
 package com.sovereignedge.pocketguide.ui.home
 
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -127,7 +127,7 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
                         Kind.MAP_GROUPS.forEach { kind ->
                             val on = kind.name in setup.goals
                             Row(
-                                Modifier.fillMaxWidth().clickable {
+                                Modifier.fillMaxWidth().bouncyClickable {
                                     goalsTouched = true
                                     setup = setup.copy(goals = if (on) setup.goals - kind.name else setup.goals + kind.name)
                                 }.padding(vertical = 4.dp),
@@ -272,7 +272,7 @@ private fun Choice(title: String, body: String, selected: Boolean, onClick: () -
         Modifier.fillMaxWidth().padding(vertical = 4.dp),
         tone = if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLow,
     ) {
-        Column(Modifier.clickable(onClick = onClick).fillMaxWidth().padding(16.dp)) {
+        Column(Modifier.bouncyClickable(onClick = onClick).fillMaxWidth().padding(16.dp)) {
             Text(title, style = MaterialTheme.typography.titleMedium, color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface)
             Text(body, style = MaterialTheme.typography.bodySmall, color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant)
         }

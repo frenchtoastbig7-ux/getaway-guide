@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.now
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -148,7 +148,7 @@ fun NowScreen(
                     } else {
                         val walkthrough = remember(next.id, next.body) { Walkthrough.parse(next.body) }
                         Text("UP NEXT", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Text(next.title, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.clickable { onOpenEntry(next.id) })
+                        Text(next.title, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.bouncyClickable { onOpenEntry(next.id) })
                         if (next.region.isNotBlank()) {
                             Spacer(Modifier.height(6.dp))
                             Pill(next.region, MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
@@ -200,7 +200,7 @@ fun NowScreen(
                 } else {
                     standing.nearby.forEach { entry ->
                         Row(
-                            Modifier.fillMaxWidth().clickable { onOpenEntry(entry.id) }.padding(start = 8.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
+                            Modifier.fillMaxWidth().bouncyClickable { onOpenEntry(entry.id) }.padding(start = 8.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Checkbox(checked = false, onCheckedChange = { tick(entry, true) })
@@ -244,7 +244,7 @@ fun NowScreen(
             // ---------- Build ----------
             GroupLabel("Your build")
             Tile(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
-                Column(Modifier.clickable(onClick = onEditPlaythrough).fillMaxWidth().padding(20.dp)) {
+                Column(Modifier.bouncyClickable(onClick = onEditPlaythrough).fillMaxWidth().padding(20.dp)) {
                     val lines = listOfNotNull(
                         setup.jason.takeIf { it.isNotEmpty() }?.let { "Jason" to Setup.profileTip(it) },
                         setup.lucia.takeIf { it.isNotEmpty() && it != setup.jason }?.let { "Lucia" to Setup.profileTip(it) },

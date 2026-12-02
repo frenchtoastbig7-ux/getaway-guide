@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.settings
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -222,7 +222,7 @@ private fun Section(content: @Composable () -> Unit) {
 
 @Composable
 private fun Choice(label: String, selected: Boolean, modifier: Modifier = Modifier, onSelect: () -> Unit) {
-    Row(modifier.clickable(onClick = onSelect).padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(modifier.bouncyClickable(onClick = onSelect).padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
         RadioButton(selected = selected, onClick = onSelect)
         Text(label, style = MaterialTheme.typography.bodyLarge)
     }

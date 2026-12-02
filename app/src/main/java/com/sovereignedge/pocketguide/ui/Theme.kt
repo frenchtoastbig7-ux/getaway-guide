@@ -1,5 +1,6 @@
 package com.sovereignedge.pocketguide.ui
 
+import androidx.compose.runtime.getValue
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -122,10 +123,12 @@ fun PocketGuideTheme(themeMode: String = "dark", content: @Composable () -> Unit
 @Composable
 fun SunsetBar(fraction: Float, modifier: Modifier = Modifier) {
     val track = MaterialTheme.colorScheme.surfaceContainerHighest
+    // A tick springs the bar forward instead of jumping.
+    val shown by androidx.compose.animation.core.animateFloatAsState(fraction, com.sovereignedge.pocketguide.ui.common.Springs.pop(), label = "bar")
     Canvas(modifier.fillMaxWidth().height(8.dp)) {
         val radius = CornerRadius(size.height / 2)
         drawRoundRect(track, cornerRadius = radius)
-        val filled = size.width * fraction.coerceIn(0f, 1f)
+        val filled = size.width * shown.coerceIn(0f, 1f)
         if (filled > 0f) drawRoundRect(sunsetBrush(), size = Size(filled.coerceAtLeast(size.height), size.height), cornerRadius = radius)
     }
 }

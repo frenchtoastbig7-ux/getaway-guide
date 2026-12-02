@@ -1,6 +1,6 @@
 package com.sovereignedge.pocketguide.ui.now
 
-import androidx.compose.foundation.clickable
+import com.sovereignedge.pocketguide.ui.common.bouncyClickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -95,7 +95,7 @@ fun JournalScreen(app: GuideApp, onBack: () -> Unit, onOpenEntry: (Long) -> Unit
                         items(lines, key = { "j:${it.id}" }) { line ->
                             Row(
                                 Modifier.fillMaxWidth()
-                                    .clickable(enabled = line.entryId != 0L) { onOpenEntry(line.entryId) }
+                                    .bouncyClickable(enabled = line.entryId != 0L) { onOpenEntry(line.entryId) }
                                     .padding(start = 24.dp, end = 8.dp, top = 6.dp, bottom = 6.dp),
                                 verticalAlignment = Alignment.CenterVertically,
                             ) {
