@@ -1,0 +1,4 @@
+• Statewide finds that were missing from the map, like store stick-ups and towable ATMs, now sit under an Across Leonida marker.
+• With "hide the story ahead" on, later missions are covered everywhere: tap one to reveal it.
+• The map can pinch out a little past the whole of Leonida.
+• Region lists keep the type you picked.
