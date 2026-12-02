@@ -25,6 +25,9 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
@@ -111,6 +114,8 @@ fun EntryListScreen(
     val all by remember(kind, playthrough) { app.repo.entries(kind, playthrough) }.collectAsStateWithLifecycle(emptyList())
     // With "hide the story ahead" on, missions past the next one are covered until tapped.
     val ahead = rememberStoryAhead(app)
+    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
+    val active = playthroughs.firstOrNull { it.id == playthrough }
     val running by app.generator.running.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
 
@@ -185,6 +190,30 @@ fun EntryListScreen(
                                     Spacer(Modifier.height(14.dp))
                                     Text("NEXT UP", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
                                     Text(next.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.clickable { onOpen(next.id) })
+                                }
+                                if (kind == Kind.MISSION && region == null) {
+                                    Spacer(Modifier.height(8.dp))
+                                    // The same switch as in the playthrough's setup, kept here where the story is read.
+                                    val hiding = active?.setup?.hideAhead == true
+                                    val flip = { on: Boolean ->
+                                        val current = active
+                                        if (current == null) needPlaythrough() else scope.launch { app.repo.savePlaythrough(current.copy(setup = current.setup.copy(hideAhead = on))) }
+                                        Unit
+                                    }
+                                    Row(
+                                        Modifier.fillMaxWidth().toggleable(value = hiding, role = Role.Switch, onValueChange = flip),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                    ) {
+                                        Column(Modifier.weight(1f)) {
+                                            Text("Hide the story ahead", style = MaterialTheme.typography.titleSmall)
+                                            Text(
+                                                if (hiding) "Later missions are covered. Tap one to reveal it." else "Every mission's name and write-up is shown.",
+                                                style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            )
+                                        }
+                                        Switch(checked = hiding, onCheckedChange = null)
+                                    }
                                 }
                             }
                         }
