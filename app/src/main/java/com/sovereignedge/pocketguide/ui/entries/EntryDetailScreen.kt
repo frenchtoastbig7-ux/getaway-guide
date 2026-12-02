@@ -44,6 +44,7 @@ import com.sovereignedge.pocketguide.data.MiniMap
 import com.sovereignedge.pocketguide.data.Source
 import com.sovereignedge.pocketguide.data.Walkthrough
 import com.sovereignedge.pocketguide.ui.LocalNeedPlaythrough
+import com.sovereignedge.pocketguide.ui.common.rememberStoryAhead
 import com.sovereignedge.pocketguide.ui.common.AppIconButton
 import com.sovereignedge.pocketguide.ui.common.ConfirmDialog
 import com.sovereignedge.pocketguide.ui.common.BuildCard
@@ -70,6 +71,7 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
     var confirmRewrite by rememberSaveable { mutableStateOf(false) }
     var editing by rememberSaveable { mutableStateOf(false) }
     val write = { app.generator.writeBody(entryId) }
+    val ahead = rememberStoryAhead(app)
 
     Scaffold(
         topBar = {
@@ -84,6 +86,19 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
         },
     ) { padding ->
         val current = entry ?: return@Scaffold
+        // Story still ahead stays covered until the player chooses to read it.
+        if (ahead(current)) {
+            Column(Modifier.padding(padding).fillMaxSize().padding(horizontal = 4.dp)) {
+                Text(
+                    "This mission is further on than where you are, and your playthrough hides the story ahead.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+                )
+                com.sovereignedge.pocketguide.ui.common.SpoilerRow { com.sovereignedge.pocketguide.ui.common.Spoilers.reveal(current.id) }
+            }
+            return@Scaffold
+        }
         Column(Modifier.padding(padding).fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)) {
             Pill(listOf(current.region, current.category).filter { it.isNotBlank() }.joinToString("  ·  "), MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
             Spacer(Modifier.height(12.dp))

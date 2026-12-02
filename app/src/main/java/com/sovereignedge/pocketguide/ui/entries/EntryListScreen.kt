@@ -63,7 +63,10 @@ import com.sovereignedge.pocketguide.ui.common.AppIconButton
 import com.sovereignedge.pocketguide.ui.common.BigTitleBar
 import com.sovereignedge.pocketguide.ui.common.EmptyState
 import com.sovereignedge.pocketguide.ui.common.GroupLabel
+import com.sovereignedge.pocketguide.ui.common.SpoilerRow
+import com.sovereignedge.pocketguide.ui.common.Spoilers
 import com.sovereignedge.pocketguide.ui.common.Tile
+import com.sovereignedge.pocketguide.ui.common.rememberStoryAhead
 import kotlinx.coroutines.launch
 
 fun kindIcon(kind: Kind): Int = when (kind) {
@@ -99,14 +102,15 @@ fun EntryListScreen(
     onBack: (() -> Unit)? = null,
     initial: Kind = kinds.first(),
 ) {
-    var kind by rememberSaveable(kinds) { mutableStateOf(if (initial in kinds) initial else kinds.first()) }
+    // The choice survives the list of kinds changing (a region gaining a type); only a kind that has gone falls back.
+    var chosen by rememberSaveable { mutableStateOf(initial) }
+    val kind = if (chosen in kinds) chosen else if (initial in kinds) initial else kinds.first()
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val playthrough = settings.activePlaythrough
     val needPlaythrough = LocalNeedPlaythrough.current
     val all by remember(kind, playthrough) { app.repo.entries(kind, playthrough) }.collectAsStateWithLifecycle(emptyList())
-    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
-    // With "hide the story ahead" on, missions past the next one keep their names to themselves.
-    val hideAfter = if (kind == Kind.MISSION && playthroughs.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true) all.firstOrNull { !it.done }?.sort else null
+    // With "hide the story ahead" on, missions past the next one are covered until tapped.
+    val ahead = rememberStoryAhead(app)
     val running by app.generator.running.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
 
@@ -152,7 +156,7 @@ fun EntryListScreen(
         },
     ) { padding ->
         Column(Modifier.padding(top = padding.calculateTopPadding()).fillMaxSize()) {
-            if (kinds.size > 1) ChipRow(kinds.map { it.label }, kind.label) { label -> kind = kinds.first { it.label == label } }
+            if (kinds.size > 1) ChipRow(kinds.map { it.label }, kind.label) { label -> chosen = kinds.first { it.label == label } }
             if (kind == Kind.REFERENCE) ChipRow(REFERENCE_CATEGORIES, section) { section = it }
             if (searching) {
                 OutlinedTextField(
@@ -197,8 +201,7 @@ fun EntryListScreen(
                             )
                         }
                         if (!folded) items(rows, key = { "e:${it.id}" }) { entry ->
-                            val hidden = hideAfter != null && entry.sort > hideAfter && !entry.done
-                            if (hidden) HiddenRow() else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
+                            if (ahead(entry)) SpoilerRow { Spoilers.reveal(entry.id) } else EntryRow(entry, kind.checkable, showRegion = kind != Kind.REFERENCE && region == null, onOpen = { onOpen(entry.id) }, onToggle = { ticked ->
                                 // Ticks belong to a playthrough, so the first tick asks for one to be set up.
                                 if (playthrough == 0L) needPlaythrough() else scope.launch { app.repo.setEntryDone(playthrough, entry.id, ticked) }
                             })
@@ -307,17 +310,6 @@ private fun AddEntryDialog(kind: Kind, region: String?, fixedCategory: String?, 
             TextButton(enabled = title.isNotBlank(), onClick = { onAdd(Draft(category.ifBlank { "My notes" }, title, summary, region ?: "")) }) { Text("Add") }
         },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
-    )
-}
-
-/** A mission the player has asked not to see yet. */
-@Composable
-private fun HiddenRow() {
-    Text(
-        "Hidden until you get there",
-        style = MaterialTheme.typography.bodyMedium,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-        modifier = Modifier.padding(start = 56.dp, end = 20.dp, top = 12.dp, bottom = 12.dp),
     )
 }
 

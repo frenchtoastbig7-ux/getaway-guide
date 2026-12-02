@@ -33,7 +33,7 @@ object Places {
         place("Ambrosia", 250, 263, "town of ambrosia", "ambrosia town", "in ambrosia"),
         place("Lake Leonida", 305, 250, "lake leonida"),
         place("Thrillbilly Mud Club", 204, 249, "thrillbilly"),
-        place("Bellville", 334, 347, "bellville"),
+        place("Bellville", 334, 347, "bellville", "belville"),
         place("Waning Sands", 404, 301, "waning sands"),
         // The north
         place("Mount Kalaga", 222, 172, "mount kalaga", "mt. kalaga", "kalaga national park"),

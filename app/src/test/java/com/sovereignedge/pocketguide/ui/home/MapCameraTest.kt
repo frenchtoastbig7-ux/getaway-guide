@@ -33,9 +33,9 @@ class MapCameraTest {
     @Test
     fun zoomAndFocusStayInBounds() {
         val whole = MapCamera(canvas, 1f, 0.5f, 0.5f)
-        // The whole map cannot be dragged away or shrunk.
+        // The whole map cannot be dragged away, and shrinks no further than MIN_ZOOM, staying centred.
         val dragged = whole.moved(Offset(500f, 1000f), Offset(400f, 400f), 0.5f)
-        assertEquals(1f, dragged.zoom, 0.001f)
+        assertEquals(MIN_ZOOM, dragged.zoom, 0.001f)
         assertEquals(0.5f, dragged.focusX, 0.001f)
         assertEquals(0.5f, dragged.focusY, 0.001f)
         assertEquals(MAX_ZOOM, whole.moved(Offset(500f, 1000f), Offset.Zero, 100f).zoom, 0.001f)

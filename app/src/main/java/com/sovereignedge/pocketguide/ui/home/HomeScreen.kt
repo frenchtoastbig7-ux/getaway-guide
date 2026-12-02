@@ -84,6 +84,9 @@ import com.sovereignedge.pocketguide.data.Setup
 import com.sovereignedge.pocketguide.ui.LocalNeedPlaythrough
 import com.sovereignedge.pocketguide.ui.common.AppIcon
 import com.sovereignedge.pocketguide.ui.common.AppIconButton
+import com.sovereignedge.pocketguide.ui.common.SpoilerRow
+import com.sovereignedge.pocketguide.ui.common.Spoilers
+import com.sovereignedge.pocketguide.ui.common.rememberStoryAhead
 import com.sovereignedge.pocketguide.ui.entries.kindIcon
 import com.sovereignedge.pocketguide.ui.map.importMap
 import kotlinx.coroutines.Dispatchers
@@ -101,6 +104,15 @@ private val INK = Color(0xFF1A0B2E)
 private data class Pin(val region: Region, val place: Place?, val at: Pair<Float, Float>, val entries: List<Entry>) {
     val key: String get() = place?.name ?: "region:${region.name}"
 }
+
+/** What a pin's sheet lists. */
+private data class PinSheet(val key: String, val title: String, val blurb: String, val entries: List<Entry>)
+
+/** The sheet key for entries tied to no one region: statewide sets, or places the map can't position. */
+private const val ACROSS_KEY = "across"
+
+/** Where the whole map's "Across Leonida" marker sits: out in the open sea east of the mainland. */
+private val ACROSS_AT = 0.85f to 0.8f
 
 /**
  * The home screen: the map, edge to edge. Tapping a region flies the map into it and pins everything the guide knows
@@ -149,13 +161,17 @@ fun HomeScreen(
 
     // What is pinned where, across the whole map: an entry goes to the place its text names, or failing that to its
     // region's catch-all pin. The map shows one region's pins when it is open, and all of them once pinched in.
-    val pins = remember(placed, hidden) {
-        placed.filter { it.kind.name !in hidden }
-            .mapNotNull { entry ->
-                val place = Places.locate(entry)
-                val region = place?.let { Regions.at(it.x, it.y) } ?: Regions.all.firstOrNull { it.name == entry.region }
-                region?.let { Triple(it, place, entry) }
-            }
+    val located = remember(placed) {
+        placed.map { entry ->
+            val place = Places.locate(entry)
+            Triple(place?.let { Regions.at(it.x, it.y) } ?: Regions.all.firstOrNull { it.name == entry.region }, place, entry)
+        }
+    }
+    // Entries tied to no region (statewide sets, unplaced spots) would otherwise never reach the map.
+    val acrossLeonida = remember(located) { located.filter { it.first == null }.map { it.third } }
+    val pins = remember(located, hidden) {
+        located.filter { it.third.kind.name !in hidden }
+            .mapNotNull { (region, place, entry) -> region?.let { Triple(it, place, entry) } }
             .groupBy({ it.first to it.second }, { it.third })
             // The catch-all pin sits on the region's name; for the Keys, whose name is out at sea, in the middle of the chain.
             .map { (where, entries) ->
@@ -178,7 +194,7 @@ fun HomeScreen(
                 app.settings.setRegionAnchor(region.name, x, y)
             }
         } else {
-            DrawnMap(placed, open, pins, Modifier.fillMaxSize(), onOpenRegion = { openName = it?.name }, onOpenPin = { pinSheet = it.key })
+            DrawnMap(placed, open, pins, acrossLeonida, Modifier.fillMaxSize(), onOpenRegion = { openName = it?.name }, onOpenPin = { pinSheet = it.key }, onOpenAcross = { pinSheet = ACROSS_KEY })
         }
 
         // ---------- Top: where you are, or the open region ----------
@@ -266,38 +282,56 @@ fun HomeScreen(
     }
 
     // ---------- Sheets ----------
+    val ahead = rememberStoryAhead(app)
     val shownPin = pins.firstOrNull { it.key == pinSheet }
-    if (shownPin != null) {
-        val around = shownPin.region.name
+    val sheet = when {
+        shownPin != null -> PinSheet(
+            shownPin.key,
+            shownPin.place?.name ?: "Around ${shownPin.region.name}",
+            if (shownPin.place != null) "The pin marks the area, not the exact spot. Each page says where to look."
+            else "These are somewhere in ${shownPin.region.name}, at a place the map can't position yet. Each page says where to look.",
+            shownPin.entries,
+        )
+        pinSheet == ACROSS_KEY && acrossLeonida.isNotEmpty() -> PinSheet(
+            ACROSS_KEY, "Across Leonida",
+            "These are spread across the state, or at places the map can't position yet. Each page says where to look.",
+            acrossLeonida,
+        )
+        else -> null
+    }
+    if (sheet != null) {
         ModalBottomSheet(onDismissRequest = { pinSheet = null }) {
             Column(Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp)) {
-                Text((shownPin.place?.name ?: "Around $around").uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
+                Text(sheet.title.uppercase(), style = MaterialTheme.typography.headlineMedium, modifier = Modifier.padding(horizontal = 24.dp))
                 Text(
-                    if (shownPin.place != null) "The pin marks the area, not the exact spot. Each page says where to look."
-                    else "These are somewhere in $around, at a place the map can't position yet. Each page says where to look.",
+                    sheet.blurb,
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(horizontal = 24.dp),
                 )
                 Spacer(Modifier.height(8.dp))
                 // A pin can hold several types; with more than one, chips narrow the list to one of them.
-                var only by remember(shownPin.key) { mutableStateOf<Kind?>(null) }
-                val kindsInPin = Kind.REGIONAL.filter { k -> shownPin.entries.any { it.kind == k } }
+                var only by remember(sheet.key) { mutableStateOf<Kind?>(null) }
+                val kindsInPin = Kind.REGIONAL.filter { k -> sheet.entries.any { it.kind == k } }
                 if (kindsInPin.size > 1) {
                     Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 24.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        FilterChip(selected = only == null, onClick = { only = null }, label = { Text("All ${shownPin.entries.size}") })
+                        FilterChip(selected = only == null, onClick = { only = null }, label = { Text("All ${sheet.entries.size}") })
                         kindsInPin.forEach { kind ->
                             FilterChip(
                                 selected = only == kind,
                                 onClick = { only = if (only == kind) null else kind },
-                                label = { Text("${kind.label} ${shownPin.entries.count { it.kind == kind }}") },
+                                label = { Text("${kind.label} ${sheet.entries.count { it.kind == kind }}") },
                                 leadingIcon = { AppIcon(kindIcon(kind), null, Modifier.size(16.dp)) },
                                 colors = FilterChipDefaults.filterChipColors(selectedContainerColor = kindColor(kind), selectedLabelColor = INK, selectedLeadingIconColor = INK),
                             )
                         }
                     }
                 }
-                shownPin.entries.filter { only == null || it.kind == only }.sortedBy { Kind.REGIONAL.indexOf(it.kind) }.forEach { entry ->
+                sheet.entries.filter { only == null || it.kind == only }.sortedBy { Kind.REGIONAL.indexOf(it.kind) }.forEach { entry ->
+                    if (ahead(entry)) {
+                        SpoilerRow { Spoilers.reveal(entry.id) }
+                        return@forEach
+                    }
                     Row(
                         Modifier.fillMaxWidth().clickable { pinSheet = null; onOpenEntry(entry.id) }.padding(start = 12.dp, end = 20.dp, top = 2.dp, bottom = 2.dp),
                         verticalAlignment = Alignment.CenterVertically,
@@ -359,7 +393,16 @@ fun HomeScreen(
  * open region back out to the whole map closes it.
  */
 @Composable
-private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifier: Modifier, onOpenRegion: (Region?) -> Unit, onOpenPin: (Pin) -> Unit) {
+private fun DrawnMap(
+    placed: List<Entry>,
+    open: Region?,
+    pins: List<Pin>,
+    across: List<Entry>,
+    modifier: Modifier,
+    onOpenRegion: (Region?) -> Unit,
+    onOpenPin: (Pin) -> Unit,
+    onOpenAcross: () -> Unit,
+) {
     val measurer = rememberTextMeasurer()
     val scope = rememberCoroutineScope()
     val halo = Shadow(Color(0xCC0B1E2A), Offset(0f, 1f), 6f)
@@ -396,6 +439,8 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
     val openNow by rememberUpdatedState(open)
     val openRegion by rememberUpdatedState(onOpenRegion)
     val openPin by rememberUpdatedState(onOpenPin)
+    val openAcross by rememberUpdatedState(onOpenAcross)
+    val acrossNow by rememberUpdatedState(across)
 
     Canvas(
         modifier
@@ -418,8 +463,11 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
                     // A pin under the finger wins over the region beneath it.
                     val pin = pinsNow.zip(pinSpots(camera, pinsNow, PIN_GAP.toPx())).map { (pin, spot) -> pin to (spot - tap).let { d -> hypot(d.x, d.y) } }
                         .filter { it.second <= 30.dp.toPx() }.minByOrNull { it.second }?.first
+                    val nearAcross = openNow == null && acrossNow.isNotEmpty() && (camera.at(ACROSS_AT) - tap).let { d -> hypot(d.x, d.y) } <= 30.dp.toPx()
                     if (pin != null) {
                         openPin(pin)
+                    } else if (nearAcross) {
+                        openAcross()
                     } else {
                         val (x, y) = camera.toMap(tap)
                         val region = Regions.at(x, y)
@@ -458,6 +506,19 @@ private fun DrawnMap(placed: List<Entry>, open: Region?, pins: List<Pin>, modifi
                 // Pinched in, the region's catch-all pin takes the place of its count.
                 label(region.name.uppercase(), regionLabel, centre, below = if (detailed) -30.dp.toPx() else 0f)
                 if (rows.isNotEmpty() && !detailed) label("${rows.count { it.done }}/${rows.size}", countLabel, centre, below = 10.dp.toPx())
+            }
+            // Statewide entries and places the map can't position share one marker out at sea.
+            if (across.isNotEmpty()) {
+                val spot = camera.at(ACROSS_AT)
+                val radius = 15.dp.toPx()
+                drawCircle(Color(0x66000000), radius + 3.dp.toPx(), spot + Offset(0f, 2.dp.toPx()))
+                drawCircle(Color.White, radius + 2.dp.toPx(), spot)
+                drawCircle(Color(0xFF16323F), radius, spot)
+                drawCircle(Color.White.copy(alpha = 0.8f), radius - 3.dp.toPx(), spot, style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))))
+                val count = measurer.measure(across.size.toString(), pinCount.copy(color = Color.White))
+                drawText(count, topLeft = Offset(spot.x - count.size.width / 2f, spot.y - count.size.height / 2f))
+                label("ACROSS LEONIDA", countyLabel.copy(color = Color.White), spot, below = radius + 4.dp.toPx())
+                taken += Rect(spot, radius + 2.dp.toPx())
             }
             if (!detailed) return@Canvas
         }
