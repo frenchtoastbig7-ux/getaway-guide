@@ -1,0 +1,2 @@
+Housekeeping release: internal code names tidied up, no change to the guide or features.
+If your home-screen icon disappears after updating, add it again from the app drawer. Your progress is kept.

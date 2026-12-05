@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PocketGuide"
+rootProject.name = "GetawayGuide"
 include(":app")

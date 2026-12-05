@@ -85,7 +85,7 @@ It is off unless the build is given a Microsoft app registration:
    only".
 2. Under Authentication, add the platform "Mobile and desktop applications" with the redirect URI
    `msal<client id>://auth`, and allow public client flows. No client secret is used.
-3. Put `pocketguide.xboxClientId=<client id>` in `~/.gradle/gradle.properties` and rebuild.
+3. Put `getawayguide.xboxClientId=<client id>` in `~/.gradle/gradle.properties` and rebuild.
 
 The table of what each achievement proves is `content/achievements.json`. Not affiliated with Microsoft or Xbox.
 
@@ -107,11 +107,11 @@ Same toolchain as the other Pocket apps: JDK 21, AGP 9.4, Compose, compileSdk 37
 Debug builds can be filled with obviously fake sample rows for looking at the screens:
 
 ```bash
-adb shell am start -a com.sovereignedge.pocketguide.SEED_DEMO -n com.sovereignedge.pocketguide.debug/com.sovereignedge.pocketguide.MainActivity
+adb shell am start -a com.sovereignedge.waypoint.SEED_DEMO -n com.sovereignedge.pocketguide.debug/com.sovereignedge.waypoint.MainActivity
 ```
 
-Release signing reads `pocketguide.storeFile`, `pocketguide.storePassword`, `pocketguide.keyAlias` and
-`pocketguide.keyPassword` from `~/.gradle/gradle.properties`.
+Release signing reads `getawayguide.storeFile`, `getawayguide.storePassword`, `getawayguide.keyAlias` and
+`getawayguide.keyPassword` from `~/.gradle/gradle.properties`.
 
 ## Privacy
 

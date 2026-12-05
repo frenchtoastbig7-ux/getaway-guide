@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.sovereignedge.pocketguide"
+    namespace = "com.sovereignedge.waypoint"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
@@ -15,26 +15,26 @@ android {
         applicationId = "com.sovereignedge.pocketguide"
         minSdk = 31
         targetSdk = 37
-        versionCode = 7
-        versionName = "0.2.4"
+        versionCode = 8
+        versionName = "0.2.5"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Xbox sync needs a Microsoft app registration (see the README). Without the property the feature is switched off.
-        val xboxClientId = providers.gradleProperty("pocketguide.xboxClientId").orNull.orEmpty().trim()
+        val xboxClientId = providers.gradleProperty("getawayguide.xboxClientId").orNull.orEmpty().trim()
         buildConfigField("String", "XBOX_CLIENT_ID", "\"$xboxClientId\"")
-        manifestPlaceholders["xboxRedirectScheme"] = if (xboxClientId.isEmpty()) "pocketguide-xbox-off" else "msal$xboxClientId"
+        manifestPlaceholders["xboxRedirectScheme"] = if (xboxClientId.isEmpty()) "getawayguide-xbox-off" else "msal$xboxClientId"
     }
 
     // Release signing reads from ~/.gradle/gradle.properties so keys and passwords never live in this repo:
-    // pocketguide.storeFile, pocketguide.storePassword, pocketguide.keyAlias, pocketguide.keyPassword
-    val releaseKeystore = providers.gradleProperty("pocketguide.storeFile").orNull
+    // getawayguide.storeFile, getawayguide.storePassword, getawayguide.keyAlias, getawayguide.keyPassword
+    val releaseKeystore = providers.gradleProperty("getawayguide.storeFile").orNull
     if (releaseKeystore != null) {
         signingConfigs {
             create("release") {
                 storeFile = file(releaseKeystore)
-                storePassword = providers.gradleProperty("pocketguide.storePassword").get()
-                keyAlias = providers.gradleProperty("pocketguide.keyAlias").get()
-                keyPassword = providers.gradleProperty("pocketguide.keyPassword").get()
+                storePassword = providers.gradleProperty("getawayguide.storePassword").get()
+                keyAlias = providers.gradleProperty("getawayguide.keyAlias").get()
+                keyPassword = providers.gradleProperty("getawayguide.keyPassword").get()
             }
         }
     }
